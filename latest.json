@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-11-28T07:30:36+00:00",
+ "fetched_at": "2026-11-28T19:53:44+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 5333,
+ "visits_30d": 5368,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 987,
+     "count": 990,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 157,
+     "count": 158,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 154,
+     "count": 155,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 81,
+     "count": 82,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 59,
+     "count": 60,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -135,7 +135,7 @@
      "max": 2
     },
     {
-     "count": 22,
+     "count": 23,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
@@ -191,7 +191,7 @@
      "max": 2
     },
     {
-     "count": 16,
+     "count": 17,
      "path_id": 117212605,
      "path": "studio/click/home/sec",
      "event": true,
@@ -199,15 +199,15 @@
      "max": 1
     },
     {
-     "count": 14,
+     "count": 16,
      "path_id": 112020274,
      "path": "/play",
      "event": false,
      "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 1
+     "max": 2
     },
     {
-     "count": 13,
+     "count": 15,
      "path_id": 121016913,
      "path": "/studio/guides/how-to-present-site-analysis",
      "event": false,
@@ -240,6 +240,14 @@
     },
     {
      "count": 11,
+     "path_id": 120824340,
+     "path": "/studio/guides/architecture-presentation-board-templates",
+     "event": false,
+     "title": "Architecture Presentation Board Templates, Explained",
+     "max": 1
+    },
+    {
+     "count": 11,
      "path_id": 117589084,
      "path": "/buildings/national-stadium-singapore",
      "event": false,
@@ -252,14 +260,6 @@
      "path": "studio/readcard/questions",
      "event": true,
      "title": "Studio: title block asked",
-     "max": 1
-    },
-    {
-     "count": 10,
-     "path_id": 120824340,
-     "path": "/studio/guides/architecture-presentation-board-templates",
-     "event": false,
-     "title": "Architecture Presentation Board Templates, Explained",
      "max": 1
     },
     {
@@ -328,18 +328,18 @@
     },
     {
      "count": 8,
-     "path_id": 117976873,
-     "path": "studio/click/upload/addBrief",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
-     "max": 1
-    },
-    {
-     "count": 7,
      "path_id": 119572539,
      "path": "studio/video/play",
      "event": true,
      "title": "Studio \u00b7 video \u00b7 play",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 117976873,
+     "path": "studio/click/upload/addBrief",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
      "max": 1
     },
     {
@@ -421,6 +421,14 @@
      "event": false,
      "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
      "max": 2
+    },
+    {
+     "count": 5,
+     "path_id": 123726865,
+     "path": "/types/pavilions",
+     "event": false,
+     "title": "Pavilion architecture: 58 buildings with photos & plans",
+     "max": 1
     },
     {
      "count": 5,
@@ -544,14 +552,6 @@
     },
     {
      "count": 4,
-     "path_id": 123726865,
-     "path": "/types/pavilions",
-     "event": false,
-     "title": "Pavilion architecture: 58 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 122011431,
      "path": "studio/click/home/button",
      "event": true,
@@ -628,6 +628,22 @@
      "path": "/styles/modernism",
      "event": false,
      "title": "Modernist architecture: 934 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 113976891,
+     "path": "play/endless/over",
+     "event": true,
+     "title": "Endless run over",
+     "max": 1
+    },
+    {
+     "count": 3,
+     "path_id": 128474290,
+     "path": "building/seattle-central-library",
+     "event": true,
+     "title": "Seattle Central Library",
      "max": 1
     },
     {
@@ -768,11 +784,19 @@
     },
     {
      "count": 3,
-     "path_id": 113976891,
-     "path": "play/endless/over",
-     "event": true,
-     "title": "Endless run over",
+     "path_id": 116042066,
+     "path": "/styles",
+     "event": false,
+     "title": "Styles in architecture \u00b7 Find Great Architecture",
      "max": 1
+    },
+    {
+     "count": 3,
+     "path_id": 114697689,
+     "path": "/buildings/atomium",
+     "event": false,
+     "title": "Atomium by Andre Waterkeyn, 1958: photos & key features",
+     "max": 2
     },
     {
      "count": 3,
@@ -781,46 +805,22 @@
      "event": false,
      "title": "Housing architecture: 248 buildings with photos & plans",
      "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 113701806,
-     "path": "book/experiencing-architecture",
-     "event": true,
-     "title": "Experiencing Architecture",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 113362426,
-     "path": "/buildings/castello-di-rivoli",
-     "event": false,
-     "title": "Castello di Rivoli by Andrea Bruno: photos & key features",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 112160373,
-     "path": "/buildings",
-     "event": false,
-     "title": "All buildings A\u2013Z \u00b7 Find Great Architecture",
-     "max": 3
     }
    ],
-   "total": 2388,
+   "total": 2405,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2286,
+     "count": 2305,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 226,
+     "count": 231,
      "ref_scheme": "c"
     },
     {
@@ -832,13 +832,13 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 121,
+     "count": 122,
      "ref_scheme": "g"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 101,
+     "count": 104,
      "ref_scheme": "h"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 12,
+     "count": 13,
      "ref_scheme": "h"
     },
     {
@@ -878,14 +878,14 @@
      "ref_scheme": "g"
     },
     {
-     "id": "www.facebook.com",
-     "name": "www.facebook.com",
-     "count": 8,
+     "id": "www.perplexity.ai",
+     "name": "www.perplexity.ai",
+     "count": 9,
      "ref_scheme": "h"
     },
     {
-     "id": "www.perplexity.ai",
-     "name": "www.perplexity.ai",
+     "id": "www.facebook.com",
+     "name": "www.facebook.com",
      "count": 8,
      "ref_scheme": "h"
     },
@@ -1029,17 +1029,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2962
+     "count": 2989
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 445
+     "count": 452
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 48
+     "count": 49
     },
     {
      "name": "",
@@ -1053,22 +1053,22 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2408
+     "count": 2430
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 365
+     "count": 369
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 334
+     "count": 337
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 246
+     "count": 252
     },
     {
      "id": "Linux",
@@ -1092,12 +1092,12 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 907
+     "count": 915
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 602
+     "count": 610
     },
     {
      "id": "BR",
@@ -1105,14 +1105,14 @@
      "count": 151
     },
     {
+     "id": "SG",
+     "name": "Singapore",
+     "count": 132
+    },
+    {
      "id": "AR",
      "name": "Argentina",
      "count": 131
-    },
-    {
-     "id": "SG",
-     "name": "Singapore",
-     "count": 125
     },
     {
      "id": "TR",
@@ -1122,12 +1122,12 @@
     {
      "id": "CO",
      "name": "Colombia",
-     "count": 89
+     "count": 90
     },
     {
      "id": "VN",
      "name": "Vietnam",
-     "count": 83
+     "count": 84
     },
     {
      "id": "EG",
@@ -1137,7 +1137,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 69
+     "count": 70
     },
     {
      "id": "UZ",
@@ -1167,7 +1167,7 @@
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 46
+     "count": 47
     },
     {
      "id": "FR",
@@ -1192,7 +1192,7 @@
     {
      "id": "CA",
      "name": "Canada",
-     "count": 35
+     "count": 36
     },
     {
      "id": "VE",
@@ -1237,7 +1237,7 @@
     {
      "id": "NL",
      "name": "Netherlands",
-     "count": 23
+     "count": 24
     },
     {
      "id": "JP",
@@ -1265,6 +1265,11 @@
      "count": 15
     },
     {
+     "id": "CN",
+     "name": "China",
+     "count": 14
+    },
+    {
      "id": "IQ",
      "name": "Iraq",
      "count": 14
@@ -1277,11 +1282,6 @@
     {
      "id": "AE",
      "name": "United Arab Emirates",
-     "count": 13
-    },
-    {
-     "id": "CN",
-     "name": "China",
      "count": 13
     },
     {
@@ -1300,13 +1300,13 @@
      "count": 10
     },
     {
-     "id": "AU",
-     "name": "Australia",
-     "count": 8
-    },
-    {
      "id": "LY",
      "name": "Libya",
+     "count": 9
+    },
+    {
+     "id": "AU",
+     "name": "Australia",
      "count": 8
     },
     {
@@ -1360,6 +1360,11 @@
      "count": 5
     },
     {
+     "id": "NG",
+     "name": "Nigeria",
+     "count": 5
+    },
+    {
      "id": "PL",
      "name": "Poland",
      "count": 5
@@ -1390,11 +1395,6 @@
      "count": 4
     },
     {
-     "id": "NG",
-     "name": "Nigeria",
-     "count": 4
-    },
-    {
      "id": "RO",
      "name": "Romania",
      "count": 4
@@ -1413,6 +1413,11 @@
      "id": "SE",
      "name": "Sweden",
      "count": 3
+    },
+    {
+     "id": "BG",
+     "name": "Bulgaria",
+     "count": 2
     },
     {
      "id": "BH",
@@ -1470,6 +1475,11 @@
      "count": 2
     },
     {
+     "id": "UY",
+     "name": "Uruguay",
+     "count": 2
+    },
+    {
      "id": "ZM",
      "name": "Zambia",
      "count": 2
@@ -1492,11 +1502,6 @@
     {
      "id": "AZ",
      "name": "Azerbaijan",
-     "count": 1
-    },
-    {
-     "id": "BG",
-     "name": "Bulgaria",
      "count": 1
     },
     {
@@ -1583,11 +1588,6 @@
      "id": "QA",
      "name": "Qatar",
      "count": 1
-    },
-    {
-     "id": "SD",
-     "name": "Sudan",
-     "count": 1
     }
    ],
    "more": true
@@ -1597,7 +1597,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 645
+     "count": 652
     },
     {
      "id": "tablet",
@@ -1607,7 +1607,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2590
+     "count": 2618
     },
     {
      "id": "desktophd",
@@ -1627,7 +1627,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3456
+     "count": 3491
     }
    ],
    "more": false
