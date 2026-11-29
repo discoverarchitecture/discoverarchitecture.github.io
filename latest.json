@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-11-29T07:02:56+00:00",
+ "fetched_at": "2026-11-29T20:22:27+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 5386,
+ "visits_30d": 5437,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 985,
+     "count": 987,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 155,
+     "count": 159,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 152,
+     "count": 156,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 83,
+     "count": 87,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 58,
+     "count": 59,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 45,
+     "count": 47,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -63,7 +63,7 @@
      "max": 2
     },
     {
-     "count": 36,
+     "count": 37,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -104,18 +104,18 @@
     },
     {
      "count": 28,
-     "path_id": 116838001,
-     "path": "studio/scroll/100",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 100",
-     "max": 2
-    },
-    {
-     "count": 27,
      "path_id": 119289179,
      "path": "studio/click/home/hpick",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
+     "max": 2
+    },
+    {
+     "count": 28,
+     "path_id": 116838001,
+     "path": "studio/scroll/100",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 100",
      "max": 2
     },
     {
@@ -127,7 +127,7 @@
      "max": 3
     },
     {
-     "count": 24,
+     "count": 25,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
@@ -152,6 +152,22 @@
     },
     {
      "count": 21,
+     "path_id": 117976607,
+     "path": "studio/files/upload",
+     "event": true,
+     "title": "Studio \u00b7 files \u00b7 upload",
+     "max": 2
+    },
+    {
+     "count": 21,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "max": 1
+    },
+    {
+     "count": 21,
      "path_id": 113702981,
      "path": "studio/ai-button",
      "event": true,
@@ -160,22 +176,6 @@
     },
     {
      "count": 20,
-     "path_id": 117976607,
-     "path": "studio/files/upload",
-     "event": true,
-     "title": "Studio \u00b7 files \u00b7 upload",
-     "max": 2
-    },
-    {
-     "count": 20,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
-     "max": 1
-    },
-    {
-     "count": 19,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
      "event": true,
@@ -280,6 +280,14 @@
     },
     {
      "count": 9,
+     "path_id": 119572539,
+     "path": "studio/video/play",
+     "event": true,
+     "title": "Studio \u00b7 video \u00b7 play",
+     "max": 1
+    },
+    {
+     "count": 9,
      "path_id": 118824824,
      "path": "studio/preview",
      "event": true,
@@ -311,6 +319,14 @@
      "max": 1
     },
     {
+     "count": 9,
+     "path_id": 113751701,
+     "path": "/styles/postmodernism",
+     "event": false,
+     "title": "Postmodern architecture: 150 buildings with photos & plans",
+     "max": 1
+    },
+    {
      "count": 8,
      "path_id": 121730660,
      "path": "studio/click/q/chip",
@@ -328,10 +344,10 @@
     },
     {
      "count": 8,
-     "path_id": 119572539,
-     "path": "studio/video/play",
+     "path_id": 119289915,
+     "path": "studio/click/upload/dropUp",
      "event": true,
-     "title": "Studio \u00b7 video \u00b7 play",
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
      "max": 1
     },
     {
@@ -344,18 +360,18 @@
     },
     {
      "count": 8,
-     "path_id": 113751701,
-     "path": "/styles/postmodernism",
+     "path_id": 115515870,
+     "path": "/styles/parametric",
      "event": false,
-     "title": "Postmodern architecture: 150 buildings with photos & plans",
-     "max": 1
+     "title": "Parametric architecture: 52 buildings with photos & plans",
+     "max": 2
     },
     {
      "count": 7,
-     "path_id": 119289915,
-     "path": "studio/click/upload/dropUp",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
+     "path_id": 121135577,
+     "path": "/studio/guides/architecture-concept-diagram-ideas",
+     "event": false,
+     "title": "Architecture Concept Diagram Ideas: 10 That Work",
      "max": 1
     },
     {
@@ -367,27 +383,11 @@
      "max": 1
     },
     {
-     "count": 7,
-     "path_id": 115515870,
-     "path": "/styles/parametric",
-     "event": false,
-     "title": "Parametric architecture: 52 buildings with photos & plans",
-     "max": 2
-    },
-    {
      "count": 6,
      "path_id": 122267896,
      "path": "building/versohnungskirche-ulm",
      "event": true,
      "title": "Vers\u00f6hnungskirche (Ulm)",
-     "max": 1
-    },
-    {
-     "count": 6,
-     "path_id": 121135577,
-     "path": "/studio/guides/architecture-concept-diagram-ideas",
-     "event": false,
-     "title": "Architecture Concept Diagram Ideas: 10 That Work",
      "max": 1
     },
     {
@@ -472,6 +472,14 @@
     },
     {
      "count": 5,
+     "path_id": 120478613,
+     "path": "/buildings/sendai-mediatheque",
+     "event": false,
+     "title": "Sendai Mediatheque by Toyo Ito: photos, plans & key features",
+     "max": 1
+    },
+    {
+     "count": 5,
      "path_id": 118194828,
      "path": "/buildings/barcelona-pavilion",
      "event": false,
@@ -544,11 +552,27 @@
     },
     {
      "count": 4,
+     "path_id": 124357440,
+     "path": "/buildings/copenhill",
+     "event": false,
+     "title": "CopenHill by BIG, 2019: photos, plans & key features",
+     "max": 2
+    },
+    {
+     "count": 4,
      "path_id": 124168970,
      "path": "/buildings/nelum-pokuna-mahinda-rajapaksa-theatre",
      "event": false,
      "title": "Nelum Pokuna Mahinda Rajapaksa Theatre by Kahawita De Silva",
      "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 122490178,
+     "path": "/buildings/suzhou-museum",
+     "event": false,
+     "title": "Suzhou Museum by I. M. Pei: photos, plans & key features",
+     "max": 2
     },
     {
      "count": 4,
@@ -576,19 +600,19 @@
     },
     {
      "count": 4,
-     "path_id": 120478613,
-     "path": "/buildings/sendai-mediatheque",
-     "event": false,
-     "title": "Sendai Mediatheque by Toyo Ito: photos, plans & key features",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 120361551,
      "path": "/buildings/fondation-louis-vuitton",
      "event": false,
      "title": "Fondation Louis Vuitton by Frank Gehry: photos & plans",
      "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 120263319,
+     "path": "studio/click/upload/retryUp",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
+     "max": 1
     },
     {
      "count": 4,
@@ -752,14 +776,6 @@
     },
     {
      "count": 3,
-     "path_id": 120263319,
-     "path": "studio/click/upload/retryUp",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
-     "max": 1
-    },
-    {
-     "count": 3,
      "path_id": 120236433,
      "path": "/buildings/uea-ziggurats",
      "event": false,
@@ -789,38 +805,22 @@
      "event": false,
      "title": "Lloyd's Building by Richard Rogers: photos & plans",
      "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 116823479,
-     "path": "/styles/art-deco",
-     "event": false,
-     "title": "Art Deco architecture: 97 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 116042066,
-     "path": "/styles",
-     "event": false,
-     "title": "Styles in architecture \u00b7 Find Great Architecture",
-     "max": 1
     }
    ],
-   "total": 2388,
+   "total": 2420,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2282,
+     "count": 2315,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 226,
+     "count": 232,
      "ref_scheme": "c"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 105,
+     "count": 109,
      "ref_scheme": "h"
     },
     {
@@ -860,16 +860,16 @@
      "ref_scheme": "h"
     },
     {
+     "id": "Yahoo",
+     "name": "Yahoo",
+     "count": 12,
+     "ref_scheme": "g"
+    },
+    {
      "id": "wall",
      "name": "wall",
      "count": 11,
      "ref_scheme": "c"
-    },
-    {
-     "id": "Yahoo",
-     "name": "Yahoo",
-     "count": 10,
-     "ref_scheme": "g"
     },
     {
      "id": "checkout.dodopayments.com",
@@ -878,15 +878,15 @@
      "ref_scheme": "h"
     },
     {
-     "id": "www.perplexity.ai",
-     "name": "www.perplexity.ai",
+     "id": "www.facebook.com",
+     "name": "www.facebook.com",
      "count": 9,
      "ref_scheme": "h"
     },
     {
-     "id": "www.facebook.com",
-     "name": "www.facebook.com",
-     "count": 8,
+     "id": "www.perplexity.ai",
+     "name": "www.perplexity.ai",
+     "count": 9,
      "ref_scheme": "h"
     },
     {
@@ -908,14 +908,14 @@
      "ref_scheme": "c"
     },
     {
-     "id": "ig",
-     "name": "ig",
-     "count": 5,
+     "id": "guides-top",
+     "name": "guides-top",
+     "count": 6,
      "ref_scheme": "c"
     },
     {
-     "id": "guides-top",
-     "name": "guides-top",
+     "id": "ig",
+     "name": "ig",
      "count": 5,
      "ref_scheme": "c"
     },
@@ -980,6 +980,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "ya.ru",
+     "name": "ya.ru",
+     "count": 1,
+     "ref_scheme": "h"
+    },
+    {
      "id": "notebook.google.com",
      "name": "notebook.google.com",
      "count": 1,
@@ -1029,17 +1035,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2982
+     "count": 3026
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 431
+     "count": 437
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 49
+     "count": 50
     },
     {
      "name": "",
@@ -1053,27 +1059,27 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2429
+     "count": 2464
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 368
+     "count": 369
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 316
+     "count": 322
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 252
+     "count": 260
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 96
+     "count": 97
     },
     {
      "name": "",
@@ -1092,12 +1098,12 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 924
+     "count": 928
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 592
+     "count": 594
     },
     {
      "id": "BR",
@@ -1107,12 +1113,12 @@
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 133
+     "count": 138
     },
     {
      "id": "AR",
      "name": "Argentina",
-     "count": 131
+     "count": 132
     },
     {
      "id": "TR",
@@ -1142,7 +1148,12 @@
     {
      "id": "UZ",
      "name": "Uzbekistan",
-     "count": 56
+     "count": 67
+    },
+    {
+     "id": "PK",
+     "name": "Pakistan",
+     "count": 57
     },
     {
      "id": "EC",
@@ -1150,28 +1161,28 @@
      "count": 55
     },
     {
-     "id": "PK",
-     "name": "Pakistan",
-     "count": 55
-    },
-    {
      "id": "PH",
      "name": "Philippines",
-     "count": 52
+     "count": 53
     },
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 49
+     "count": 50
     },
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 47
+     "count": 48
     },
     {
      "id": "FR",
      "name": "France",
+     "count": 46
+    },
+    {
+     "id": "ID",
+     "name": "Indonesia",
      "count": 45
     },
     {
@@ -1183,11 +1194,6 @@
      "id": "TN",
      "name": "Tunisia",
      "count": 45
-    },
-    {
-     "id": "ID",
-     "name": "Indonesia",
-     "count": 43
     },
     {
      "id": "CA",
@@ -1210,8 +1216,18 @@
      "count": 29
     },
     {
+     "id": "MY",
+     "name": "Malaysia",
+     "count": 29
+    },
+    {
      "id": "BD",
      "name": "Bangladesh",
+     "count": 25
+    },
+    {
+     "id": "NL",
+     "name": "Netherlands",
      "count": 25
     },
     {
@@ -1225,11 +1241,6 @@
      "count": 24
     },
     {
-     "id": "NL",
-     "name": "Netherlands",
-     "count": 24
-    },
-    {
      "id": "JO",
      "name": "Hashemite Kingdom of Jordan",
      "count": 23
@@ -1240,9 +1251,9 @@
      "count": 20
     },
     {
-     "id": "MY",
-     "name": "Malaysia",
-     "count": 18
+     "id": "MA",
+     "name": "Morocco",
+     "count": 17
     },
     {
      "id": "ES",
@@ -1250,14 +1261,14 @@
      "count": 16
     },
     {
-     "id": "MA",
-     "name": "Morocco",
-     "count": 16
-    },
-    {
      "id": "TH",
      "name": "Thailand",
      "count": 16
+    },
+    {
+     "id": "IT",
+     "name": "Italy",
+     "count": 15
     },
     {
      "id": "SC",
@@ -1267,11 +1278,6 @@
     {
      "id": "CN",
      "name": "China",
-     "count": 14
-    },
-    {
-     "id": "IT",
-     "name": "Italy",
      "count": 14
     },
     {
@@ -1285,6 +1291,11 @@
      "count": 13
     },
     {
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 13
+    },
+    {
      "id": "IQ",
      "name": "Iraq",
      "count": 12
@@ -1293,11 +1304,6 @@
      "id": "NZ",
      "name": "New Zealand",
      "count": 12
-    },
-    {
-     "id": "HK",
-     "name": "Hong Kong",
-     "count": 10
     },
     {
      "id": "AU",
@@ -1320,6 +1326,11 @@
      "count": 7
     },
     {
+     "id": "KG",
+     "name": "Kyrgyzstan",
+     "count": 7
+    },
+    {
      "id": "KH",
      "name": "Cambodia",
      "count": 7
@@ -1335,14 +1346,14 @@
      "count": 6
     },
     {
-     "id": "KG",
-     "name": "Kyrgyzstan",
-     "count": 6
-    },
-    {
      "id": "NI",
      "name": "Nicaragua",
      "count": 6
+    },
+    {
+     "id": "CL",
+     "name": "Chile",
+     "count": 5
     },
     {
      "id": "CR",
@@ -1385,11 +1396,6 @@
      "count": 5
     },
     {
-     "id": "CL",
-     "name": "Chile",
-     "count": 4
-    },
-    {
      "id": "IE",
      "name": "Ireland",
      "count": 4
@@ -1405,13 +1411,13 @@
      "count": 4
     },
     {
-     "id": "PE",
-     "name": "Peru",
-     "count": 3
-    },
-    {
      "id": "SE",
      "name": "Sweden",
+     "count": 4
+    },
+    {
+     "id": "PE",
+     "name": "Peru",
      "count": 3
     },
     {
@@ -1597,22 +1603,22 @@
     {
      "id": "phone",
      "name": "",
-     "count": 630
+     "count": 636
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 144
+     "count": 145
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2612
+     "count": 2655
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 77
+     "count": 78
     },
     {
      "id": "unknown",
@@ -1627,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3463
+     "count": 3514
     }
    ],
    "more": false
