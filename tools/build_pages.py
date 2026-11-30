@@ -279,8 +279,9 @@ LEGAL = ('<p class="legal-links"><a href="{up}pricing/">Pricing</a> · <a href="
          '<p>Find Great Architecture · run by Akshat Pagaria · India</p>' + share_html.SOCIAL)
 
 
-# The guides (tools/guide_pages.py) are linked from every page's foot, next to the legal links (owner, 3 Nov 2026).
-GUIDE = '<p><a href="{up}guides/a1-presentation-board/">Guide: how to make an A1 architecture presentation board →</a></p>'
+# The guides (tools/guide_pages.py) and the reading list (tools/list_pages.py) are linked from every page's foot, next to the legal links (owner, 3 and 5 Nov 2026).
+GUIDE = ('<p><a href="{up}guides/a1-presentation-board/">Guide: how to make an A1 architecture presentation board →</a></p>'
+         '<p><a href="{up}books/best-architecture-books-for-students/">Reading list: the best architecture books for students →</a></p>')
 
 
 # Studio FGA banner on every building page (owner, 5 Nov 2026): most Google visitors land on a building page while
@@ -366,12 +367,14 @@ def writeup_block(b):
 
 
 def guide_links():
-    """The guides (tools/guides/*.json), for the home page's text block."""
+    """The guides (tools/guides/*.json) and reading lists (tools/lists/*.json), for the home page's text block."""
     gs = sorted((json.loads(f.read_text()) for f in (ROOT / 'tools' / 'guides').glob('*.json')), key=lambda g: g['published'])
     if not gs:
         return ''
+    lists = sorted((json.loads(f.read_text()) for f in (ROOT / 'tools' / 'lists').glob('*.json')), key=lambda g: g['published'])
     # A guide folded into a Studio FGA guide links to its new home (guide_pages.moved).
-    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="{g["moved_to"].lstrip("/") if g.get("moved_to") else "guides/" + g["slug"] + "/"}">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n')
+    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="{g["moved_to"].lstrip("/") if g.get("moved_to") else "guides/" + g["slug"] + "/"}">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n'
+            + ('  <h3><a href="books/">Reading lists</a></h3>\n  <p>' + ' · '.join(f'<a href="books/{g["slug"]}/">{e(g["title"])}</a>' for g in lists) + '</p>\n' if lists else ''))
 
 
 def hub_links():
@@ -1138,6 +1141,8 @@ def main():
                                                  'window.ARCH_PAGES = ' + json.dumps(ARCH, ensure_ascii=False, sort_keys=True) + ';\n')
     import guide_pages
     GUIDES = guide_pages.build(sys.modules[__name__])
+    import list_pages
+    LISTS = list_pages.build(sys.modules[__name__])
     import hub_pages
     HUBS[:] = hub_pages.plan(sys.modules[__name__], items, ARCH)
     HUBLOOK.clear()
@@ -1157,7 +1162,7 @@ def main():
     (SITE / 'buildings' / 'index.html').write_text(outward(index_page(items)))
     if any(x.get('images') for x in items):
         og_image(items)
-    urls = [BASE, BASE + 'play/', BASE + 'studio/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + studio_guide_urls()
+    urls = [BASE, BASE + 'play/', BASE + 'studio/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS))] if LISTS else []) + [(f"{BASE}books/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS] + studio_guide_urls()
     # A building page that gained a write-up says when (writeups.json "added"), so search engines re-read it first.
     changed = {f"{BASE}buildings/{b['id']}/": b['writeup']['added'] for b in items if b.get('writeup', {}).get('added')}
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

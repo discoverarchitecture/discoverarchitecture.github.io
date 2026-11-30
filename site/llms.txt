@@ -51,6 +51,13 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [How to write an architecture project statement (with examples)](https://findgreatarchitecture.com/studio/guides/how-to-write-an-architecture-project-statement/): What an architecture project statement must say, a five-sentence structure, what to cut, a before and after, and board, portfolio and competition versions.
 - [Architectural scales explained: 1:500 to 1:5, and 1/8" = 1'-0"](https://findgreatarchitecture.com/studio/guides/architectural-scales-explained/): What 1:500, 1:100, 1:50 and 1:5 are for, their US equivalents such as 1/4" = 1'-0", how to read a scale ruler, and how to print a drawing to scale.
 
+## Reading lists
+
+- [The best architecture books for students](https://findgreatarchitecture.com/books/best-architecture-books-for-students/):
+  forty books chosen by an architect and grouped by when a student needs them (first year, seeing space, precedent and
+  case studies, drawing, studio reference, theory, cities, history, construction and climate, free classics), each with
+  a one-line reason. Start with Ching's Architecture: Form, Space, and Order.
+
 ## Browse buildings
 
 - [The wall](https://findgreatarchitecture.com/): every building, with filters by style, type, place, era and idea, a globe map and a game.
