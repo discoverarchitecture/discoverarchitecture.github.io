@@ -19,6 +19,8 @@ buildings people look up most (Wikipedia pageviews, Oct 2025 to Sep 2026) for th
 import html, json, os, random, re, textwrap, urllib.parse
 from pathlib import Path
 
+import share_html   # the Share button, the footer's social row and their <head> lines (tools/share_html.py)
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
 BASE = os.environ.get('SITE_URL', 'https://findgreatarchitecture.com/')
@@ -219,6 +221,8 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="{up}pages.css?v={css_v}">
 <link rel="stylesheet" href="{up}ai.css?v={css_v}">
 <script src="{up}analytics.js"></script>
+<link rel="stylesheet" href="{up}share.css?v={css_v}">
+<script src="{up}share.js?v={css_v}" defer></script>
 <script src="{up}rows.js?v={css_v}" defer></script>
 <script src="{up}ai.js?v={css_v}" defer></script>
 {extra}
@@ -247,9 +251,10 @@ TOPBAR = """<header class="top" data-nosnippet>
   <form class="search" action="{up}" method="get" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><label class="sr" for="tq">Search buildings, architects, cities or ideas</label><input id="tq" type="search" name="q" placeholder="Search a building, architect, city or idea…" autocomplete="off" enterkeyhint="search"></form><script src="{up}sitesearch.js" defer></script>
   <a class="tbtn fbtn" href="{up}#filter" aria-label="Filter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span>Filter</span></a>
   {theme_btn}
-  <a class="ai-btn ai-bar" href="{up}studio/?ref=page" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
+  <a class="ai-btn ai-bar" href="{up}studio/?ref=page" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
   <div class="play"><button type="button" class="tbtn play-btn" aria-haspopup="menu" aria-expanded="false"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Guess the building?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="play-menu" role="menu" hidden><a role="menuitem" href="{up}play/#daily"><b>Daily five</b><span>Same five for everyone. New every day.</span></a><a role="menuitem" href="{up}play/#endless"><b>Endless</b><span>Keep going until you miss one.</span></a></div></div>
+  {share_btn}
   <script>(function () { var p = document.currentScript.parentNode.querySelector('.play'), b = p.querySelector('button'), m = p.querySelector('.play-menu');
     function set(o) { m.hidden = !o; b.setAttribute('aria-expanded', o); }
     b.addEventListener('click', function (e) { e.stopPropagation(); set(m.hidden); });
@@ -260,7 +265,7 @@ TOPBAR = """<header class="top" data-nosnippet>
 # The AI jury presentation generator's spark (site/ai.css, site/ai.js): in every page's bar, so it is always in sight (owner, 24 Oct 2026).
 AI_SPARK = ('<svg class="ai-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5z"/>'
             '<path d="M19 14.5c.3 2 1.3 3 3.3 3.3-2 .3-3 1.3-3.3 3.3-.3-2-1.3-3-3.3-3.3 2-.3 3-1.3 3.3-3.3z"/></svg>')
-TOPBAR = TOPBAR.replace('{theme_btn}', THEME_BTN).replace('{ai_spark}', AI_SPARK)
+TOPBAR = TOPBAR.replace('{theme_btn}', THEME_BTN).replace('{ai_spark}', AI_SPARK).replace('{share_btn}', share_html.SHARE_BTN)
 DOCK = ('<nav class="dock" data-nosnippet aria-label="Browse"><a href="{up}">Home</a>'
         '<a class="map" href="{up}#map"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Map</a>'
         '<a class="go" href="{up}#surprise">Surprise me</a></nav>')
@@ -271,7 +276,7 @@ HEAD = HEAD.replace('{topbar}', TOPBAR.replace('{', '{{').replace('}', '}}').rep
 # site/play/index.html and the hand-written pages (terms, privacy, pricing, refunds, contact).
 LEGAL = ('<p class="legal-links"><a href="{up}pricing/">Pricing</a> · <a href="{up}terms/">Terms</a> · '
          '<a href="{up}privacy/">Privacy</a> · <a href="{up}refunds/">Refunds</a> · <a href="{up}contact/">Contact</a></p>'
-         '<p>Find Great Architecture · run by Akshat Pagaria · India</p>')
+         '<p>Find Great Architecture · run by Akshat Pagaria · India</p>' + share_html.SOCIAL)
 
 
 # The guides (tools/guide_pages.py) and the reading list (tools/list_pages.py) are linked from every page's foot, next to the legal links (owner, 3 and 5 Nov 2026).
@@ -283,17 +288,39 @@ GUIDE = ('<p><a href="{up}guides/a1-presentation-board/">Guide: how to make an A
 # researching a precedent. Edit the words here; building_page() places it after the page's content, before the foot.
 STUDIO_BANNER = {
     'heading': 'Jury coming up?',
-    'text': 'Studio FGA lays out your own drawings, renders and brief as an editable jury board + deck. Polish $11 · Transform $16. No subscription.',
+    'text': 'Studio FGA lays out your own drawings, renders and brief as an editable jury board + deck. Polish $6.49 · Transform $9.34. No subscription.',
     'link_text': 'Try Studio FGA →',
     'link': 'studio/?utm_source=site&utm_campaign=building_page',   # from the site root
 }
+
+
+# Guides that suit a page about buildings (owner, 10 Nov 2026): a student looking up a building, an architect or a style is
+# usually making a precedent study, a concept diagram or a jury board. Building pages show them in the Studio FGA banner,
+# architect and hub pages as a block in the left column (study_guides_blk). Paths are from the site root.
+STUDY_GUIDES = [
+    ('How to do a precedent study', 'guides/precedent-study/'),
+    ('How to lay out an A1 board', 'studio/guides/how-to-lay-out-an-a1-architecture-board/'),
+    ('Concept diagram ideas', 'studio/guides/architecture-concept-diagram-ideas/'),
+    ('Jury presentation tips', 'studio/guides/architecture-jury-presentation-tips/'),
+]
+
+
+def study_guides(up):
+    return ' · '.join(f'<a href="{up}{h}">{e(t)}</a>' for t, h in STUDY_GUIDES)
+
+
+def study_guides_blk(up):
+    """The guides block in the left column of architect and hub pages."""
+    return (f'<section class="blk guides"><h2>Guides for your project</h2><p class="sim">{study_guides(up)}</p>'
+            f'<p class="hint"><a href="{up}guides/">All guides →</a></p></section>')
 
 
 def studio_banner(up):
     s = STUDIO_BANNER
     return (f'<aside class="block studio-banner" aria-labelledby="studio-banner-h" data-nosnippet><div class="sb-box">'
             f'<h2 id="studio-banner-h">{e(s["heading"])}</h2><p>{e(s["text"])}</p>'
-            f'<a class="sb-go" href="{e(up + s["link"])}">{e(s["link_text"])}</a></div></aside>\n')
+            f'<a class="sb-go" href="{e(up + s["link"])}" target="_blank" rel="noopener">{e(s["link_text"])}</a>'
+            f'<p class="sb-guides">Free guides: {study_guides(up)}</p></div></aside>\n')
 
 
 def legal_foot(up):
@@ -303,7 +330,7 @@ def legal_foot(up):
 FOOT = """<footer class="foot" data-nosnippet>
   <p>Photos are public domain or Creative Commons, credited under each photo and sourced from Wikimedia Commons; a few historic drawings and photos come from the Art Institute of Chicago (public domain).</p>
   <p><a href="{up}">Find Great Architecture</a> · <a href="{up}buildings/">All buildings</a></p>
-  <p><a href="{up}studio/?ref=footer">Studio FGA: make an architecture presentation board from your own drawings →</a></p>
+  <p><a href="{up}studio/?ref=footer" target="_blank" rel="noopener">Studio FGA: make an architecture presentation board from your own drawings →</a></p>
   {legal}
 </footer>
 {dock}
@@ -345,7 +372,8 @@ def guide_links():
     if not gs:
         return ''
     lists = sorted((json.loads(f.read_text()) for f in (ROOT / 'tools' / 'lists').glob('*.json')), key=lambda g: g['published'])
-    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="guides/{g["slug"]}/">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n'
+    # A guide folded into a Studio FGA guide links to its new home (guide_pages.moved).
+    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="{g["moved_to"].lstrip("/") if g.get("moved_to") else "guides/" + g["slug"] + "/"}">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n'
             + ('  <h3><a href="books/">Reading lists</a></h3>\n  <p>' + ' · '.join(f'<a href="books/{g["slug"]}/">{e(g["title"])}</a>' for g in lists) + '</p>\n' if lists else ''))
 
 
@@ -715,6 +743,8 @@ KEEP = ({l.strip() for l in KEEP_FILE.read_text().splitlines() if l.strip() and 
 # Perplexity, Gemini and Copilot answers). The AI crawlers are named so a later "Disallow" for one is a one-line change.
 ROBOTS = """User-agent: *
 Allow: /
+# The wall's own search results (/?q=…) are not pages to index (owner, 10 Nov 2026)
+Disallow: /*?q=
 
 # AI assistants and their search: welcome
 User-agent: GPTBot
@@ -730,6 +760,7 @@ User-agent: Applebot-Extended
 User-agent: Bingbot
 User-agent: CCBot
 Allow: /
+Disallow: /*?q=
 
 Sitemap: {base}sitemap.xml
 """
@@ -935,20 +966,20 @@ def stamp_wall():
     instead of waiting for their cached copy to expire."""
     page = SITE / 'index.html'
     html = page.read_text()
-    for name in ('theme.css', 'theme.js', 'styles.css', 'search.css', 'data/wall.js', 'data/names.js', 'data/architects.js', 'data/pritzker.js', 'data/filters.js', 'data/world.js', 'data/books.js', 'data/book_lines.js', 'data/swipe.js', 'data/arch_pages.js', 'search.js', 'app.js', 'searchbox.js', 'filter.js', 'rows.js', 'map.js', 'ai.css'):
+    for name in ('theme.css', 'theme.js', 'styles.css', 'search.css', 'data/wall.js', 'data/names.js', 'data/architects.js', 'data/pritzker.js', 'data/filters.js', 'data/world.js', 'data/books.js', 'data/book_lines.js', 'data/swipe.js', 'data/arch_pages.js', 'search.js', 'app.js', 'searchbox.js', 'filter.js', 'rows.js', 'map.js', 'ai.css', 'share.css', 'share.js'):
         html = re.sub(r'(["\'])' + re.escape(name) + r'(\?v=[0-9a-f]*)?\1', lambda m: f'{m.group(1)}{name}?v={fingerprint(SITE / name)}{m.group(1)}', html)
     page.write_text(html)
     play = SITE / 'play' / 'index.html'  # the game page: its own script and styles, and the buildings it asks about
     if play.exists():
         html = play.read_text()
-        for name, path in (('../theme.css', SITE / 'theme.css'), ('../theme.js', SITE / 'theme.js'), ('play.css', SITE / 'play' / 'play.css'), ('play.js', SITE / 'play' / 'play.js'), ('../data/buildings.js', SITE / 'data' / 'buildings.js'), ('../data/links.js', SITE / 'data' / 'links.js'), ('../data/architects.js', SITE / 'data' / 'architects.js'), ('../data/names.js', SITE / 'data' / 'names.js'), ('../ai.css', SITE / 'ai.css'), ('../ai.js', SITE / 'ai.js')):
+        for name, path in (('../theme.css', SITE / 'theme.css'), ('../theme.js', SITE / 'theme.js'), ('play.css', SITE / 'play' / 'play.css'), ('play.js', SITE / 'play' / 'play.js'), ('../data/buildings.js', SITE / 'data' / 'buildings.js'), ('../data/links.js', SITE / 'data' / 'links.js'), ('../data/architects.js', SITE / 'data' / 'architects.js'), ('../data/names.js', SITE / 'data' / 'names.js'), ('../ai.css', SITE / 'ai.css'), ('../ai.js', SITE / 'ai.js'), ('../share.css', SITE / 'share.css'), ('../share.js', SITE / 'share.js')):
             html = re.sub(r'(["\'])' + re.escape(name) + r'(\?v=[0-9a-f]*)?\1', lambda m: f'{m.group(1)}{name}?v={fingerprint(path)}{m.group(1)}', html)
         play.write_text(html)
     for extra in ('privacy', 'terms', 'pricing', 'refunds', 'contact'):
         page = SITE / extra / 'index.html'
         if page.exists():
             html = page.read_text()
-            for name, path in (('../theme.css', SITE / 'theme.css'), ('../theme.js', SITE / 'theme.js'), ('../pages.css', SITE / 'pages.css'), ('../ai.css', SITE / 'ai.css'), ('../ai.js', SITE / 'ai.js')):
+            for name, path in (('../theme.css', SITE / 'theme.css'), ('../theme.js', SITE / 'theme.js'), ('../pages.css', SITE / 'pages.css'), ('../ai.css', SITE / 'ai.css'), ('../ai.js', SITE / 'ai.js'), ('../share.css', SITE / 'share.css'), ('../share.js', SITE / 'share.js')):
                 html = re.sub(r'(["\'])' + re.escape(name) + r'(\?v=[0-9a-f]*)?\1', lambda m: f'{m.group(1)}{name}?v={fingerprint(path)}{m.group(1)}', html)
             page.write_text(html)
 
@@ -1095,7 +1126,7 @@ def main():
     global TOTAL, CSS_V
     items = load()
     TOTAL = f'{len(items):,}'
-    CSS_V = fingerprint_all(SITE / 'pages.css', SITE / 'theme.css', SITE / 'theme.js', SITE / 'rows.js', SITE / 'popup.js', SITE / 'ai.css', SITE / 'ai.js')
+    CSS_V = fingerprint_all(SITE / 'pages.css', SITE / 'theme.css', SITE / 'theme.js', SITE / 'rows.js', SITE / 'popup.js', SITE / 'ai.css', SITE / 'ai.js', SITE / 'share.css', SITE / 'share.js')
     page = SITE / 'index.html'
     page.write_text(re.sub(r'<!-- about:start -->.*?<!-- about:end -->', lambda m: '<!-- about:start -->\n' + home_block(items) + '\n<!-- about:end -->',
                            page.read_text(), flags=re.S))
@@ -1131,19 +1162,29 @@ def main():
     (SITE / 'buildings' / 'index.html').write_text(outward(index_page(items)))
     if any(x.get('images') for x in items):
         og_image(items)
-    urls = [BASE, BASE + 'play/', BASE + 'studio/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [BASE + 'guides/'] + [f"{BASE}guides/{g['slug']}/" for g in GUIDES] + ([BASE + 'books/'] if LISTS else []) + [f"{BASE}books/{g['slug']}/" for g in LISTS] + studio_guide_urls()
+    urls = [BASE, BASE + 'play/', BASE + 'studio/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS))] if LISTS else []) + [(f"{BASE}books/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS] + studio_guide_urls()
+    # A building page that gained a write-up says when (writeups.json "added"), so search engines re-read it first.
+    changed = {f"{BASE}buildings/{b['id']}/": b['writeup']['added'] for b in items if b.get('writeup', {}).get('added')}
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                       + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+                                       + ''.join(sitemap_line(*u) if isinstance(u, tuple) else sitemap_line(u, changed.get(u)) for u in urls) + '</urlset>\n')
     (SITE / 'robots.txt').write_text(ROBOTS.format(base=BASE))
     icons()
     print(f'Built {len(items)} building pages, the index, og.jpg, sitemap.xml and robots.txt.')
 
 
+def sitemap_line(url, mod=None):
+    """One <url> line; guides carry their date as <lastmod> (the same line tools/build_guides.py writes)."""
+    return f'  <url><loc>{url}</loc><lastmod>{mod}</lastmod></url>\n' if mod else f'  <url><loc>{url}</loc></url>\n'
+
+
 def studio_guide_urls():
     """Studio FGA's guides (tools/build_guides.py writes them from tools/studio_guides/<slug>.md)."""
     src = Path(__file__).resolve().parent / 'studio_guides'
-    slugs = sorted(f.stem for f in src.glob('*.md')) if src.exists() else []
-    return ([BASE + 'studio/guides/'] if slugs else []) + [f'{BASE}studio/guides/{s}/' for s in slugs]
+    slugs = sorted(f.stem for f in src.glob('*.md') if not f.stem.isupper()) if src.exists() else []
+    if not slugs:
+        return []
+    import build_guides
+    return build_guides.sitemap_entries()
 
 
 if __name__ == '__main__':

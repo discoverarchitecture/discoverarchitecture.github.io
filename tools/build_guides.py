@@ -1,10 +1,12 @@
 """Studio FGA guides (site/studio/guides/): short, useful articles for architecture students, one search question each.
 
     python3 tools/build_guides.py          # rewrite site/studio/guides/index.html and every guide, and stamp ?v=
+    python3 tools/build_guides.py --flow preview   # the Studio cards in the free-preview flow's words (owner, 10 Nov 2026:
+                                                   # the default follows site/studio/config.js STUDIO_FLOW, "paywall" now)
 
 Each guide is a Markdown file in tools/studio_guides/<slug>.md, written by hand. Edit the .md, then rerun this; never edit
 the HTML. The file starts with a few `key: value` lines (slug, title, seo_title, description, kicker, published, related),
-then a line `---`, then the article:
+(add `updated: YYYY-MM-DD` when a guide changes a lot), then a line `---`, then the article:
 
     The first paragraph is the short answer, shown large under the title.
     ## A section            -> <h2>
@@ -27,12 +29,20 @@ in-text links ?ref=guides-text) so GoatCounter can tell them apart.
 
 The pages share the Studio look (../app.css, the same tokens as the legal pages from tools/build_studio.py) plus
 guides.css for the article parts. Rerun this after app.css or guides.css changes so the ?v= stamps follow them.
+
+It also puts every guide, with its date as <lastmod>, into site/sitemap.xml and rewrites the "## Studio FGA guides"
+list in site/llms.txt, so a new guide is findable as soon as it is merged (the deploy then tells Bing through IndexNow).
+Before writing a new guide, read tools/studio_guides/CHECKLIST.md.
 """
 import hashlib
 import html
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import share_html   # the Share button, the footer's social row and their <head> lines
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "tools", "studio_guides")
@@ -41,11 +51,22 @@ SITE = "https://findgreatarchitecture.com/studio/"
 OG_IMAGE = "https://findgreatarchitecture.com/studio/og.jpg?v=2"
 AUTHOR = {"@type": "Person", "name": "Akshat Pagaria", "jobTitle": "Architect", "alumniOf": "CEPT University"}
 PUBLISHER = {"@type": "Organization", "name": "Find Great Architecture", "url": "https://findgreatarchitecture.com/",
-             "logo": {"@type": "ImageObject", "url": "https://findgreatarchitecture.com/icon-512.png"}}
-CTA = "Studio FGA turns your drawings into a jury-ready A1 board and a 10–15 slide deck. Free preview first."
+             "logo": {"@type": "ImageObject", "url": "https://findgreatarchitecture.com/icon-512.png"},
+             "sameAs": [share_html.IG, share_html.YT]}
+# The Studio card's words in each flow (tools/studio_flow.py; site/studio/config.js STUDIO_FLOW). Flipping back to the free
+# preview: set the flow in config.js and rerun this (or run it with --flow preview).
+CARD_WORDS = {
+    "paywall": {"cta": "Studio FGA turns your drawings into a jury-ready A1 board and a 10–15 slide deck. Pay once, from $6.49. "
+                       "Not jury-ready? One free redo, or your money back within 7 days.",
+                "button": "Start · from $6.49", "small": "Pay once · free redo or money back", "bar": "Start", "nav": "Start"},
+    "preview": {"cta": "Studio FGA turns your drawings into a jury-ready A1 board and a 10–15 slide deck. Free preview first.",
+                "button": "Try Studio FGA free", "small": "Free preview · no login", "bar": "Try free", "nav": "Start free"},
+}
+FLOW = "paywall"   # set in main() from --flow or config.js
+CTA = CARD_WORDS[FLOW]["cta"]
 CTA_PIC = ('<img class="gcta-pic" src="/studio/og.jpg?v=2" width="1200" height="630" loading="lazy" decoding="async" '
            'alt="Before and after: a student\'s six rough drawing sheets, an arrow, and the finished A1 board made from them">')
-# The landing's sparkle (site/studio/app.js SPARK), so the button reads as the same "Start free" button.
+# The landing's sparkle (site/studio/app.js SPARK), so the button reads as the same button as the landing's.
 SPARK = ('<svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 '
          '10.5l6.3-2.2z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>')
 SITE_DIR = os.path.join(ROOT, "site")
@@ -56,9 +77,10 @@ FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght
          "9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&display=swap")
 FOOTLINE = ("Studio FGA is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · "
             "Payments handled by Dodo Payments, our merchant of record")
+GROUPS = ("Boards", "Drawings", "Juries", "Decks", "Portfolios", "Tools")
 INDEX_TITLE = "Guides for Architecture Students: Boards, Juries and Decks"
-INDEX_DESC = ("Practical guides for architecture students from an architect: A1 board layouts, plans and sections, "
-              "jury tips, jury decks, portfolios and AI tools.")
+INDEX_DESC = ("Practical guides for architecture students from an architect: A1 board layouts, templates, sheet sizes, "
+              "diagrams, site analysis, juries, decks and AI tools.")
 
 
 def esc(s):
@@ -200,7 +222,7 @@ def plain(s):
 def load():
     guides = []
     for name in sorted(os.listdir(SRC)):
-        if not name.endswith(".md"):
+        if not name.endswith(".md") or name[:-3].isupper():  # CHECKLIST.md and other notes in capitals are not guides
             continue
         raw = open(os.path.join(SRC, name), encoding="utf-8").read()
         head, body = raw.split("\n---\n", 1)
@@ -260,21 +282,22 @@ def head(title, desc, url, up, og_type, ld, css):
 <link rel="stylesheet" href="{up}app.css?v=0">
 <link rel="stylesheet" href="{css}?v=0">
 <script src="{up}../analytics.js"></script>
+{share_html.assets(up + "../")}
 """ + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld) + "</head>\n"
 
 
 def cta_button(ref, page):
     """The landing's shiny lime button. ?ref= tells GoatCounter where the visit came from; the click event says which page."""
     return (f'<a class="btn shiny" href="/studio/?ref={ref}" data-goatcounter-click="studio/guides/cta/{ref}/{page}" '
-            f'data-goatcounter-title="Studio · guides · {ref} · {page}">{SPARK}<span class="cta"><b>Try Studio FGA free</b>'
-            f'<small>Free preview · no login</small></span><span class="arrow" aria-hidden="true">→</span></a>')
+            f'data-goatcounter-title="Studio · guides · {ref} · {page}">{SPARK}<span class="cta"><b>{esc(CARD_WORDS[FLOW]["button"])}</b>'
+            f'<small>{esc(CARD_WORDS[FLOW]["small"])}</small></span><span class="arrow" aria-hidden="true">→</span></a>')
 
 
 def cta_card(where, page):
     """The card under the intro (where="top") and the closing box (where="end"): the same size, picture and button."""
     head = "Messy drawings → jury-ready board" if where == "top" else "Jury coming up? Get your A1 board and deck."
     return (f'<aside class="gcta gcta-{where}" aria-label="Studio FGA"><div class="gcta-pic-wrap">{CTA_PIC}</div>'
-            f'<div class="gcta-body"><p class="kicker">Studio FGA</p><p class="gcta-hd">{esc(head)}</p><p class="gcta-sub">{esc(CTA)}</p></div>'
+            f'<div class="gcta-body"><p class="kicker">Studio FGA</p><p class="gcta-hd">{esc(head)}</p><p class="gcta-sub">{esc(CARD_WORDS[FLOW]["cta"])}</p></div>'
             f'<div class="gcta-go">{cta_button("guides-" + where, page)}</div></aside>\n')
 
 
@@ -282,7 +305,7 @@ def cta_bar(page, js):
     """The slim bar at the bottom of the screen; guides.js shows it after the top card and remembers a close for the visit."""
     return (f'<div class="gbar" id="gbar" hidden><a class="gbar-go" href="/studio/?ref=guides-bar" '
             f'data-goatcounter-click="studio/guides/cta/guides-bar/{page}" data-goatcounter-title="Studio · guides · guides-bar · {page}">'
-            f'<span class="gbar-t">Jury coming up? <b>Get your A1 board + deck →</b></span><span class="gbar-btn">Try free</span></a>'
+            f'<span class="gbar-t">Jury coming up? <b>Get your A1 board + deck →</b></span><span class="gbar-btn">{esc(CARD_WORDS[FLOW]["bar"])}</span></a>'
             f'<button class="gbar-x" type="button" aria-label="Close this bar">×</button></div>\n'
             f'<script src="{js}?v=0" defer></script>\n')
 
@@ -292,12 +315,12 @@ def foot(up, bar=""):
              f'<a class="link" href="{up}privacy/">Privacy</a> · <a class="link" href="{up}refund/">Refund policy</a>')
     return (f'<footer class="lfoot wrap"><a class="logo" href="{up}"><i aria-hidden="true">✦</i>Studio FGA</a><p>{FOOTLINE}</p>'
             f'<p class="row">{links}</p>\n<p>Part of <a class="link" href="/">Find Great Architecture</a> · '
-            f'findgreatarchitecture.com/studio · @findgreatarchitecture</p></footer></main>\n{bar}</body>\n</html>\n')
+            f'findgreatarchitecture.com/studio · @findgreatarchitecture</p>{share_html.SOCIAL}</footer></main>\n{bar}</body>\n</html>\n')
 
 
 def topbar(up):
     return (f'<header class="top lnav"><a class="logo" href="{up}"><i aria-hidden="true">✦</i>Studio FGA</a>'
-            f'<span class="spacer"></span><a class="btn small on" href="{up}?ref=guides-nav#upload">Start free</a></header>\n')
+            f'<span class="spacer"></span><a class="btn small on" href="{up}?ref=guides-nav#upload">{esc(CARD_WORDS[FLOW]["nav"])}</a>{share_html.SHARE_BTN}</header>\n')
 
 
 def date_text(iso):
@@ -306,11 +329,65 @@ def date_text(iso):
     return f"{int(d)} {months[int(m) - 1]} {y}"
 
 
+def own_images(g):
+    """Absolute addresses of the guide's own pictures (up to three), for the Article data, so image search can show them."""
+    srcs = [src for kind, val in g["body"] if kind == "fig" for _, src in val["pics"]]
+    return ["https://findgreatarchitecture.com" + s for s in dict.fromkeys(srcs)][:3]
+
+
+def lastmod(g):
+    return g.get("updated", g["published"])
+
+
+def sitemap_entries(guides=None):
+    """[(address, lastmod)] for the guides index and every guide; build_pages.py writes the same lines into sitemap.xml."""
+    guides = guides if guides is not None else load()
+    if not guides:
+        return []
+    return ([(SITE + "guides/", max(lastmod(g) for g in guides))] +
+            [(f"{SITE}guides/{g['slug']}/", lastmod(g)) for g in sorted(guides, key=lambda g: g["slug"])])
+
+
+def sitemap_line(url, mod=None):
+    """One <url> line of sitemap.xml, the same in build_pages.py and here."""
+    return f"  <url><loc>{url}</loc><lastmod>{mod}</lastmod></url>\n" if mod else f"  <url><loc>{url}</loc></url>\n"
+
+
+def update_sitemap(guides):
+    """Puts every guide into site/sitemap.xml (with its date), so a new guide needs no full build_pages.py run."""
+    p = os.path.join(SITE_DIR, "sitemap.xml")
+    if not os.path.exists(p):
+        return
+    s = open(p, encoding="utf-8").read()
+    lines = "".join(sitemap_line(u, m) for u, m in sitemap_entries(guides))
+    pat = re.compile(r"(?:  <url><loc>" + re.escape(SITE) + r"guides/[^<]*</loc>(?:<lastmod>[^<]*</lastmod>)?</url>\n)+")
+    s = pat.sub(lambda m: lines, s, count=1) if pat.search(s) else s.replace("</urlset>", lines + "</urlset>")
+    open(p, "w", encoding="utf-8").write(s)
+
+
+def update_llms(guides):
+    """Rewrites the "## Studio FGA guides" part of site/llms.txt (the summary AI assistants read) from the guides."""
+    p = os.path.join(SITE_DIR, "llms.txt")
+    if not os.path.exists(p):
+        return
+    s = open(p, encoding="utf-8").read()
+    part = ("## Studio FGA guides\n\nPractical guides for architecture students, written by an architect (CEPT University):\n\n" +
+            "".join(f"- [{g['title']}]({SITE}guides/{g['slug']}/): {g['description']}\n" for g in guides) + "\n")
+    pat = re.compile(r"## Studio FGA guides\n.*?(?=^## |\Z)", re.S | re.M)
+    if pat.search(s):
+        s = pat.sub(lambda m: part, s, count=1)
+        first = s.index(part) + len(part)
+        s = s[:first] + pat.sub("", s[first:])  # a merge can leave an older copy of the section; keep one
+    else:
+        s = s.replace("## Browse buildings", part + "## Browse buildings", 1)
+    open(p, "w", encoding="utf-8").write(s)
+
+
 def guide_page(g, by_slug):
     slugs, up = set(by_slug), "../../"
     url = f"{SITE}guides/{g['slug']}/"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["description"],
-           "image": OG_IMAGE, "url": url, "mainEntityOfPage": url, "datePublished": g["published"],
+           "image": own_images(g) + [OG_IMAGE], "url": url, "mainEntityOfPage": url, "datePublished": g["published"],
            "dateModified": g.get("updated", g["published"]), "author": AUTHOR, "publisher": PUBLISHER, "inLanguage": "en"},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Studio FGA", "item": SITE},
@@ -320,7 +397,8 @@ def guide_page(g, by_slug):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]), "acceptedAnswer": {"@type": "Answer", "text": plain(" ".join(f["a"]))}}
             for f in g["faq"]]})
-    title = g["seo_title"] + " · Studio FGA" if len(g["seo_title"]) <= 52 else g["seo_title"]
+    # The brand only when the whole title still fits Google's ~60 characters; otherwise the search words matter more.
+    title = g["seo_title"] + " · Studio FGA" if len(g["seo_title"]) <= 47 else g["seo_title"]
     faq = ""
     if g["faq"]:
         faq = ('<section class="gfaq" aria-labelledby="faq"><h2 id="faq">Questions students ask</h2>' +
@@ -333,7 +411,9 @@ def guide_page(g, by_slug):
             f'<main class="land"><article class="wrap narrow gpage"><a class="link" href="../">← All guides</a>'
             f'<p class="kicker">Guide · {esc(g["kicker"])}</p><h1 class="big">{esc(g["title"])}</h1>'
             f'<p class="lede">{inline(g["lede"], slugs, "../")}</p>'
-            f'<p class="byline">By Akshat Pagaria, architect · <time datetime="{g["published"]}">{date_text(g["published"])}</time></p>\n'
+            f'<p class="byline">By Akshat Pagaria, architect · <time datetime="{g["published"]}">{date_text(g["published"])}</time>'
+            + (f' · updated <time datetime="{g["updated"]}">{date_text(g["updated"])}</time>' if g.get("updated", g["published"]) != g["published"] else "")
+            + '</p>\n'
             f'{cta_card("top", g["slug"])}'
             f'{render(g["body"], slugs, "../")}\n{faq}'
             f'{cta_card("end", g["slug"])}'
@@ -348,8 +428,11 @@ def index_page(guides):
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Studio FGA", "item": SITE},
               {"@type": "ListItem", "position": 2, "name": "Guides", "item": url}]}]
-    cards = "".join(f'<li class="card"><p class="kicker">{esc(g["kicker"])}</p><h2><a href="{g["slug"]}/">{esc(g["title"])}</a></h2>'
-                    f'<p>{esc(g["description"])}</p></li>' for g in guides)
+    # Grouped by topic (the guide's kicker), in this order; a topic not listed here goes at the end.
+    topics = [t for t in GROUPS if any(g["kicker"] == t for g in guides)] + sorted({g["kicker"] for g in guides} - set(GROUPS))
+    cards = "".join(f'<section class="ggroup" aria-labelledby="t-{t.lower()}"><h2 id="t-{t.lower()}">{esc(t)}</h2><ul class="glist">' +
+                    "".join(f'<li class="card"><h3><a href="{g["slug"]}/">{esc(g["title"])}</a></h3><p>{esc(g["description"])}</p></li>'
+                            for g in guides if g["kicker"] == t) + '</ul></section>' for t in topics)
     return (head("Guides for Architecture Students · Studio FGA", INDEX_DESC, url, up, "website", ld, "guides.css") +
             '<body data-screen="guides">\n<!-- Made by tools/build_guides.py from tools/studio_guides/*.md. Edit those, not this file. -->\n' +
             topbar(up) +
@@ -358,7 +441,7 @@ def index_page(guides):
             f'<p class="lede">Plain, practical advice on presentation boards, plans and sections, jury presentations and decks, '
             f'written by an architect. Each one works whether or not you ever use Studio FGA.</p>\n'
             f'{cta_card("top", "index")}'
-            f'<ul class="glist">{cards}</ul>\n'
+            f'{cards}\n'
             f'<p>For the whole process from idea to plot, with a real student board before and after, read '
             f'<a href="/guides/a1-presentation-board/">How to make an A1 architecture presentation board</a> on Find Great Architecture.</p>\n'
             f'{cta_card("end", "index")}</div>\n' +
@@ -380,6 +463,14 @@ def stamp(paths):
 
 
 def main():
+    global FLOW, CTA
+    import sys
+    import studio_flow
+    FLOW = sys.argv[sys.argv.index("--flow") + 1] if "--flow" in sys.argv else studio_flow.configured()
+    if FLOW not in CARD_WORDS:
+        raise SystemExit("--flow must be paywall or preview")
+    CTA = CARD_WORDS[FLOW]["cta"]
+    studio_flow.apply(FLOW)   # the guides' own sentences about Studio (tools/studio_guides/*.md) follow the flow too
     guides = load()
     by_slug = {g["slug"]: g for g in guides}
     for g in guides:
@@ -399,6 +490,9 @@ def main():
     written.append(p)
     print("wrote", os.path.relpath(p, ROOT))
     stamp(written)
+    update_sitemap(guides)
+    update_llms(guides)
+    print("updated site/sitemap.xml and site/llms.txt")
 
 
 if __name__ == "__main__":

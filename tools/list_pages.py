@@ -122,5 +122,5 @@ def build(mod=None):
 
 
 if __name__ == '__main__':
-    bp.CSS_V = bp.fingerprint_all(bp.SITE / 'pages.css', bp.SITE / 'theme.css', bp.SITE / 'theme.js', bp.SITE / 'rows.js', bp.SITE / 'popup.js', bp.SITE / 'ai.css', bp.SITE / 'ai.js')
+    bp.CSS_V = bp.fingerprint_all(bp.SITE / 'pages.css', bp.SITE / 'theme.css', bp.SITE / 'theme.js', bp.SITE / 'rows.js', bp.SITE / 'popup.js', bp.SITE / 'ai.css', bp.SITE / 'ai.js', bp.SITE / 'share.css', bp.SITE / 'share.js')
     print(len(build()), 'reading lists written')

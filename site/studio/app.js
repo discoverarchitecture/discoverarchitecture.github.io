@@ -1,13 +1,33 @@
 /* Studio FGA: the student's journey, screen by screen (findgreatarchitecture.com/studio).
-   upload -> questions (student or professional path) -> title block -> concept (optional, own words) -> free preview
+   upload -> questions (what you are making, an optional email, the title block, how far AI goes, the concept) -> [free preview]
    -> price -> Dodo checkout -> making -> result -> editor -> files -> rate.
+   The flow (config.js STUDIO_FLOW, owner 10 Nov 2026, studio D108): "paywall" goes from the last question straight to the
+   price (the server plans after payment, in the making step); "preview" keeps the free preview, every screen of it, as before.
    Every step talks to the Studio API (api.js; its address is in config.js). ?demo=1 runs the same screens offline
    on the sample project, as the approved prototype did, so the page works before the backend is live. */
 (function () {
   'use strict';
   const F = window.FGA, X = window.FGAExport, SAMPLE = window.SAMPLE, API = window.StudioAPI, LAY = window.FGALayout;
   const app = document.getElementById('app');
+  /* Studio FGA in plain words (how it works, what you get, pricing, FAQ, guides): written into index.html so search
+     engines and visitors read it before any script runs (owner, 10 Nov 2026, after Google left /studio/ out of its
+     index). The landing shows it after Pricing, where its own FAQ used to be; the app's other screens (upload, questions, editor…) leave it out. */
+  const STEXT = document.getElementById('studio-text');
   const DEMO = new URLSearchParams(location.search).get('demo') === '1';
+  /* the flow switch (config.js); ?flow=preview|paywall overrides it in the demo only, to walk both flows locally */
+  const FLOW = (() => { const q = DEMO && new URLSearchParams(location.search).get('flow'); const f = q || window.STUDIO_FLOW;
+    return f === 'preview' ? 'preview' : 'paywall'; })();
+  const PAYWALL = FLOW === 'paywall';
+  /* the demo's read of the sheets (D116): ?read=fail | none | slow | off walk the fallback to the three questions */
+  const READMODE = DEMO ? new URLSearchParams(location.search).get('read') : null;
+  /* the prices (config.js), and "$6.49" as the page writes them */
+  const PRICE = Object.assign({ nice: 6.49, great: 9.34 }, window.STUDIO_PRICES || {});
+  const usd = (v) => '$' + (Math.round(v * 100) % 100 ? Number(v).toFixed(2) : String(Math.round(v)));
+  const FROM = usd(Math.min(PRICE.nice, PRICE.great));
+  const GUARANTEE = 'Not jury-ready? One free redo, or your money back within 7 days.';
+  const PAY_CTA = ['Start · from ' + FROM, 'Pay once · free redo or money back'];   // the landing's button in the paywall flow
+  /* the email step's wording (owner, 10 Nov 2026), kept on the job as email_terms so we know who agreed to what */
+  const EMAIL_TERMS = '2026-11-10-v2';
   /* Owner view (owner, 6 Nov 2026): #view=<job>&exp=<unix>&sig=<hmac>, from "View their preview" on the admin page.
      It opens a student's job read-only: the status is read with the server's signature in place of the job token,
      this browser's storage is never read or written (the owner's own saved project stays as it was), and every
@@ -31,6 +51,57 @@
     try { if (window.goatcounter) window.goatcounter.no_onload = true; window.fgaEvent = undefined; } catch (e) { /* counting is optional */ }
   }
   const esc = F.esc;
+  /* Share button (top right) and the footer's Instagram / YouTube row, the same markup as every other page (tools/share_html.py);
+     ../share.js wires them by event delegation, ../share.css styles them */
+  const SHAREBTN = '<button type="button" class="fga-share" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4M8.2 13.2l7.6 4"/></svg><span class="fga-share-t">Share</span></button>';
+  const SOCIALROW = '<p class="fga-social" data-nosnippet><a href="https://www.instagram.com/findgreatarchitecture/" target="_blank" rel="noopener" data-social="instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8v.1"/></svg>Instagram</a><a href="https://www.youtube.com/@findgreatarchitecture" target="_blank" rel="noopener" data-social="youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.2 5 2.8-5 2.8z"/></svg>YouTube</a></p>';
+  /* ---------- loading (owner, 13 Nov 2026: "jury boards shuffling"). Four A1 sheets shuffle like a deck of cards, pure CSS (app.css,
+     .shuf). Wherever a board, slide or big picture loads, a box of its final shape holds the place (so nothing jumps) with
+     the sheets shuffling over it, until the picture is there. */
+  const SHUF = (cls) => '<span class="shuf' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+  const LDOV = (cls) => '<span class="ldov" aria-hidden="true">' + SHUF(cls) + '</span>';
+  /* a `.ldwrap` is ready (the shuffle fades) once half of its pictures have loaded, or failed, or 6 s have passed (a picture that is
+     still pending then is told to load now, lazy or not). Three rules that keep a preview from ever sitting blank (owner, 15 Nov
+     2026: "where are the pages???"):
+       - the wrapper itself counts, not only the wrappers inside `root` (a thumbnail drawn later is its own `.ldwrap`);
+       - a box that is only reserved (data-rsv: no sheet drawn yet) is NOT ready, it keeps its shuffle until drawMini draws it;
+       - a picture that fails to load (404) is replaced by a plain neutral box with its title, never an endless shuffle. */
+  const LDWAIT = 6000;
+  function watchLoad(root) {
+    const r = root || document, ws = [...r.querySelectorAll('.ldwrap:not(.ready)')];
+    if (r.matches && r.matches('.ldwrap:not(.ready)')) ws.unshift(r);
+    ws.forEach((w) => {
+      if (w._ld || w.hasAttribute('data-rsv')) return;
+      w._ld = 1;
+      const imgs = [...w.querySelectorAll('img')], need = Math.max(1, Math.ceil(imgs.length / 2));
+      let have = 0, bad = 0, off = null;
+      const ready = () => { clearTimeout(off); w.classList.add('ready'); };
+      const ok = () => { if (++have >= need) ready(); };
+      const failed = () => {
+        if (++bad === imgs.length && !w.querySelector(':scope > .ldfail')) {
+          const t = w.dataset.ttl || (imgs[0] && imgs[0].alt) || 'Preview';
+          w.insertAdjacentHTML('beforeend', '<span class="ldfail" role="img" aria-label="' + esc(t) + '"><b>' + esc(t) + '</b></span>');
+        }
+        ok();
+      };
+      if (!imgs.length) { ready(); return; }
+      imgs.forEach((im) => {
+        if (im.complete && im.naturalWidth) ok();
+        else if (im.complete && im.currentSrc) failed();   // finished without a picture: a 404
+        else { im.addEventListener('load', ok, { once: true }); im.addEventListener('error', failed, { once: true }); }
+      });
+      /* after 6 s: show what there is, and tell pictures still pending to load now. A box far below the screen waits (its lazy pictures
+         load when it nears the screen), so it does not drop its shuffle for a white sheet nobody is looking at yet. */
+      let far = 0;
+      const give = () => {
+        const r = w.getBoundingClientRect(), vh = window.innerHeight;
+        if ((r.bottom < -vh * 2 || r.top > vh * 3) && ++far < 40) { off = setTimeout(give, 1500); return; }
+        imgs.forEach((im) => { if (!im.complete) im.loading = 'eager'; });
+        ready();
+      };
+      if (!w.classList.contains('ready')) off = setTimeout(give, LDWAIT);
+    });
+  }
 
   /* ---------------------------------------------------------- state */
   function freshP() {
@@ -54,9 +125,16 @@
   /* a picture's address outside the sheets: sample paths in the demo, full or blob: addresses live */
   const pic = (M, s) => /^(blob:|data:|https?:)/.test(s || '') ? s : F.srcOf(M || HP, s);
   const paid = () => !DEMO && !!(ST && ST.paid);
-  /* GoatCounter events (site/analytics.js), live app only and never with personal data: studio/preview (a free
-     preview asked for), studio/checkout (Pay pressed), studio/paid/<polish|transform> (back from Dodo, paid; once per job) */
+  /* GoatCounter events (site/analytics.js), live app only and never with personal data: studio/flow/<paywall|preview> (the
+     flow this visit saw, once per visit, so conversion can be compared before and after the switch), studio/preview (a free
+     preview asked for), studio/checkout (Pay pressed), studio/paid/<polish|transform> (back from Dodo, paid; once per job),
+     studio/making/<jury|review|site|precedent|portfolio|client> (question 1's answer, each time it is picked) */
   const track = (path, title) => { if (!DEMO && !VIEW && typeof window.fgaEvent === 'function') try { window.fgaEvent(path, title); } catch (e) { /* counting never breaks the app */ } };
+  (function countFlow() {
+    let seen = false;
+    try { seen = sessionStorage.getItem('studio-fga-flow-counted') === FLOW; sessionStorage.setItem('studio-fga-flow-counted', FLOW); } catch (e) { /* storage off: count it */ }
+    if (!seen) track('studio/flow/' + FLOW, 'Studio: flow ' + FLOW);
+  })();
   function trackPaid() {
     if (!ST || !ST.paid || !S.job || !S.payStarted || S.paidCounted === S.job.id) return;
     S.paidCounted = S.job.id; saveS();
@@ -127,6 +205,11 @@
     'A slice': '<path d="M12 3v9h9A9 9 0 1 1 12 3z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/>',
     'Final only': '<rect x="3" y="3" width="18" height="18"/><rect x="7" y="7" width="10" height="10"/>',
     'Student': '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5M22 9v6"/>',
+    'Jury board': '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M7 7h10v6H7zM7 16h4M13 16h4"/>',
+    'Design review': '<path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3M4 20h16"/>',
+    'Site analysis': '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
+    'Precedent / case study': '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l6 6M8 12V9l2.5-2L13 9v3"/>',
+    'Portfolio page': '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="8.5" r="1.4"/>',
     'Professional / firm': '<path d="M4 21V5l8-3v19M12 9h8v12M2 21h20M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/>',
     '1st–2nd': '<path d="M3 20h18M3 20v-5h6v5"/>',
     '3rd': '<path d="M3 20h18M3 20v-5h6v-5h6v10"/>',
@@ -152,7 +235,12 @@
   /* Question bank (prompts/INTAKE_QUESTIONS.md v2, D80). The ten v1 questions keep their wording and order;
      the professional path reuses six of them with "ours" wording. */
   const QB = {
-    who: { k: 'You', q: 'Who’s presenting?', sub: 'Students and practices get slightly different questions.', o: [['Student', 'Student questions: year, crit, jury'], ['Professional / firm', 'Practice questions: client, stage, room']] },
+    /* question 1 since 10 Nov 2026 (the studio project's D109): what the board and deck are for. Client presentation is the
+       practice's path (firm name, "our design"); the others are a student's. The key is what the API takes as `making`. */
+    making: { k: 'Making', q: 'What are you making?', sub: 'So the layout and the words fit where it’s shown.', subs: true, noOther: true,
+      o: [['Jury board', 'A final studio jury or pin-up', null, 'jury'], ['Design review', 'Work in progress for your tutor or professor', null, 'review'],
+        ['Site analysis', 'Your site, mapped layer by layer', null, 'site'], ['Precedent / case study', 'Of an existing building', null, 'precedent'],
+        ['Portfolio page', 'One clean page for your portfolio', null, 'portfolio'], ['Client presentation', 'A practice presenting to a client', null, 'client']] },
     year: { k: 'Year', q: 'Which year are you in?', sub: 'Sets the vocabulary. A thesis gets a fuller story.', o: [['1st–2nd', 'Simple words, a clear story'], ['3rd', 'Studio vocabulary, a confident story'], ['4th–5th / thesis', 'A fuller story, research up front'], ['Masters', 'Precise language, the argument first']] },
     where: { k: 'Where', q: 'Where will this be shown?', sub: 'Sets how polished it gets.', o: [['Jury pin-up', 'Jury-ready finish, board and deck'], ['Design review', 'Lighter finish; your working story stays visible'], ['Portfolio', 'Tight edit, sized for a portfolio page'], ['Competition entry', 'One bold board with one strong hero'], ['Instagram / showcase', 'A punchy hero that crops to a square']] },
     word: { k: 'The one word', q: 'What one word do you want the jury to say?', sub: 'AI Studio leans the whole board that way.', o: [['“Beautiful”', 'Atmosphere first: big hero, mood renders'], ['“Clever”', 'Idea first: diagrams up front'], ['“Brave”', 'Gesture first: scale, contrast, few words'], ['“Thoughtful”', 'Site, people and process up front']] },
@@ -161,7 +249,15 @@
     hero: { k: 'Hero', q: 'What’s the hero of your project?', sub: 'Decides which diagrams AI Studio proposes.', o: [['The big idea', 'Leads with a concept diagram'], ['Form & structure', 'Leads with an axonometric and a section'], ['Site & context', 'Leads with the site plan and context'], ['People & life', 'Leads with views full of people']] },
     proud: { k: 'Proudest', q: 'Which drawing are you proudest of?', sub: 'AI Studio found these in your files. Your pick gets the biggest slot.', thumbs: true, o: null },
     pers: { k: 'Personality', q: 'Your project’s personality?', sub: 'Pre-picks a style. You can change it later.', o: [['Poetic', 'Pastel Collage style, soft light'], ['Rational', 'Minimal style, crisp grid'], ['Bold', 'Crisp style, strong contrast'], ['Rooted', 'Warm Editorial style, earthy tones']] },
-    ai: { k: 'How much AI', q: 'How far should AI go with your drawings?', sub: 'This also picks Polish or Transform.', o: [['Keep my design, polish it', 'Polish: your drawings, cleaned up'], ['Polish them', 'Polish: cleaned and polished'], ['Transform them', 'Transform: the hero view is re-rendered'], ['Surprise me', 'Transform: AI Studio picks what to re-render']] },
+    /* D119 (owner, 12 Nov 2026): the building program is a tap list. The label is sent as the program; "Something else"
+       sends "Other" (AI Studio reads it from the drawings, and the title block keeps an editable placeholder). */
+    prog: { k: 'Program', q: 'Building program?', sub: 'What the building is for.', noOther: true,
+      o: [['Housing', 'Homes, flats, student or social housing', null, 'Housing'], ['Cultural / museum', 'Museum, gallery, theatre, library', null, 'Cultural / museum'],
+        ['Education', 'School, college, studios', null, 'Education'], ['Community centre', 'A place for a neighbourhood to meet', null, 'Community centre'],
+        ['Office / commercial', 'Workplace, shops, market', null, 'Office / commercial'], ['Hospitality', 'Hotel, restaurant, hostel', null, 'Hospitality'],
+        ['Health', 'Clinic, hospital, care home', null, 'Health'], ['Mixed use', 'Several uses in one building', null, 'Mixed use'],
+        ['Public space', 'Square, park, landscape, pavilion', null, 'Public space'], ['Something else', 'AI Studio reads it from your drawings', null, 'Other']] },
+    ai: { k: 'How much AI', q: 'How far should AI go with your drawings?', sub: 'This also picks Polish or Transform.', noOther: true, o: [['Keep my design, polish it', 'Polish: your drawings cleaned up, lit and polished'], ['Transform them', 'Transform: the hero view is re-rendered'], ['Surprise me', 'Transform: AI Studio picks what to re-render']] },   // one Polish choice (owner, 10 Nov 2026)
     words: { k: 'How many words', q: 'How much should your board talk?', sub: 'Sets the word budget.', o: [['Maximum drawings, limited text', 'Titles and labels only'], ['Captions + 3 ideas', 'Captions plus your 3 key ideas'], ['Elaborate writing', 'The full story, on board and deck'], ['AI decides', 'AI Studio picks the right amount for your project']] },
     proc: { k: 'Process', q: 'How much process to show?', sub: 'Adds a process strip, or not.', o: [['A lot, it’s the story', 'Process strip on the board, plus process slides'], ['A slice', 'One small process strip'], ['Final only', 'Final drawings only']] },
     pwhere: { k: 'Where', q: 'Where will this be shown?', sub: 'Sets the template and the polish.', o: [['Client presentation', 'The deck leads, the board backs it up'], ['Competition entry', 'One bold board, unbranded'], ['Approval / planning submission', 'Clear, factual sheets, drawings first'], ['Website & portfolio', 'Tight edit, sized for screens'], ['Awards entry', 'The strongest images, a short story']] },
@@ -181,8 +277,15 @@
   }
   QB.proud.o = proudOpts();
   const PRO = { hero: { q: 'What’s the hero of the project?' }, pers: { q: 'The project’s personality?' }, ai: { q: 'How far should AI go with the drawings?', o0: 'Keep our design, polish it' }, words: { q: 'How much should the board talk?' } };
-  const PATHS = { student: ['who', 'year', 'where', 'word', 'aud', 'crit', 'hero', 'proud', 'pers', 'ai', 'words', 'proc', 'cname', 'ctitle', 'cloc', 'cprog', 'concept'],
-    pro: ['who', 'pwhere', 'stage', 'room', 'hero', 'proud', 'pers', 'ai', 'words', 'proc', 'firm', 'cname', 'ctitle', 'cloc', 'cprog', 'concept'] };
+  /* The short flow (owner, 6 Nov 2026), the same for students and practices: what you are making (question 1 since 10 Nov
+     2026, replacing "who is presenting"; a client presentation is the practice's path), an optional email, the title block,
+     how far AI goes (it pre-picks Polish or Transform) and the concept. The other questions are no longer asked: the
+     server sends them to the pipeline as "AI decides", and AI Studio picks the hero drawing itself. */
+  /* D118-D121 (owner, 12 Nov 2026: "only have mcqs"): every question before payment is a tap, except the optional email.
+     The name is typed in the editor after payment; the title and location come only from the read of the sheets (the card,
+     shown only when a title was read); the program and the concept are tap lists. */
+  const PATHS = { student: ['making', 'email', 'ccard', 'prog', 'ai', 'concept'],
+    pro: ['making', 'email', 'ccard', 'prog', 'ai', 'concept'] };
   /* the title block, one fact per screen (owner, 28 Oct): field, question, example */
   const CARD = { cname: ['name', () => isPro() ? 'Your name or firm' : 'Your name', () => isPro() ? 'e.g. Morgan & Lee Architects' : 'e.g. Alex Morgan'],
     ctitle: ['title', () => 'Project title?', () => 'e.g. A Community Centre for Market Vendors'],
@@ -200,34 +303,117 @@
     return cap1(v);
   }
   const FIXNOTE = 'We correct spelling and grammar, never the meaning.';
-  const isPro = () => S.ans.who === 1;
-  const path = () => PATHS[isPro() ? 'pro' : 'student'];
+  /* what the student is making (question 1): its API key, or null before it is answered */
+  const MAKING = QB.making.o.map((o) => o[3]);
+  const making = () => typeof S.ans.making === 'number' ? MAKING[S.ans.making] || null : null;
+  const isPro = () => making() === 'client';
+  /* D116 (owner, 12 Nov 2026): the title, location and program read from the sheets. The read starts when the student
+     presses Next on the upload screen (POST /jobs/{id}/read-card) and runs while they answer questions 1 and 2. When it
+     found at least a title, questions 4-6 become one card ("We read this from your sheets. Right?"); when it failed, found
+     nothing, is switched off, or is still running about 8 s after it started when they reach that step, the three
+     questions stay as they were. S.cardMode: undefined (not decided yet), 'card' or 'questions'. */
+  const READ_WAIT_MS = 8000;
+  let RD = null;   // {sig, t0, res}: the read for these drawings; res is the server's answer, null while it runs
+  /* the card step is in the path once the read found a title, and while it may still (so the counter reads "n / 6");
+     without a title the path is five steps */
+  const path = () => { const p = PATHS[isPro() ? 'pro' : 'student'];
+    const card = S.cardMode ? S.cardMode === 'card' : !(readDone() && !readTitle()) && !!RD;
+    return card ? p : p.filter((k) => k !== 'ccard'); };
+  function startRead() {
+    const sig = DEMO ? 'demo' : fileSig();
+    if (RD && RD.sig === sig) return;
+    RD = { sig, t0: Date.now(), res: null };
+    if (!S.fromHeard) S.cardMode = undefined;   // new drawings: decide again (a cached read on the server costs nothing)
+    const mine = RD;
+    if (DEMO) {   // the demo simulates a read of the sample's sheets: a title and a location, no program written
+      if (READMODE === 'off') { mine.res = { status: 'off' }; return; }
+      setTimeout(() => { mine.res = READMODE === 'fail' ? { status: 'failed' } : READMODE === 'none' ? { status: 'empty', values: {} }
+        : { status: 'done', values: { project_title: SAMPLE.name, location: 'Law Garden, Ahmedabad', program: null } }; }, READMODE === 'slow' ? 30000 : 1200);
+      return;
+    }
+    if (!S.job || !API.readCard || VIEW) { mine.res = { status: 'off' }; return; }
+    API.readCard(S.job).then((r) => { mine.res = r.ok && r.data ? r.data : { status: 'failed' }; });
+  }
+  const readDone = () => !!(RD && RD.res);
+  const readTitle = () => readDone() && RD.res.status === 'done' && RD.res.values && RD.res.values.project_title ? RD.res.values : null;
+  /* decide card or questions now (the read is back, or ran past its time); fills only the fields still empty */
+  function settleCard() {
+    if (S.cardMode) return;
+    const v = readTitle();
+    S.cardMode = v ? 'card' : 'questions';
+    S.read = v ? { title: v.project_title || '', loc: v.location || '', prog: v.program || '' } : null;
+    S.cardOk = null;   // [Yes] or [Not quite], once answered
+    const pj = v && v.program ? progFromText(v.program) : -1;   // D119: a program read on the sheets pre-selects its option
+    if (pj >= 0 && S.ans.prog === undefined) S.ans.prog = pj;
+    track('studio/readcard/' + S.cardMode, 'Studio: title block ' + (v ? 'read from the sheets' : 'asked'));
+    saveS();
+  }
+  /* the tap option a program read on the sheets matches (keywords), or -1 */
+  const PROG_WORDS = [/hous|home|flat|apartment|residen|dwelling|dorm|hostel|vivienda|habita|logement|konut/i, /museum|gallery|theat|cultur|library|librar|exhibit|museo|museu|musée|müze|kütüphane|biblio/i,
+    /school|college|universit|educat|campus|kindergarten|escuela|escola|école|okul/i, /communit|civic|neighbo|social cent|comunit|toplum/i,
+    /office|commerc|retail|shop|market|workplace|mercado|bureau|ofis|çarşı/i, /hotel|restaurant|café|cafe|hospitality|resort|hostería|otel/i,
+    /health|clinic|hospital|care|medical|salud|saúde|santé|sağlık/i, /mixed|multi-?use|uso mixto|uso misto|karma/i, /park|square|plaza|landscape|pavilion|public space|praça|meydan/i];
+  const progFromText = (t) => PROG_WORDS.findIndex((re) => re.test(String(t || '')));
+  const progLabel = () => { const a = ans('prog'); return typeof a === 'number' && QB.prog.o[a] ? QB.prog.o[a][3] : ''; };
+  const workingTitle = () => { const m = making(); if (m === 'site') return 'Site analysis'; if (m === 'precedent') return 'Precedent study'; if (m === 'portfolio') return 'Portfolio page';
+    const l = progLabel(); return !l || l === 'Other' ? 'Architecture project' : l === 'Community centre' ? 'Community centre' : l.split(' / ')[0].replace('Mixed use', 'Mixed-use') + ' project'; };
+  /* on leaving the email step: wait for the read up to about 8 s from its start, then decide and go on */
+  function decideCard(done) {
+    if (S.cardMode) { done(); return; }
+    if (RD && !RD.res && Date.now() - RD.t0 < READ_WAIT_MS) {
+      const b = document.querySelector('[data-act="qnext"]');
+      if (b) { b.disabled = true; b.textContent = 'Reading your sheets…'; }
+      setTimeout(() => decideCard(done), 250);
+      return;
+    }
+    settleCard();
+    done();
+  }
   const curKey = () => path()[S.q - 1];
   function qd(k) {
     const b = QB[k], o = isPro() && PRO[k];
     return o ? Object.assign({}, b, { q: o.q }, o.o0 ? { o: [[o.o0, b.o[0][1]]].concat(b.o.slice(1)) } : {}) : b;
   }
   const ans = (k) => S.ans[k] === undefined ? null : S.ans[k];
-  const forcedUnbranded = () => isPro() && ans('pwhere') === 1;
-  /* C8 (D101): students can leave their name off the board; it is ticked for them when the entry is for a competition
-     (S.noName undefined = follow that; a tick or untick of their own wins until they change where it is shown) */
-  const autoNoName = () => !isPro() && ans('where') === 3;
-  const unbranded = () => isPro() ? (forcedUnbranded() || ans('firm') === 1) : (typeof S.noName === 'boolean' ? S.noName : autoNoName());
+  /* C8 (D101): anyone can leave their name off the board (the tick on the name step, both paths); "where it is shown"
+     and the firm question are no longer asked, so nothing ticks it for them */
+  const unbranded = () => S.noName === true;
+  /* the optional email step: the same address the payment step asks for (S.email), and the "about my board" tick */
+  const EMAIL_RE = /^[^@\s]{1,64}@[^@\s]{1,190}\.[A-Za-z]{2,}$/;
+  const qEmail = () => String(S.email || '').trim().toLowerCase();
   const cardOk = () => ['name', 'title', 'loc', 'prog'].every((f) => (S.card[f] || '').trim());
   /* D82: the concept is the student's own words, used exactly as typed (or none: Studio plans from the drawings) */
-  const concept = () => tidy('concept', S.concept);
+  const concept = () => '';   // D120: no typed concept before payment any more (tapped idea chips instead; a brief file still counts)
   const briefs = () => DEMO ? (S.briefs || []) : (S.files || []).filter((f) => f.kind === 'brief').map((f) => f.original || f.name);
-  const conceptLabel = () => S.fromHeard ? (paid() ? 'Save my answers' : 'Back to preview') : concept() ? 'See my preview' : 'Skip and see my preview';
+  /* the last question's button: on to the preview, or (paywall) on to pick a finish and pay */
+  const LASTLABEL = () => PAYWALL ? 'Pick my finish' : 'See my preview';
+  const conceptLabel = () => S.fromHeard ? (paid() ? 'Save my answers' : PAYWALL ? 'Back to pay' : 'Back to preview') : PAYWALL ? 'Pick my finish' : 'See my preview';
+  /* D122 (owner, 17 Nov 2026): the last question has two groups of taps, up to five in all: themes (language.CHIPS, hints for
+     the writer) and how to present it (making.FOCUS, each a real lever on the plan, the budgets, the board and the deck); then
+     one of three ways to answer: AI decides (the default), your own words (printed as typed), or the brief / concept note */
+  const CHIPS = ['Light', 'Landscape', 'Gathering', 'Heritage', 'Structure / material', 'Climate', 'Movement',
+    'Community', 'Sustainability', 'Water', 'Craft', 'Context / site', 'Threshold', 'Memory'];   // D120, D122 (language.CHIPS)
+  const OLD_CHIPS = CHIPS.slice(0, 7);   // what a server from before D122 takes (at most two)
+  const FOCUS = [['diagrams', 'Focus on diagrams'], ['captions', 'Focus on captions'], ['text_heavy', 'Text-heavy'],
+    ['image_led', 'Image-led, few words'], ['technical', 'Technical detail']];   // D122 (making.FOCUS)
+  const IDEAS_MAX = 5, OWN_MAX = 200;
+  const focusList = () => FOCUS.filter(([k]) => !(k === 'text_heavy' && making() === 'portfolio'));   // a portfolio page is few words
+  const focusOn = () => (S.focus || []).filter((k) => focusList().some(([f]) => f === k));
+  const themesOn = () => (S.chips || []).filter((c) => CHIPS.includes(c));
+  const ideasN = () => themesOn().length + focusOn().length;
+  const cmode = () => S.cmode || 'ai';   // nothing picked: AI decides
+  const ownWords = () => String(S.own || '').replace(/\s+/g, ' ').trim();
   const norm = (s) => String(s).toLowerCase().replace(/[“”"’']/g, '').trim();
   /* older answers (the sample's, a saved intake) use older labels: D84 renamed "Re-render to Great", D102 "Keep mine / ours, clean up" */
   const RENAMED = { 're-render to great': 'transform them', 'keep mine, clean up': 'keep my design, polish it', 'keep ours, clean up': 'keep our design, polish it' };
   const normA = (s) => { const n = norm(s); return RENAMED[n] || n; };
   const V1 = ['where', 'word', 'aud', 'crit', 'hero', 'proud', 'pers', 'ai', 'words', 'proc'];
   function studentAnswers() {
-    S.ans = { who: 0 }; S.oth = {};
+    S.ans = { making: 0 }; S.oth = {};
     Object.values(P.intake).forEach((v, i) => { const k = V1[i], j = QB[k].o.findIndex((o) => norm(o[0]) === normA(v) || norm(o[0]).startsWith(normA(v))); if (j >= 0) S.ans[k] = j; });
-    S.concept = 'Fabric as identity';
-    S.card = { name: S.card.name || '', title: SAMPLE.name, loc: 'Law Garden, Ahmedabad', prog: 'Community centre for the cloth market’s vendors' };
+    S.chips = ['Gathering', 'Heritage'];
+    S.ans.prog = QB.prog.o.findIndex((o) => o[3] === 'Community centre');
+    S.read = { title: SAMPLE.name, loc: 'Law Garden, Ahmedabad', prog: '' }; S.cardMode = 'card'; S.cardOk = true;
   }
   const said = (k) => { const a = ans(k); return a === null ? 'skipped' : a === 'other' ? '“' + S.oth[k] + '”' : qd(k).o[a][0]; };
   const heard = (k, fb) => { const a = ans(k); return a === null ? fb : a === 'other' ? 'Your words: “' + S.oth[k] + '”' : qd(k).o[a][1]; };
@@ -238,36 +424,74 @@
       const p = k === 'proud' ? hero : pics.find((x) => want.includes(x.use)) || hero;
       return p ? p.thumb : PLACE;
     }
-    return k === 'proud' ? (ans('proud') !== null && ans('proud') !== 'other' && QB.proud.o[ans('proud')] ? QB.proud.o[ans('proud')][2] : 'board/hero.jpg')
-      : ({ crit: 'board/street.jpg', room: 'board/street.jpg', word: 'board/model-roof.jpg', stage: 'board/model-roof.jpg', words: 'board/fabric.jpg', proc: 'board/sk1.jpg' })[k] || 'board/hero.jpg';
+    return k === 'proud' ? (ans('proud') !== null && ans('proud') !== 'other' && QB.proud.o[ans('proud')] ? QB.proud.o[ans('proud')][2] : 'board/hero.webp')
+      : ({ crit: 'board/street.webp', room: 'board/street.webp', word: 'board/model-roof.webp', stage: 'board/model-roof.webp', words: 'board/fabric.webp', proc: 'board/sk1.webp' })[k] || 'board/hero.webp';
   };
-  const tierFromAnswers = () => ans('ai') === 0 || ans('ai') === 1 ? 'nice' : 'great';
+  const tierFromAnswers = () => ans('ai') === 0 ? 'nice' : 'great';   // one Polish choice since 10 Nov 2026
 
   /* The answers as the API takes them (server/core/intake.py; prompts/INTAKE_QUESTIONS.md v2): the option's own words,
      {"other": text} for an Other box, nothing for a skipped question. */
-  const AKEY = { student: { year: 's2_year', where: 'q1_shown_at', word: 'q2_jury_word', aud: 'q3_impress', crit: 'q4_last_crit', hero: 'q5_hero', proud: 'q6_proudest', pers: 'q7_personality', ai: 'q8_ai_rework', words: 'q9_text', proc: 'q10_process' },
-    pro: { pwhere: 'q1_shown_at', stage: 'p3_stage', room: 'p4_room', hero: 'q5_hero', proud: 'q6_proudest', pers: 'q7_personality', ai: 'q8_ai_rework', words: 'q9_text', proc: 'q10_process', firm: 'p11_firm' } };
+  const AKEY = { student: { ai: 'q8_ai_rework' }, pro: { ai: 'q8_ai_rework' } };
   const plain = (s) => String(s).replace(/[“”"]/g, '').trim();
   function intakeBody() {
     const pro = isPro(), answers = {};
     QB.proud.o = proudOpts();
     Object.entries(AKEY[pro ? 'pro' : 'student']).forEach(([k, key]) => {
-      const a = k === 'firm' && forcedUnbranded() ? 1 : ans(k);
+      const a = ans(k);
       if (a === null) return;
       if (a === 'other') { const t = (S.oth[k] || '').trim(); if (t) answers[key] = { other: t.slice(0, 300) }; return; }
       const o = qd(k).o[a];
       if (o) answers[key] = k === 'proud' ? (o[3] || o[0]) : plain(o[0]);
     });
-    const c = S.card, body = { path: pro ? 'professional' : 'student', answers,
-      card: { name: String(c.name || '').trim(), project_title: tidy('title', c.title), project_location: tidy('loc', c.loc), program: tidy('prog', c.prog) } };
-    if (concept()) body.concept_text = concept();
-    if (unbranded()) body.no_name = true;
+    /* D118-D121: no name (typed in the editor after payment); the title and location only when the read's card was accepted;
+       the program is the tapped label ("Other" for "Something else"); the concept is up to two tapped idea chips */
+    const card = { program: progLabel() || 'Other' };
+    if (S.cardOk === true && S.read) { if (S.read.title) card.project_title = S.read.title; if (S.read.loc) card.project_location = S.read.loc; }
+    const body = { path: pro ? 'professional' : 'student', answers, card };
+    if (making()) body.making = making();   // question 1 (D109): the server checks it against the path
+    const th = themesOn().slice(0, IDEAS_MAX);   // D122: up to five taps in all, themes and focus together
+    body.concept_chips = th;
+    body.focus_chips = focusOn().slice(0, IDEAS_MAX - th.length);
+    body.concept_mode = cmode();
+    if (cmode() === 'own') body.concept_text = ownWords().slice(0, OWN_MAX);   // printed as typed; never an instruction
+    if (EMAIL_RE.test(qEmail())) { body.email = qEmail(); body.email_optin = !!S.optin; body.email_terms = EMAIL_TERMS; }
+    body.card_read = S.cardMode === 'card' ? 'card' : 'questions';   // D116: which the page showed; the server records what came from the read
+    body.language = boardLang();   // D117: the board's language (the site and the emails stay in English)
     return body;
   }
+  /* D117 (owner, 12 Nov 2026): the board's language, picked on the concept step ("Board in: English ▾"). Until the student
+     picks, it is guessed from the words read on their sheets (title, location, program), then the browser's language, else English. */
+  const LANGS = [['en', 'English'], ['es', 'Español'], ['pt', 'Português'], ['tr', 'Türkçe'], ['fr', 'Français']];
+  const wordsRe = (words) => new RegExp('(?<!\\p{L})(?:' + words + ')(?!\\p{L})', 'giu');   // whole words, accents included
+  const LANG_HINTS = {
+    tr: [/[ğışİŞĞ]/gu, wordsRe('ve|bir|için|merkezi|evi|yurdu|kültür|okulu|kütüphanesi|kütüphane|konutları|konut|meydanı|meydan|camii|cami|müzesi|müze|parkı|mahallesi')],
+    pt: [/[ãõ]|ção|ções/giu, wordsRe('do|da|dos|das|um|uma|com|centro|casa|escola|moradia|biblioteca|habitação|bairro|praça|cultural')],
+    es: [/[ñ¿¡]|ción|ciones/giu, wordsRe('del|el|los|las|un|una|con|centro|casa|escuela|vivienda|biblioteca|barrio|plaza|cultural')],
+    fr: [/[èêëœàùâ]/giu, wordsRe('du|des|le|les|un|une|avec|au|aux|centre|maison|école|logement|logements|bibliothèque|médiathèque|quartier|place')],
+    en: [wordsRe('the|of|and|for|with|a|an|centre|center|house|school|library|housing|community|museum|market|hall|pavilion|park')] };
+  function guessLang() {
+    const r = S.read || (readTitle() ? { title: RD.res.values.project_title, loc: RD.res.values.location, prog: RD.res.values.program } : {});
+    const t = [r.title, r.loc, r.prog].filter(Boolean).join(' ');   // what the read found on the sheets (nothing is typed now)
+    const sc = {};
+    Object.keys(LANG_HINTS).forEach((k) => { sc[k] = LANG_HINTS[k].reduce((n, re) => n + (t.match(re) || []).length, 0); });
+    const nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
+    const best = Math.max(...Object.values(sc));
+    if (best >= 2) {
+      const top = Object.keys(sc).filter((k) => sc[k] === best);
+      return top.includes(nav) ? nav : top[0];
+    }
+    return LANGS.some(([c]) => c === nav) ? nav : 'en';
+  }
+  const boardLang = () => S.lang || guessLang();
+  const langPick = () => { const cur = boardLang();
+    return '<div class="langpick"><label for="lang">Board in:</label><span class="langsel-wrap"><select id="lang" class="langsel" aria-label="Language of your board and deck">' +
+      LANGS.map(([c, n]) => '<option value="' + c + '"' + (c === cur ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></span></div>'; };
   /* the other way: a saved intake (status "intake") back into the screens, e.g. on a new device from the receipt link */
   function fromIntake(it) {
     if (!it) return;
-    S.ans = { who: it.path === 'professional' ? 1 : 0 }; S.oth = {};
+    /* an intake from before question 1 had no `making`: a practice's reads as a client presentation, a student's as a jury board */
+    const mk = MAKING.indexOf(it.making || (it.path === 'professional' ? 'client' : 'jury'));
+    S.ans = { making: mk >= 0 ? mk : 0 }; S.oth = {};
     QB.proud.o = proudOpts();
     Object.entries(AKEY[it.path === 'professional' ? 'pro' : 'student']).forEach(([k, key]) => {
       const v = it[key];
@@ -278,8 +502,15 @@
     });
     const c = it.card || {};
     S.card = { name: c.name || '', title: c.project_title || '', loc: c.project_location || '', prog: c.program || '' };
-    S.concept = it.concept_text || '';
-    if (typeof it.no_name === 'boolean' && it.path !== 'professional') S.noName = it.no_name === autoNoName() ? undefined : it.no_name;
+    const pj = QB.prog.o.findIndex((o) => o[3] === c.program);
+    if (pj >= 0) S.ans.prog = pj; else if (c.program) { const g = progFromText(c.program); S.ans.prog = g >= 0 ? g : QB.prog.o.length - 1; }
+    S.chips = (it.concept_chips || []).filter((c) => CHIPS.includes(c)).slice(0, IDEAS_MAX);
+    S.focus = (it.focus_chips || []).filter((k) => FOCUS.some(([f]) => f === k));   // D122
+    S.cmode = it.concept_mode || (it.concept_text ? 'own' : null); S.own = it.concept_text || '';
+    if (c.project_title) { S.read = { title: c.project_title, loc: c.project_location || '', prog: '' }; S.cardOk = true; }
+    if (typeof it.no_name === 'boolean') S.noName = it.no_name;
+    if (it.language) S.lang = it.language;   // D117
+    if (it.card_source && it.card_source.shown) S.cardMode = it.card_source.shown === 'card' ? 'card' : 'questions';   // D116
   }
 
   /* Demo only: put the typed title block and the chosen concept onto the sample board and deck (live, the build
@@ -287,23 +518,28 @@
   function applyIntake() {
     const np = F.clone(P), c = S.card, pages = [np.board].concat(np.slides), orig = freshP();
     const T = (pg, pred) => pg.texts.find(pred);
-    if (cardOk()) {
-      const title = tidy('title', c.title), old = np.tbTitle || SAMPLE.name;
+    /* D118-D121: the name is a red [Your name] placeholder until the editor; an unaccepted read leaves a working title */
+    const acc = S.cardOk === true && S.read, PHC = '#D33A2C';
+    const ph = (v, p) => v ? [v, false] : ['[' + p + ']', true];
+    {
+      const [title, tph] = ph(acc ? S.read.title : '', workingTitle()), old = np.tbTitle || SAMPLE.name;
       if (title !== old) pages.forEach((pg) => pg.texts.forEach((t) => (t.paras || []).forEach((p) => p.runs.forEach((r) => { r.t = r.t.split(old).join(title).split(old.toUpperCase()).join(title.toUpperCase()); }))));
       np.tbTitle = title;
-      const rows = [[isPro() ? 'Architect' : 'Student', c.name.trim()], ['Project', title], ['Location', tidy('loc', c.loc)], ['Program', tidy('prog', c.prog)]].filter((r, i) => i || !unbranded());
+      const pl = progLabel(), prog = pl && pl !== 'Other' ? pl : '';
+      const rows = [[isPro() ? 'Architect' : 'Student'].concat(ph('', isPro() ? 'Your name or firm' : 'Your name')), ['Project', title, tph],
+        ['Location'].concat(ph(acc ? S.read.loc : '', 'Project location')), ['Program'].concat(ph(prog, 'Program'))].filter((r, i) => i || !unbranded());
       const info = T(np.board, (t) => t.kind === 'info');
-      if (info) info.rows = rows.map(([k, v]) => ({ k, v, ph: false }));
+      if (info) info.rows = rows.map(([k, v, isPh]) => ({ k, v, ph: !!isPh }));
       np.slides.forEach((sl) => {
         const fr = sl.texts.filter((t) => t.name === 'info' && t.paras);
         if (fr.length === 2) {
           const kp = fr[0].paras[0], vp = fr[1].paras.find((p) => p.runs[0].c !== '#D33A2C') || fr[1].paras[0];
           fr[0].paras = rows.map(([k]) => Object.assign({}, kp, { runs: [Object.assign({}, kp.runs[0], { t: k.toUpperCase() })] }));
-          fr[1].paras = rows.map(([, v]) => Object.assign({}, vp, { runs: [Object.assign({}, vp.runs[0], { t: v, c: '#1D1D1B' })] }));
+          fr[1].paras = rows.map(([, v, isPh]) => Object.assign({}, vp, { runs: [Object.assign({}, vp.runs[0], { t: v, c: isPh ? PHC : '#1D1D1B' })] }));
         }
         sl.texts.filter((t) => t.name === 'credits').forEach((t) => {
           const r0 = t.paras[0].runs[0], sep = t.paras[0].runs.find((r) => r.t.trim() === '·') || r0;
-          const parts = (unbranded() ? [] : [c.name.trim()]).concat([tidy('prog', c.prog), tidy('loc', c.loc)]);
+          const parts = rows.filter(([k]) => k !== 'Project').map(([, v]) => v);
           t.paras = [Object.assign({}, t.paras[0], { runs: [].concat(...parts.map((v, i) => (i ? [Object.assign({}, sep)] : []).concat([Object.assign({}, r0, { t: v, c: '#1D1D1B' })]))) })];
         });
       });
@@ -361,12 +597,14 @@
       if (age < 1700) requestAnimationFrame(frame); else c.remove();
     })(t0);
   }
-  const STEP = { home: -1, upload: 0, q: 1, heard: 1, planning: 2, plan: 2, price: 3, making: 3, result: 4, edit: 4, files: 5, share: 6 };
+  const STEP = PAYWALL ? { home: -1, upload: 0, q: 1, heard: 1, planning: 2, plan: 2, price: 2, making: 2, result: 3, edit: 3, files: 4, share: 5 }
+    : { home: -1, upload: 0, q: 1, heard: 1, planning: 2, plan: 2, price: 3, making: 3, result: 4, edit: 4, files: 5, share: 6 };
+  const PAYAT = STEP.price;   // the step number of the pay screen (3 with a preview, 2 without)
   function top() {
-    const n = STEP[S.screen], back = (i) => i < n && n <= 3 && !paid() && (i < 2 || DEMO || PV);
-    const steps = ['Upload', 'Questions', 'Preview', 'Pay', 'Edit', 'Download', 'Share'].map((t, i) => '<span class="' + (i < n ? 'done' : i === n ? 'now' : '') + (back(i) ? ' back' : '') + '"' + (back(i) ? ' data-act="go" data-s="' + ['upload', 'q', 'plan'][i] + '" role="button" tabindex="0" title="Go back to ' + t + '"' : '') + '>' + (i < n ? '✓ ' : '') + t + '</span>').join('');
+    const n = STEP[S.screen], back = (i) => i < n && n <= PAYAT && !paid() && (i < 2 || DEMO || PV);
+    const steps = (PAYWALL ? ['Upload', 'Questions', 'Pay', 'Edit', 'Download', 'Share'] : ['Upload', 'Questions', 'Preview', 'Pay', 'Edit', 'Download', 'Share']).map((t, i) => '<span class="' + (i < n ? 'done' : i === n ? 'now' : '') + (back(i) ? ' back' : '') + '"' + (back(i) ? ' data-act="go" data-s="' + ['upload', 'q', 'plan'][i] + '" role="button" tabindex="0" title="Go back to ' + t + '"' : '') + '>' + (i < n ? '✓ ' : '') + t + '</span>').join('');
     return '<header class="top"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Studio FGA</a><nav class="steps hide-phone" aria-label="Steps">' + steps +
-      '</nav><span class="spacer"></span>' + (DEMO ? '<span class="chip sun">DEMO · SAMPLE PROJECT</span>' : '') + '</header>';
+      '</nav><span class="spacer"></span>' + (DEMO ? '<span class="chip sun">DEMO · SAMPLE PROJECT</span>' : '') + SHAREBTN + '</header>';
   }
 
   /* ---------------------------------------------------------- shared parts (landing and app use the same pieces) */
@@ -380,7 +618,7 @@
       : ['Up to 15 new images', 'Hero view, plans, sections and diagrams, redrawn by AI (up to 10 with Polish)'];
     const gets = [[ai[0], ai[1], 'key'], ['A1 board, print-ready', '594 × 841 mm on a clean grid'], ['Jury deck, ' + (nSl || 13) + ' slides', 'Contents first, one idea per slide'],
       ['Story and captions written', 'From your answers, checked against your drawings'], ['Labels, scale bars and north', 'Titles and drawing labels done for you'],
-      ['Files you can keep editing', 'PDF, PowerPoint and InDesign'], [tier === 'nice' ? 'Ready in under 10 minutes' : tier === 'great' ? 'Ready in about 5 minutes' : 'Ready in minutes', 'Plus one free redo within 7 days']];
+      ['Files you can keep editing', 'PDF, PowerPoint and InDesign'], [PAYWALL ? 'Ready in about 5–7 minutes' : tier === 'nice' ? 'Ready in under 10 minutes' : tier === 'great' ? 'Ready in about 5 minutes' : 'Ready in minutes', 'Free redo or money back within 7 days']];
     return gets.map((g, i) => [g[0], g[1], g[2] || '', ['spark', 'board', 'deck', 'text', 'north', 'files', 'clock'][i]]);
   }
   function getsList(tier, nSl, part) {
@@ -395,7 +633,7 @@
     files: '<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 19h3"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     noacct: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/><path d="M3 3l18 18"/>', redo: '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/>', lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>' };
   const dic = (k) => '<svg class="dic" viewBox="0 0 24 24" aria-hidden="true">' + DI[k] + '</svg>';
-  const TRUST = () => '<ul class="trust"><li>' + dic('noacct') + 'No account needed</li><li>' + dic('redo') + 'One free redo in 7 days</li><li>' + dic('lock') + 'Secure checkout · Dodo Payments</li></ul>';
+  const TRUST = () => '<ul class="trust"><li>' + dic('noacct') + 'No account needed</li><li>' + dic('redo') + 'Free redo or money back</li><li>' + dic('lock') + 'Secure checkout · Dodo Payments</li></ul>';
   /* board and deck side by side at equal weight (owner: "Deck & board both are important") */
   /* m: which model the thumbnails draw ('h' the sample, 'v' the preview, '' the project) */
   function sheets(nShow, extra, m) {
@@ -406,7 +644,7 @@
       show.map((x) => '<div><div class="sth" data-mini="slide:' + x.n + '"' + mm + ' data-w="170" data-fit="1" data-min="60"></div></div>').join('') + '</div></figure></div>';
   }
   const modelOf = (m) => m === 'h' ? HP : m === 'v' ? Q() : P;
-  const didCards = () => '<div class="didgrid">' + DID.map(([b, a, t, d]) => '<figure class="pair"><div class="pimgs"><div><img src="' + HP.base + b + '" alt="Before: ' + esc(t) + '" loading="lazy"><em>Before</em></div><span class="parrow" aria-hidden="true">→</span><div><img src="' + HP.base + a + '" alt="After: ' + esc(t) + '" loading="lazy"><em class="after">After</em></div></div><figcaption><b>' + t + '</b><span>' + d + '</span></figcaption></figure>').join('') + '</div>';
+  const didCards = () => '<div class="didgrid">' + DID.map(([b, a, t, d]) => '<figure class="pair"><div class="pimgs"><div class="ldwrap"><img src="' + HP.base + b + '" alt="Before: ' + esc(t) + '" width="4" height="3" loading="lazy" decoding="async">' + LDOV('xs') + '<em>Before</em></div><span class="parrow" aria-hidden="true">→</span><div class="ldwrap"><img src="' + HP.base + a + '" alt="After: ' + esc(t) + '" width="4" height="3" loading="lazy" decoding="async">' + LDOV('xs') + '<em class="after">After</em></div></div><figcaption><b>' + t + '</b><span>' + d + '</span></figcaption></figure>').join('') + '</div>';
   /* "about ₹950" beside a dollar price, in the visitor's own currency (owner, 5 Nov 2026). The country comes from
      the time zone first (many Indian students run en-US browsers), then the browser language. Rates: config.js. */
   const FX = (() => {
@@ -442,12 +680,70 @@
       const loc = 'en-' + (cur === 'EUR' && !EURO.includes(cc) ? 'IE' : cc);   // English page, local symbol, Latin digits
       const nf = new Intl.NumberFormat(loc, { style: 'currency', currency: cur, maximumFractionDigits: 0, minimumFractionDigits: 0 });
       const friendly = (v) => { const step = v < 100 ? 1 : v < 500 ? 10 : v < 5000 ? 50 : v < 50000 ? 100 : 1000; return Math.max(step, Math.round(v / step) * step); };
-      return { cur, about: (usd) => nf.format(friendly(usd * rate)) };
+      return { cur, fmt: (v) => nf.format(v), about: (usd) => nf.format(friendly(usd * rate)) };
     } catch (e) { return null; }
   })();
-  const aboutLocal = (usd) => FX ? '<span class="fx">about ' + FX.about(usd) + '</span>' : '';
-  const TIERS = { nice: ['Polish', 11, ['Your drawings cleaned up and lined up', 'Up to 10 new images', 'Captions, labels, scale bars and north', 'Board + deck: PDF, PowerPoint, InDesign']],
-    great: ['Transform', 16, ['Everything in the Polish option ($11)', 'Up to 15 new images', 'Hero view, plans and sections redrawn', 'New diagrams in the same family']] };
+  /* a country with its own price in Dodo (window.STUDIO_LOCAL_PRICES) shows that exact price; others show "about" */
+  const LOCALP = window.STUDIO_LOCAL_PRICES || {};
+  const LOCALTAX = window.STUDIO_LOCAL_TAX || {};
+  const aboutLocal = (usd) => {
+    if (!FX) return '';
+    const tier = usd === PRICE.nice ? 'nice' : usd === PRICE.great ? 'great' : null, fixed = tier && LOCALP[FX.cur] && LOCALP[FX.cur][tier];
+    const tx = LOCALTAX[FX.cur];
+    if (fixed && tx) return '<span class="fx">' + FX.fmt(Math.round(fixed * (1 + tx.rate))) + ' incl. ' + tx.label + '</span>';   // what Dodo's checkout totals, so no surprise
+    return fixed ? '<span class="fx">' + FX.fmt(fixed) + ' in ' + (FX.cur === 'INR' ? 'India' : 'your country') + '</span>' : '<span class="fx">about ' + FX.about(usd) + '</span>';
+  };
+  const taxNote = () => FX && LOCALTAX[FX.cur] && LOCALP[FX.cur] ? LOCALTAX[FX.cur].label + ' is included in the price shown.' : 'Local tax is added at checkout where it applies.';
+  const TIERS = { nice: ['Polish', PRICE.nice], great: ['Transform', PRICE.great] };
+
+  /* ---------- the pricing card (owner, 17 Nov 2026: detail that shows what the money pays for). One design for the landing's
+     Pricing and the pay screen. HONESTY: every line is what the studio pipeline does today (studio repo, read 17 Nov 2026):
+     the AI image counts (config.TIER_NEW_IMAGES), the models (config.FAL_ENDPOINTS, IMAGE_JOBS, HAIKU / SONNET), the ladder
+     (basics.treatment: Polish never re-renders plans or sections), upscaling (build.gate_upscale, SeedVR2), the deck length
+     (config.DECK_SLIDES; making.py portfolio 5-8), 6 images at once (config.FAL_PARALLEL), best of up to 3 (config.BEST_OF,
+     degraded by spend.py when an order runs short, hence "up to"), the art director (config.ART_DIRECTOR_ROUNDS), 5-7 minutes
+     (DECISIONS D108), the guarantee (legal/refund.md). Change a line only when the pipeline changes. No costs, caps or
+     margins here, no "most popular" (there are no sales to rank), no testimonials. */
+  const LADDER = [['Clean up', 'lime'], ['Re-render views', 'sun'], ['Re-render plans & sections', 'coral']];
+  const TCARD = {
+    nice: { promise: 'Your own drawings, cleaned up and finished.', amt: 'Up to 10 new AI images', reach: 2,
+      amtSub: 'Missing drawings, new views and your renders, polished',
+      rows: [['A1 board, print-ready', '594 × 841 mm'], ['Jury deck, 10–15 slides', '5–8 for a portfolio page'],
+        ['Missing plan or section drawn from your files', 'Building projects; not for a site analysis or precedent study', 'hl'], ['Story, captions, labels, scale bars and north'],
+        ['Small pictures upscaled for print', 'SeedVR2, 2–4×'], ['Board in English, Spanish, Portuguese, Turkish or French'],
+        ['Edit in your browser', 'PDF and PowerPoint, plus an InDesign file']],
+      speed: [['Ready in about 5–7 minutes'], ['Up to 6 images made at once'], ['Hero and key views: best of up to 3 tries'],
+        ['An AI art director checks the board and deck']] },
+    great: { tag: 'Most new images', promise: 'Your drawings re-rendered, plus more new ones.', amt: 'Up to 15 new AI images', reach: 3,
+      amtSub: '5 more than Polish, for re-renders, new views and diagrams',
+      note: 'Plans and sections are re-rendered when you answer “Transform them” or “Surprise me” (not for a site analysis or precedent study).',
+      plus: 'Only in Transform:',
+      incl: ['A1 board', 'Jury deck', 'Missing plan or section drawn', 'Story, captions and labels', 'Upscaled for print', '5 board languages', 'Editor, PDF, PowerPoint', 'Ready in 5–7 min'],
+      rows: [['Your hero, plans, sections and model photos re-rendered', '', 'hl'], ['New diagrams in the same family'],
+        ['More analysis diagrams for a precedent study']] }
+  };
+  const tcRow = ([b, s, hl]) => '<li' + (hl ? ' class="tc-hl"' : '') + '>' + TICK + '<span><b>' + b + '</b>' + (s ? '<small>' + s + '</small>' : '') + '</span></li>';
+  /* mode 'land': a Start button that pre-picks the tier; 'pay': the card picks the tier (data-act="tier") */
+  function tierCard(k, mode, sel) {
+    const c = TCARD[k], [name, price] = TIERS[k], other = TIERS.nice[0];
+    const ladder = '<div class="tc-blk"><p class="tc-lab">How far it goes</p><div class="tc-chips">' + LADDER.map(([t, col], i) => '<span class="lchip ' + (i < c.reach ? col : 'off') + '">' + t + (i < c.reach ? '' : '<span class="sr"> (not in ' + name + ')</span>') + '</span>').join('') + '</div>' +
+      (c.note ? '<p class="tc-note">' + c.note + '</p>' : '') + '</div>';
+    const models = '<div class="tc-blk"><p class="tc-lab">Image models</p><div class="tc-chips"><span class="mchip sun">Nano Banana 2</span><span class="mchip lilac">Seedream 4.5</span><span class="mchip lime">Qwen Image Edit</span></div>' +
+      '<p class="tc-lab">Reads your sheets and writes</p><div class="tc-chips"><span class="mchip coral">Claude Sonnet 5.5</span><span class="mchip coral">Claude Haiku 5.5</span></div></div>';
+    const btn = mode === 'pay' ? '<button class="btn tc-btn' + (sel ? ' on' : '') + '" data-act="tier" data-t="' + k + '" aria-pressed="' + !!sel + '">' + (sel ? TICK + name + ' picked' : 'Pick ' + name) + '</button>'
+      : '<button class="btn tc-btn" data-act="start" data-t="' + k + '">Start with ' + name + '</button>';
+    return '<div class="tc' + (sel ? ' sel' : '') + (mode === 'land' && c.tag ? ' feat' : '') + '"' + (mode === 'pay' ? ' data-act="tier" data-t="' + k + '"' : '') + '>' + (c.tag ? '<span class="tc-tag">' + c.tag + '</span>' : '') +
+      '<div class="tc-head"><span class="kicker">' + name + '</span><span class="price">' + usd(price) + '</span>' + aboutLocal(price) +
+      '<p class="tc-promise">' + c.promise + '</p></div>' +
+      '<div class="tc-body">' +
+      /* owner, 17 Nov 2026: make it obvious that Transform's price includes all of Polish */
+      (c.incl ? '<div class="tc-incl"><p class="tc-incl-h">' + TICK + 'Everything in ' + other + ', included</p><p class="tc-incl-s">' + c.incl.join(' · ') + '</p></div>' : '') +
+      '<div class="tc-amt"><b>' + SPARK + c.amt + '</b><small>' + c.amtSub + '</small></div>' + models + ladder +
+      (c.plus ? '<p class="tc-plus">' + c.plus + '</p>' : '') +
+      '<ul class="tc-rows">' + c.rows.map(tcRow).join('') + '</ul>' +
+      (c.speed ? '<p class="tc-lab">How it’s made</p><ul class="tc-rows">' + c.speed.map(tcRow).join('') + '</ul>' : '') +
+      '<div class="tc-foot"><p class="tc-guar">' + dic('redo') + 'One free redo, or money back within 7 days</p>' + btn + '</div></div></div>';
+  }
 
   /* ---------- composition preview (rule 26, D85; owner picked option 2 on 28 Oct, prototype b6c744c..d9a1f66).
      The final layout: slots from the student's drawings are shown faded with a bold label and an AI mark, slots
@@ -487,26 +783,26 @@
     const txt = (id, label, role) => Object.assign(at(P.board.texts.find((x) => x.id === id)), { label, role, source: 'text', image_url: null });
     const board = { ratio: BW / BH, h_mm: BH, slots: [txt('b-title', 'Title', 'title'), txt('b-info', 'Title block', 'info'), img('b-hero', 'Hero render', 'render', 'create'),
       txt('b-concept', 'Concept', 'concept'), txt('b-story', 'Story', 'text'), txt('b-ideas', 'Three ideas', 'text'),
-      img('b-sk1', 'Sketch', 'process', 'student', 'sheet-3.jpg', [.228, .036, .474, .338]), img('b-sk2', 'Sketch', 'process', 'student', 'sheet-3.jpg', [.228, .36, .474, .66]),
-      img('b-sk3', 'Sketch', 'process', 'student', 'sheet-3.jpg', [.228, .68, .474, .98]), img('b-fabric', 'Concept diagram', 'concept', 'student', 'sheet-3.jpg', [.609, .07, .987, .25]),
-      img('b-elev', 'Elevation', 'elevation', 'create'), img('b-model-court', 'Model photo', 'model', 'student', 'sheet-3.jpg', [.609, .507, .987, .74]),
-      img('b-model-fabric', 'Model photo', 'model', 'student', 'sheet-3.jpg', [.609, .75, .987, .99]), img('b-model-roof', 'Model photo', 'model', 'student', 'sheet-5.jpg', [.176, .548, .647, .99]),
-      img('b-site', 'Site plan', 'site', 'student', 'sheet-1.jpg', [.15, .225, .578, .97]), img('b-plan', 'Plan', 'plan', 'student', 'sheet-6.jpg'),
-      img('b-section', 'Section', 'section', 'student', 'sheet-5.jpg', [.005, .028, .995, .524]), img('b-street', 'Section perspective', 'view', 'create')] };
+      img('b-sk1', 'Sketch', 'process', 'student', 'sheet-3.webp', [.228, .036, .474, .338]), img('b-sk2', 'Sketch', 'process', 'student', 'sheet-3.webp', [.228, .36, .474, .66]),
+      img('b-sk3', 'Sketch', 'process', 'student', 'sheet-3.webp', [.228, .68, .474, .98]), img('b-fabric', 'Concept diagram', 'concept', 'student', 'sheet-3.webp', [.609, .07, .987, .25]),
+      img('b-elev', 'Elevation', 'elevation', 'create'), img('b-model-court', 'Model photo', 'model', 'student', 'sheet-3.webp', [.609, .507, .987, .74]),
+      img('b-model-fabric', 'Model photo', 'model', 'student', 'sheet-3.webp', [.609, .75, .987, .99]), img('b-model-roof', 'Model photo', 'model', 'student', 'sheet-5.webp', [.176, .548, .647, .99]),
+      img('b-site', 'Site plan', 'site', 'student', 'sheet-1.webp', [.15, .225, .578, .97]), img('b-plan', 'Plan', 'plan', 'student', 'sheet-6.webp'),
+      img('b-section', 'Section', 'section', 'student', 'sheet-5.webp', [.005, .028, .995, .524]), img('b-street', 'Section perspective', 'view', 'create')] };
     const S_ = (label, role, source, x, y, w, h, file, crop) => ({ label, role, source, x, y, w, h, image_url: file ? raw(file) : null, crop });
     const T_ = (label, x, y, w, h, role) => S_(label, role || 'text', 'text', x, y, w, h);
     const head = T_('Title', .04, .07, .5, .14, 'heading');
     const slides = [
       ['Cover', 'cover', ['Hero render · new', 'Project title and title block'], [S_('Hero render', 'render', 'create', .04, .08, .56, .84), T_('Title', .64, .1, .32, .26, 'title'), T_('Title block', .64, .7, .32, .18, 'info')]],
       ['Contents', 'contents', ['The sections, numbered'], [T_('Contents', .06, .1, .88, .78)]],
-      ['Brief & program', 'brief', ['Brief note', '1 brief sheet'], [head, T_('Brief', .04, .3, .38, .55), S_('Brief sheet', 'brief', 'student', .48, .3, .48, .55, 'sheet-2.jpg')]],
-      ['Site & context', 'site', ['1 site plan', 'Site note'], [head, S_('Site plan', 'site', 'student', .36, .24, .6, .7, 'sheet-1.jpg', [.15, .225, .578, .97]), T_('About the site', .04, .62, .28, .28)]],
-      ['Concept', 'concept', ['Concept note', '1 concept diagram'], [head, S_('Concept diagram', 'concept', 'student', .36, .26, .6, .5, 'sheet-3.jpg', [.609, .07, .987, .25]), T_('Concept', .04, .3, .28, .4, 'concept')]],
-      ['Process', 'process', ['2 sketches', '1 model photo'], [head, S_('Sketch', 'process', 'student', .04, .32, .29, .5, 'sheet-3.jpg', [.228, .036, .474, .338]), S_('Sketch', 'process', 'student', .355, .32, .29, .5, 'sheet-3.jpg', [.228, .36, .474, .66]), S_('Model photo', 'model', 'student', .67, .32, .29, .5, 'sheet-3.jpg', [.609, .507, .987, .74])]],
-      ['Plans', 'plan', ['1 plan', 'Plan note'], [head, S_('Plan', 'plan', 'student', .36, .1, .6, .84, 'sheet-6.jpg'), T_('About the plan', .04, .62, .28, .28)]],
-      ['Sections', 'section', ['1 section', 'Section note'], [head, S_('Section', 'section', 'student', .04, .27, .92, .5, 'sheet-5.jpg', [.005, .028, .995, .524]), T_('About the section', .04, .82, .5, .1)]],
+      ['Brief & program', 'brief', ['Brief note', '1 brief sheet'], [head, T_('Brief', .04, .3, .38, .55), S_('Brief sheet', 'brief', 'student', .48, .3, .48, .55, 'sheet-2.webp')]],
+      ['Site & context', 'site', ['1 site plan', 'Site note'], [head, S_('Site plan', 'site', 'student', .36, .24, .6, .7, 'sheet-1.webp', [.15, .225, .578, .97]), T_('About the site', .04, .62, .28, .28)]],
+      ['Concept', 'concept', ['Concept note', '1 concept diagram'], [head, S_('Concept diagram', 'concept', 'student', .36, .26, .6, .5, 'sheet-3.webp', [.609, .07, .987, .25]), T_('Concept', .04, .3, .28, .4, 'concept')]],
+      ['Process', 'process', ['2 sketches', '1 model photo'], [head, S_('Sketch', 'process', 'student', .04, .32, .29, .5, 'sheet-3.webp', [.228, .036, .474, .338]), S_('Sketch', 'process', 'student', .355, .32, .29, .5, 'sheet-3.webp', [.228, .36, .474, .66]), S_('Model photo', 'model', 'student', .67, .32, .29, .5, 'sheet-3.webp', [.609, .507, .987, .74])]],
+      ['Plans', 'plan', ['1 plan', 'Plan note'], [head, S_('Plan', 'plan', 'student', .36, .1, .6, .84, 'sheet-6.webp'), T_('About the plan', .04, .62, .28, .28)]],
+      ['Sections', 'section', ['1 section', 'Section note'], [head, S_('Section', 'section', 'student', .04, .27, .92, .5, 'sheet-5.webp', [.005, .028, .995, .524]), T_('About the section', .04, .82, .5, .1)]],
       ['Elevations', 'elevation', ['1 elevation · new'], [head, S_('Elevation', 'elevation', 'create', .04, .3, .92, .48), T_('About the elevation', .04, .82, .5, .1)]],
-      ['Views', 'views', ['1 entrance view', '1 model photo', '1 interior view · new'], [S_('Entrance view', 'render', 'student', .04, .08, .6, .84, 'sheet-4.jpg'), S_('Model photo', 'model', 'student', .68, .08, .28, .4, 'sheet-5.jpg', [.176, .548, .647, .99]), S_('Interior view', 'render', 'create', .68, .52, .28, .4)]],
+      ['Views', 'views', ['1 entrance view', '1 model photo', '1 interior view · new'], [S_('Entrance view', 'render', 'student', .04, .08, .6, .84, 'sheet-4.webp'), S_('Model photo', 'model', 'student', .68, .08, .28, .4, 'sheet-5.webp', [.176, .548, .647, .99]), S_('Interior view', 'render', 'create', .68, .52, .28, .4)]],
       ['Axonometric', 'axonometric', ['1 axonometric · new', 'Structure note'], [head, S_('Axonometric', 'axonometric', 'create', .36, .1, .6, .84), T_('How it stands', .04, .62, .28, .28)]],
       ['Closing', 'closing', ['Hero render', 'The three ideas'], [S_('Hero render', 'render', 'create', 0, 0, 1, 1), T_('Three ideas', .05, .58, .5, .32)]]
     ].map(([title, kind, contents, slots], i) => ({ n: i + 1, title, kind, contents, note: kind === 'concept', slots }));
@@ -535,7 +831,7 @@
   const cropCSS = (cr) => !cr ? 'background-size:cover;background-position:center' : (() => { const w = cr[2] - cr[0], h = cr[3] - cr[1], bp = (a, sp) => sp >= 1 ? '0' : (a / (1 - sp) * 100).toFixed(1) + '%';
     return 'background-size:' + (100 / w).toFixed(1) + '% ' + (100 / h).toFixed(1) + '%;background-position:' + bp(cr[0], w) + ' ' + bp(cr[1], h); })();
   const MINISPARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></svg>';
-  const projTitle = () => tidy('title', S.card.title) || (ST && ST.intake && ST.intake.card ? ST.intake.card.project_title : '') || (DEMO ? SAMPLE.name : 'Your project');
+  const projTitle = () => (S.cardOk === true && S.read ? S.read.title : '') || (ST && ST.intake && ST.intake.card ? ST.intake.card.project_title : '') || (DEMO ? SAMPLE.name : 'Your project');
   function compSlot(sl, p, i) {
     const pos = 'left:' + (sl.x * 100).toFixed(2) + '%;top:' + (sl.y * 100).toFixed(2) + '%;width:' + (sl.w * 100).toFixed(2) + '%;height:' + (sl.h * 100).toFixed(2) + '%';
     const sel = S.pvSel && S.pvSel[0] === p && S.pvSel[1] === i ? ' sel' : '';
@@ -627,7 +923,7 @@
     const key = getsData(null, nSl)[0];
     return '<aside class="order"><div class="ohead"><p class="kicker">Your order</p></div>' +
       '<h2 class="mid">Your board and deck</h2><p class="osub">A1 board · ' + nSl + '-slide jury deck · ready in minutes</p>' +
-      '<p class="oprice"><small>from</small><b>$11</b><span>Polish $11 · Transform $16 · one payment, no subscription</span></p>' +
+      '<p class="oprice"><small>from</small><b>' + FROM + '</b><span>Polish ' + usd(PRICE.nice) + ' · Transform ' + usd(PRICE.great) + ' · one payment, no subscription</span></p>' +
       (tiers ? '<p class="osub" style="margin:0">Polish adds ' + tiers[0] + ' new · Transform adds ' + tiers[1] + ' new</p>' : '') +
       '<div class="magic">' + dic('spark') + '<div><em class="keytag">✦ The magic part</em><b>' + key[0] + '</b><span>' + key[1] + '</span></div></div>' +
       '<div id="maincta">' + shiny('toPrice', 'Make my board and deck', 'Pick Polish or Transform next') + '</div>' + TRUST() + '</aside>';
@@ -637,7 +933,8 @@
   /* D91's one-tap building check: "We read: 2 blocks · 2 floors · floating slabs. Right?" (server: GET /jobs/{id} `building`,
      PUT /jobs/{id}/building). Yes, or a quick fix that redraws the schematic drawings in code. Never blocks the order. */
   const BC = { fix: false, draft: {}, busy: false, err: '' };
-  const bldg = () => (!DEMO && ST && ST.building && ST.building.fields && !paid()) ? ST.building : null;
+  /* the paywall flow skips the check (owner, 10 Nov 2026): the AI decides */
+  const bldg = () => (!PAYWALL && !DEMO && ST && ST.building && ST.building.fields && !paid()) ? ST.building : null;
   const BQ = [['floors', 'Floors', (f) => [1, 2, 3].concat(f.floors > 3 ? [f.floors] : []).map((n) => [n, String(n)])],
     ['roof', 'Roof', (f) => ['flat', 'pitched'].concat(f.roof === 'tensile' ? ['tensile'] : []).map((r) => [r, r.charAt(0).toUpperCase() + r.slice(1)])],
     ['raised', 'Raised off the ground', () => [[true, 'Yes'], [false, 'No']]],
@@ -676,7 +973,7 @@
     const c = composition(), nSl = pvOn().length, [ny, nn, tiers] = compCounts(c), sh = S.pvShow || 'all';
     const legend = '<div class="legend"><span class="lg yours"><i></i>' + ny + ' from your drawings, retouched by AI</span><span class="lg new"><i></i>' + nn + ' new by AI Studio</span><span class="lg txt"><i></i>Text written for you</span></div>';
     const showSeg = '<div class="seg pvseg" role="group" aria-label="Show">' + [['all', 'Everything'], ['yours', 'Your drawings <small class="airew">(AI reworks)</small>'], ['new', 'What AI Studio adds']].map(([v, l]) => '<button data-act="pvShow" data-v="' + v + '" class="' + (sh === v ? 'on' : '') + '" aria-pressed="' + (sh === v) + '">' + l + '</button>').join('') + '</div>';
-    const ctabar = '<div class="ctabar" id="ctabar"><div><b>Your board + ' + nSl + '-slide deck</b><span>' + ny + ' of your drawings · ' + nn + ' new · from $11</span></div><button class="btn primary" data-act="toPrice">Make it</button></div>';
+    const ctabar = '<div class="ctabar" id="ctabar"><div><b>Your board + ' + nSl + '-slide deck</b><span>' + ny + ' of your drawings · ' + nn + ' new · from ' + FROM + '</span></div><button class="btn primary" data-act="toPrice">Make it</button></div>';
     const head = '<div class="pvhead"><div><p class="kicker">Step 3 · free preview</p><h1 class="mid">This is your board and deck</h1></div></div>';
     const tab = S.pvTab === 'deck' ? 'deck' : 'board';
     const tabs = '<div class="seg pvtabs" role="tablist" aria-label="Sheet">' + [['board', 'A1 board'], ['deck', 'Jury deck · ' + nSl]].map(([v, l]) => '<button role="tab" data-act="pvTab" data-v="' + v + '" class="' + (tab === v ? 'on' : '') + '" aria-selected="' + (tab === v) + '">' + l + '</button>').join('') + '</div>';
@@ -720,8 +1017,8 @@
       '<div class="bar upbar" role="progressbar" aria-label="Uploading ' + esc(u.name) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pc + '"><i id="up-' + u.k + '" style="width:' + pc + '%"></i></div></div>';
   };
   const kb = (b) => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
-  V.upload = () => DEMO ? V.uploadDemo() : '<main class="wrap"><p class="kicker">' + (paid() ? 'Before your free redo' : 'Step 1 · free') + '</p><h1 class="big">Add your drawings. 5–10 works best.</h1>' +
-    '<section class="drop" id="drop" aria-label="Your files"><div class="row"><span class="chip lime">' + drawings().length + ' FILES</span>' + (upBusy() ? '<span class="chip">UPLOADING ' + upBusy() + '</span>' : '') + '</div>' +
+  V.upload = () => DEMO ? V.uploadDemo() : '<main class="wrap"><p class="kicker">' + (paid() ? 'Before your free redo' : PAYWALL ? 'Step 1' : 'Step 1 · free') + '</p><h1 class="big">Add your drawings. 5–10 works best.</h1>' +
+    '<section class="drop" id="drop" aria-label="Your files">' + DZMSG + '<div class="row"><span class="chip lime">' + drawings().length + ' FILES</span>' + (upBusy() ? '<span class="chip">UPLOADING ' + upBusy() + '</span>' : '') + '</div>' +
     '<div class="files">' + drawings().map((f) => '<div class="file"><img src="' + (THUMBS[f.name] || PLACE) + '" alt="' + esc(f.original || f.name) + '">' + (THUMBS[f.name] ? '' : '<span class="fkind">' + esc(String(f.type || 'file').toUpperCase()) + '</span>') + '<span>' + esc(f.original || f.name) + ' · ' + (f.pages ? f.pages + ' page' + (f.pages === 1 ? '' : 's') + ' · ' : '') + kb(f.bytes || 0) + '</span>' + fnotes(f) + '<button class="rm" data-act="rmFile" data-name="' + esc(f.name) + '" aria-label="Remove ' + esc(f.original || f.name) + '">' + RM + '</button></div>').join('') +
     UP.filter((u) => u.kind !== 'brief').map(upCard).join('') + '</div>' +
     (drawings().length || UP.length ? '' : '<p class="status">Plans, sections, sketches, model photos, renders, or screenshots of your sheets.</p>') +
@@ -732,8 +1029,8 @@
     UP.filter((u) => u.kind === 'brief' && u.err).map((u) => '<p class="err" role="alert" style="flex-basis:100%">' + esc(u.err) + '</p>').join('') + '</div></section>' + nudge() +
     '<div class="row">' + (paid() ? '<button class="btn primary" data-act="toResult">Back to my board</button><span class="status">Your free redo uses these drawings.</span>' : '<button class="btn primary" data-act="toQ">Next</button><span class="status">No account needed.</span>') + '</div>' +
     (S.job && (S.files || []).length ? '<button class="link" data-act="newJob" style="align-self:flex-start">' + (S.newArm ? 'Click again: this clears these files from this page' : 'Start a new project instead') + '</button>' : '') + '</main>';
-  V.uploadDemo = () => '<main class="wrap"><p class="kicker">Step 1 · free</p><h1 class="big">Add your drawings. 5–10 works best.</h1>' +
-    '<section class="drop" id="drop" aria-label="Your files"><div class="row"><span class="chip lime">' + nFiles() + ' FILES</span><span class="chip">Sample: Law Garden community centre</span></div>' +
+  V.uploadDemo = () => '<main class="wrap"><p class="kicker">' + (PAYWALL ? 'Step 1' : 'Step 1 · free') + '</p><h1 class="big">Add your drawings. 5–10 works best.</h1>' +
+    '<section class="drop" id="drop" aria-label="Your files">' + DZMSG + '<div class="row"><span class="chip lime">' + nFiles() + ' FILES</span><span class="chip">Sample: Law Garden community centre</span></div>' +
     '<div class="files">' + P.raw.map((r, i) => (S.rmRaw || []).includes(i) ? '' : '<div class="file"><img src="' + P.base + r.src + '" alt="' + esc(r.name) + '"><span>' + esc(r.name) + ' · ' + r.kb + ' KB</span><button class="rm" data-act="rmFile" data-k="raw" data-i="' + i + '" aria-label="Remove ' + esc(r.name) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>').join('') +
     S.extra.map((n, i) => '<div class="file"><button class="rm" data-act="rmFile" data-k="extra" data-i="' + i + '" aria-label="Remove ' + esc(n) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 4 3%22%3E%3Crect width=%224%22 height=%223%22 fill=%22%23EDE4D3%22/%3E%3C/svg%3E" alt=""><span>' + esc(n) + '</span></div>').join('') + '</div>' +
     '<div class="row"><button class="btn small" data-act="add">Add files</button><input id="add" type="file" multiple accept="image/*,.pdf" hidden><span class="status">or drag them here</span></div>' +
@@ -744,6 +1041,22 @@
   /* shows the corrected text under the box when it differs from what was typed */
   const nameNote = () => unbranded() ? (isPro() ? 'Kept off the sheets: this entry is unbranded.' : 'Kept off the board and deck. We use it only for your receipt.') : 'Goes on the sheet exactly as you type it.';
   const onSheet = (f, v) => '<p class="hint fixed" id="fixed" style="margin:0">' + (tidy(f, v) && tidy(f, v) !== String(v || '').trim() ? 'On the sheet: <b>' + esc(tidy(f, v)) + '</b>' : '') + '</p>';
+  /* D122: the brief line under "It's in my concept note", and the last question's taps repainted in place (no re-render: the
+     page keeps its scroll and the text box its focus) */
+  const briefNote = () => { const b = briefs();
+    return b.length ? 'Reading: ' + esc(b.join(', ')) + '.' : 'No concept note in your files yet. <button class="link" data-act="toBrief">Add it to your files</button>'; };
+  function paintIdeas() {
+    const full = ideasN() >= IDEAS_MAX, th = themesOn(), fo = focusOn();
+    document.querySelectorAll('.chipbtn').forEach((b) => {
+      const sel = b.dataset.act === 'focus' ? fo.includes(b.dataset.c) : th.includes(b.dataset.c);
+      b.classList.toggle('sel', sel); b.setAttribute('aria-pressed', String(sel)); b.disabled = !sel && full;
+    });
+    const n = document.getElementById('chipcount'); if (n) { n.textContent = ideasN() + ' of ' + IDEAS_MAX; n.classList.toggle('full', full); }
+    document.querySelectorAll('.way').forEach((w) => { const on = w.dataset.m === cmode(); w.classList.toggle('sel', on);
+      const b = w.querySelector('.waybtn'); if (b) b.setAttribute('aria-checked', String(on)); });
+    const ob = document.querySelector('.ownbox'); if (ob) ob.hidden = cmode() !== 'own';
+    const bn = document.getElementById('briefnote'); if (bn) bn.hidden = cmode() !== 'brief';
+  }
   V.q = () => {
     QB.proud.o = proudOpts();
     const pth = path(), n = pth.length, k = curKey(), last = S.q === n;
@@ -751,31 +1064,67 @@
       '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + S.q + '"><i style="width:' + (S.q / n * 100).toFixed(1) + '%"></i></div><span class="kicker">' + S.q + ' / ' + n + '</span></div>';
     const helper = DEMO ? '<button class="link" data-act="student">Fill in the student’s real answers</button>' : '';
     const other = (ph) => '<div class="field"><label for="other">Other</label><input id="other" class="input' + (ans(k) === 'other' ? ' filled' : '') + '" type="text" maxlength="300" placeholder="' + ph + '" value="' + esc(S.oth[k] || '') + '"></div>';
-    const fresh = !DEMO && S.fromHeard && !paid() ? '<p class="hint">Changing an answer makes a fresh preview. You get 2 free previews a day.</p>' : '';
-    const next = (label, on) => fresh + '<p class="err" id="qErr" role="alert"></p><div class="row"><button class="btn ' + (on ? 'primary' : '') + '" data-act="qnext">' + (S.fromHeard ? (paid() ? 'Save my answers' : 'Back to preview') : label) + '</button>' + helper + '</div></main>';
+    const fresh = !PAYWALL && !DEMO && S.fromHeard && !paid() ? '<p class="hint">Changing an answer makes a fresh preview. You get 2 free previews a day.</p>' : '';
+    const back2 = paid() ? 'Save my answers' : PAYWALL ? 'Back to pay' : 'Back to preview';
+    const next = (label, on) => fresh + '<p class="err" id="qErr" role="alert"></p><div class="row"><button class="btn ' + (on ? 'primary' : '') + '" data-act="qnext">' + (S.fromHeard ? back2 : label) + '</button>' + helper + '</div></main>';
     if (CARD[k]) {
-      const [f, q, ph] = CARD[k], v = S.card[f] || '', idx = Object.keys(CARD).indexOf(k) + 1;
+      const [f, q, ph] = CARD[k], v = S.card[f] || '', tb = pth.filter((x) => CARD[x] || x === 'ccard'), idx = tb.indexOf(k) + 1;
       const note = f === 'name' ? nameNote() : FIXNOTE;
-      const tick = f === 'name' && !isPro() ? '<label class="tick"><input type="checkbox" id="noname"' + (unbranded() ? ' checked' : '') + '><span>Leave my name off the board (anonymous)</span></label>' +
-        (autoNoName() && S.noName === undefined ? '<p class="hint" style="margin:0">Ticked for you: most competitions are judged anonymously.</p>' : '') : '';
-      return head + '<p class="kicker">Title block · ' + idx + ' of 4</p><h1 class="mid">' + esc(q()) + '</h1><p class="lede" id="cardNote">' + note + '</p>' +
+      const tick = f === 'name' ? '<label class="tick"><input type="checkbox" id="noname"' + (unbranded() ? ' checked' : '') + '><span>' +
+        (isPro() ? 'Leave our name off the sheets (unbranded)' : 'Leave my name off the board (anonymous)') + '</span></label>' : '';
+      return head + '<p class="kicker">Title block' + (f === 'name' && !S.cardMode ? '' : ' · ' + idx + ' of ' + tb.length) + '</p><h1 class="mid">' + esc(q()) + '</h1><p class="lede" id="cardNote">' + note + '</p>' +
         '<div class="field"><input id="cardin" data-card="' + f + '" class="input" type="text" required maxlength="' + (f === 'prog' ? 200 : 120) + '" aria-label="' + esc(q()) + '" value="' + esc(v) + '" placeholder="' + esc(ph()) + '">' + onSheet(f, v) + '</div>' + tick + '<p class="err" id="cardErr"></p>' +
-        next(last ? 'See my preview' : 'Continue', !!v.trim());
+        next(last ? LASTLABEL() : 'Continue', !!v.trim()).replace('</main>', '') + studentProof('question') + '</main>';
     }
-    if (k === 'concept') {
-      const b = briefs();
-      return head + '<p class="kicker">Optional</p><h1 class="mid">Concept?</h1><p class="lede">In a few words. ' + FIXNOTE + '</p>' +
-        '<div class="field"><input id="concept" class="input" type="text" maxlength="140" aria-label="Concept" placeholder="e.g. a market that becomes a garden at night" value="' + esc(S.concept || '') + '">' + onSheet('concept', S.concept) +
-        '<p class="hint" style="margin:0">' + (b.length ? 'Brief attached: ' + esc(b.join(', ')) + '. AI Studio reads it for text.' : 'Or attach your brief or a concept note in your files. <button class="link" data-act="go" data-s="upload">Go to your files</button>') + '</p></div>' +
-        next(conceptLabel(), !!concept());
+    if (k === 'ccard') {   // D116 / D121: what the read found on the sheets, to accept or drop; nothing is typed here
+      const R = S.read || {}, rows = [['Title', R.title], ['Location', R.loc]].filter(([, v]) => v);
+      const pj = R.prog ? progFromText(R.prog) : -1;
+      if (pj >= 0) rows.push(['Program', QB.prog.o[pj][0]]);
+      const line = '<p class="rc-line">' + rows.map(([l, v]) => '<span class="rc-item"><span class="rc-k">' + l + ':</span> <b>' + esc(v) + '</b></span>').join('<span class="rc-sep" aria-hidden="true"> · </span>') + '</p>';
+      const tb = [];
+      if (!R.loc) tb.push('the location');
+      return head + '<p class="kicker">From your sheets</p><h1 class="mid">We read this from your sheets. Right?</h1>' +
+        '<p class="lede">' + (tb.length ? 'You can add ' + tb.join(' and ') + ' and your name in the editor after payment.' : 'You add your name in the editor after payment.') + '</p>' +
+        '<div class="card readcard">' + line + '</div>' + fresh +
+        '<div class="row"><button class="btn' + (S.cardOk !== false ? ' primary' : '') + '" data-act="rcYes">Yes, that’s right</button><button class="btn' + (S.cardOk === false ? ' primary' : '') + '" data-act="rcNo">Not quite</button>' + helper + '</div>' + studentProof('question') + '</main>';
     }
-    const q = qd(k), a = ans(k), locked = k === 'firm' && forcedUnbranded(), sel = locked ? 1 : a;
+    if (k === 'email') {
+      const v = S.email || '';
+      /* the wording (owner, 10 Nov 2026) is version EMAIL_TERMS, sent with the answers and kept on the job */
+      return head + '<p class="kicker">Optional</p><h1 class="mid">Your email</h1><p class="lede">Your email: we’ll send you the link to your project, and ask you one quick question about how it went.</p>' +
+        '<div class="field"><input id="qemail" class="input" type="email" inputmode="email" autocomplete="email" maxlength="254" aria-label="Your email" placeholder="you@school.edu" value="' + esc(v) + '"></div>' +
+        '<label class="tick"><input type="checkbox" id="optin"' + (S.optin ? ' checked' : '') + '><span>Tell me about price drops and offers for my board</span></label>' +
+        '<p class="hint" style="margin:0">One short follow-up at most. Unsubscribe any time. <a class="link" href="privacy/" target="_blank" rel="noopener">Privacy</a></p>' +
+        fresh + '<p class="err" id="qErr" role="alert"></p><div class="row"><button class="btn' + (v.trim() ? ' primary' : '') + '" data-act="qnext">' + (S.fromHeard ? back2 : 'Continue') + '</button>' +
+        '<button class="link" data-act="qskip">Skip</button>' + helper + '</div>' + studentProof('question') + '</main>';
+    }
+    if (k === 'concept') {   // D120, D122: up to five taps in two groups, then one of three ways to answer
+      const full = ideasN() >= IDEAS_MAX;
+      const chip = (act, val, label, sel) => '<button class="chipbtn' + (sel ? ' sel' : '') + '" data-act="' + act + '" data-c="' + esc(val) + '" aria-pressed="' + sel + '"' + (!sel && full ? ' disabled' : '') + '>' + esc(label) + '</button>';
+      const group = (id, title, html) => '<section class="chipgrp" aria-labelledby="' + id + '"><h2 class="chiphead" id="' + id + '">' + title + '</h2><div class="chips" role="group" aria-labelledby="' + id + '">' + html + '</div></section>';
+      const way = (m, title, sub, extra) => '<div class="way' + (cmode() === m ? ' sel' : '') + '" data-m="' + m + '"><button class="waybtn" role="radio" aria-checked="' + (cmode() === m) + '" data-act="cmode" data-m="' + m + '"><span class="waydot" aria-hidden="true"></span><span class="wayt"><b>' + title + '</b><small>' + sub + '</small></span></button>' + (extra || '') + '</div>';
+      const own = '<div class="ownbox"' + (cmode() === 'own' ? '' : ' hidden') + '><label class="sr" for="ownwords">Your concept, in a few words</label><textarea id="ownwords" class="input" rows="3" maxlength="' + OWN_MAX + '" placeholder="A market that becomes a garden at night">' + esc(S.own || '') + '</textarea><span class="owncount" id="owncount">' + String(S.own || '').length + ' / ' + OWN_MAX + '</span></div>';
+      return head + '<p class="kicker">Optional</p><h1 class="mid">What is your project about?</h1>' +
+        '<div class="chipbar"><p class="lede">Tap up to 5, or none.</p><span class="chipcount" id="chipcount" aria-live="polite">' + ideasN() + ' of ' + IDEAS_MAX + '</span></div>' +
+        group('grp-about', 'What it’s about', CHIPS.map((c) => chip('chip', c, c, themesOn().includes(c))).join('')) +
+        group('grp-how', 'How to present it', focusList().map(([f, l]) => chip('focus', f, l, focusOn().includes(f))).join('')) +
+        '<section class="chipgrp" aria-labelledby="grp-way"><h2 class="chiphead" id="grp-way">Your concept</h2><div class="ways" role="radiogroup" aria-labelledby="grp-way">' +
+        way('ai', 'Let AI decide', 'AI decides from the work you’ve uploaded.') +
+        way('own', 'Write it yourself', 'A line or two in your words. We print it as you write it.', own) +
+        way('brief', 'It’s in my concept note', 'We’ll read the brief or concept note in your files.', '<p class="hint waynote" id="briefnote"' + (cmode() === 'brief' ? '' : ' hidden') + '>' + briefNote() + '</p>') +
+        '</div></section>' +
+        langPick() + next(conceptLabel(), true).replace('</main>', '') + studentProof('question') + '</main>';
+    }
+    const q = qd(k), a = ans(k), sel = a;
     const opts = q.thumbs
       ? '<div class="thumbs">' + q.o.map((o, j) => '<button class="thumb' + (sel === j ? ' sel' : '') + '" data-act="pick" data-j="' + j + '" aria-pressed="' + (sel === j) + '"><img src="' + pic(HP, o[2]) + '" alt=""><span>' + esc(o[0]) + '</span></button>').join('') + '</div>'
-      : '<div class="opts">' + q.o.map((o, j) => '<button class="opt' + (sel === j ? ' sel' : '') + '" data-act="pick" data-j="' + j + '" aria-pressed="' + (sel === j) + '"' + (locked ? ' disabled' : '') + '><b class="ico">' + ico(o[0]) + '</b>' + esc(o[0]) + '</button>').join('') + '</div>';
+      : '<div class="opts">' + q.o.map((o, j) => '<button class="opt' + (sel === j ? ' sel' : '') + '" data-act="pick" data-j="' + j + '" aria-pressed="' + (sel === j) + '"><b class="ico">' + ico(o[0]) + '</b>' +
+        (q.subs ? '<span class="ot"><span>' + esc(o[0]) + '</span><small>' + esc(o[1]) + '</small></span>' : esc(o[0])) + '</button>').join('') + '</div>';
     return head + '<p class="kicker">' + esc(q.k) + '</p><h1 class="mid">' + esc(q.q) + '</h1><p class="lede">' + esc(q.sub) + '</p>' + opts +
-      (locked ? '<p class="hint">Competition entries stay unbranded. To put your firm on the sheet, change where it will be shown.</p>' : other('Say it your way')) +
-      next(last ? 'See my preview' : a !== null || locked ? 'Continue' : 'Skip this one', a !== null || locked);
+      /* owner, 12 Nov 2026: no typed "Other" box on a tap step; the email is the only typed box before payment */
+      /* one tap picks and moves on (owner, 6 Nov 2026); the button shows only for a typed "Other" answer, or when
+         changing an answer from the preview */
+      '<div id="qgo"' + (S.fromHeard || a === 'other' ? '' : ' hidden') + '>' + next(last ? LASTLABEL() : 'Continue', true).replace('</main>', '') + '</div>' + (S.fromHeard || a === 'other' ? '' : helper ? '<div class="row">' + helper + '</div>' : '') + studentProof('question') + '</main>';
   };
 
 
@@ -830,26 +1179,150 @@
       notes + '<div class="two"><div class="list"><h2 class="mid">The three ideas</h2><p class="lede">The spine of your board and deck. Reorder, swap or turn one off; the board preview updates as you go.</p>' + ideas +
       '<h2 class="mid" style="margin-top:18px">The jury deck</h2><p class="lede">' + pvOn().length + ' slides, in the order a jury reads them. Move one or leave it out; the cover stays first.</p>' + slides + '</div>' +
       '<aside class="list" style="position:sticky;top:90px"><p class="kicker">Your A1 board</p>' + compBoard() +
-      '<button class="btn shiny small-shiny" data-act="toPrice">' + SPARK + '<span class="cta"><b>Make it now</b><small>Board + deck · from $11</small></span><span class="arrow" aria-hidden="true">→</span></button></aside></div></main>';
+      '<button class="btn shiny small-shiny" data-act="toPrice">' + SPARK + '<span class="cta"><b>Make it now</b><small>Board + deck · from ' + FROM + '</small></span><span class="arrow" aria-hidden="true">→</span></button></aside></div></main>';
   };
+
+  /* Trust cues around the Pay button (owner, 13 Nov 2026): the order, the guarantee, who takes the payment, and where to ask.
+     Plain text and simple line icons only: no logos, badges, ratings or counts. */
+  const aboutLocalInline = (v) => { const h = aboutLocal(v); return h ? h.replace('<span class="fx">', '<span class="fxi">').replace('</span>', '</span>') : ''; };
+  const CARDICON = '<svg class="dic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M6.5 14.5h4"/></svg>';
+  function payTrust(t) {
+    return '<section class="paytrust" aria-label="Your order and payment">' +
+      '<p class="oline"><b>' + TIERS[t][0] + '</b> · A1 board + jury deck · PDF, PowerPoint, InDesign</p>' +
+      '<p class="oamt"><b>' + usd(TIERS[t][1]) + '</b>' + aboutLocalInline(TIERS[t][1]) + '</p><p class="onote">One payment, no subscription. ' + taxNote() + '</p>' +
+      '<ul class="trust"><li>' + dic('redo') + 'Free redo or money back within 7 days</li>' +
+      '<li>' + dic('lock') + 'Secure payment by Dodo Payments · cards, UPI and more</li></ul>' +
+      '<p class="hint">' + CARDICON + '<span>Your card or UPI details go to Dodo Payments, not to us. <a class="link" href="refund/">Refund policy</a> · <a class="link" href="mailto:hello@findgreatarchitecture.com">hello@findgreatarchitecture.com</a></span></p></section>';
+  }
+
+  /* ---------- the Dodo overlay checkout (owner, 13 Nov 2026): the payment opens over our own page instead of leaving it.
+     Dodo's official SDK (dodopayments-checkout, pinned, loaded from jsDelivr only on the pay screen). The full-page redirect stays as
+     the fallback and as the way back from a bank page: the return link (#job=…&t=…?payment_id=…) is handled exactly as before.
+     config.js STUDIO_OVERLAY = false switches the overlay off (everyone gets the redirect). Events counted, numbers only:
+     studio/checkout/overlay-open, overlay-closed, overlay-fallback. */
+  const DODO_SDK = { src: 'https://cdn.jsdelivr.net/npm/dodopayments-checkout@1.9.9/dist/index.js', integrity: 'sha384-H3xQrq3FWZky4TIOdapnx0RrlbUu42WVDeKVnFI5ESWP3rEijoYHP7YyK5hklN3b' };
+  const OVERLAY_ON = window.STUDIO_OVERLAY !== false;
+  let dodoLoad = null, OV = null;
+  const dodoApi = () => window.DodoPaymentsCheckout && window.DodoPaymentsCheckout.DodoPayments;
+  /* the script is fetched once, the first time the pay screen draws (never on the landing); a failure is remembered for this visit */
+  function loadDodo() {
+    if (dodoApi()) return Promise.resolve(dodoApi());
+    if (!dodoLoad) dodoLoad = new Promise((resolve, reject) => {
+      const sc = document.createElement('script'), t = setTimeout(() => reject(new Error('sdk timeout')), 8000);
+      sc.src = DODO_SDK.src; sc.integrity = DODO_SDK.integrity; sc.crossOrigin = 'anonymous'; sc.async = true;
+      sc.onload = () => { clearTimeout(t); dodoApi() ? resolve(dodoApi()) : reject(new Error('sdk missing')); };
+      sc.onerror = () => { clearTimeout(t); reject(new Error('sdk blocked')); };
+      document.head.appendChild(sc);
+    });
+    return dodoLoad;
+  }
+  const warmDodo = () => { if (OVERLAY_ON && !DEMO && !VIEW) loadDodo().catch(() => { /* the redirect will be used */ }); };
+  const payLabel = () => 'Pay ' + usd(TIERS[S.tier || 'great'][1]);
+  function payUi(busy, label, note) {
+    const b = document.getElementById('payBtn'), st = document.getElementById('payStatus');
+    if (b) { b.disabled = !!busy; b.textContent = label || payLabel(); }
+    if (st && note !== undefined) st.textContent = note;
+  }
+  /* the page behind the overlay is inert, so the keyboard and screen readers stay inside the checkout */
+  const holdPage = (on) => { try { if (on) app.setAttribute('inert', ''); else app.removeAttribute('inert'); } catch (e) { /* old browser */ } };
+  function endOverlay() { if (OV) { clearTimeout(OV.t); OV = null; } holdPage(false); }
+  /* the full-page redirect: the way it always worked, and the fallback for anything the overlay can't do */
+  function redirectTo(url, counted) {
+    if (counted) track('studio/checkout/overlay-fallback', 'Studio: checkout overlay fallback (redirect)');
+    endOverlay();
+    try { const d = dodoApi(); if (d && d.Checkout.isOpen()) d.Checkout.close(); } catch (e) { /* closing is best effort */ }
+    setTimeout(() => { location.href = url; }, counted ? 300 : 0);
+  }
+  function backToPay(note) {
+    endOverlay();
+    S.payStarted = null; S.payDeadline = null; if (note !== undefined) S.payNote = note; saveS();
+    if (note && S.screen === 'price') { render(); }
+    else payUi(false, null, '');
+    const b = document.getElementById('payBtn'); if (b) b.focus({ preventScroll: true });
+  }
+  /* paid: the same place the redirect return goes (the making screen, waiting for Dodo's confirmation) */
+  function overlayPaid() {
+    if (!OV || OV.done) return;
+    OV.done = true; endOverlay();
+    try { const d = dodoApi(); if (d.Checkout.isOpen()) d.Checkout.close(); } catch (e) { /* ignore */ }
+    S.payStarted = S.payStarted || Date.now(); saveS();
+    refresh(true);
+  }
+  async function overlayClosed() {
+    const o = OV; if (!o || o.done) return;
+    await new Promise((r) => setTimeout(r, 700));   // a redirect (success, or a bank page) may follow the close at once: leave it alone
+    if (OV !== o || o.redirecting || o.done) return;
+    track('studio/checkout/overlay-closed', 'Studio: checkout overlay closed');
+    const r = S.job ? await API.status(S.job) : null;   // closed after paying? then go on as if it had returned
+    if (OV !== o || o.redirecting || o.done) return;
+    if (r && r.ok && r.data.paid) { ST = r.data; overlayPaid(); return; }
+    backToPay();
+  }
+  function onDodoEvent(ev) {
+    const o = OV, d = (ev && ev.data) || {}, type = ev && ev.event_type;
+    if (!o) return;
+    if (type === 'checkout.opened' || type === 'checkout.form_ready') {
+      if (!o.opened) { o.opened = true; clearTimeout(o.t); track('studio/checkout/overlay-open', 'Studio: checkout overlay opened'); payUi(true, 'Checkout is open', 'The secure checkout is open. Close it to come back here.'); }
+    } else if (type === 'checkout.closed') overlayClosed();
+    else if (type === 'checkout.redirect') {
+      /* SDK is about to leave the page (a bank page, or back to our return link). A return to our own link only changes the #…, so also move on here */
+      const to = String((d.message && d.message.redirect_to) || '');
+      o.redirecting = true;
+      if (S.job && to.indexOf('job=' + S.job.id) !== -1) setTimeout(() => {
+        if (OV !== o) return;
+        if (/[?&]status=(failed|cancel+ed)/i.test(to)) { o.done = true; backToPay('unconfirmed'); return; }
+        S.payDeadline = Date.now() + 120000; overlayPaid();
+      }, 400);
+    } else if (type === 'checkout.status') {
+      const st = String(d.status || (d.message && d.message.status) || '').toLowerCase();
+      if (st === 'succeeded' || st === 'paid') { S.payDeadline = Date.now() + 120000; overlayPaid(); }
+      else if (/^(failed|cancel+ed)$/.test(st)) {   // the same friendly note the return from a failed payment gives
+        o.done = true; try { dodoApi().Checkout.close(); } catch (e) { /* ignore */ }
+        track('studio/checkout/overlay-closed', 'Studio: checkout overlay closed');
+        backToPay('unconfirmed');
+      }
+    } else if (type === 'checkout.error' && !o.opened) redirectTo(o.url, true);   // it never got going: the full page instead
+  }
+  /* opens the session in the overlay; anything that goes wrong falls back to the redirect, so nobody is ever blocked */
+  async function openCheckout(url) {
+    if (!OVERLAY_ON) { redirectTo(url, false); return; }
+    let d;
+    try { d = await loadDodo(); } catch (e) { redirectTo(url, true); return; }
+    try {
+      const u = new URL(url);
+      if (!/(^|\.)checkout\.dodopayments\.com$/.test(u.hostname)) throw new Error('not a Dodo session');
+      /* the mode is the one the server made the session in: its address says which (test.checkout… is test mode) */
+      d.Initialize({ mode: u.hostname === 'test.checkout.dodopayments.com' ? 'test' : 'live', displayType: 'overlay', onEvent: onDodoEvent });
+      const o = OV = { url, opened: false, done: false, redirecting: false };
+      o.t = setTimeout(() => { if (OV === o && !o.opened) redirectTo(url, true); }, 12000);   // never opened: the full page
+      holdPage(true);
+      d.Checkout.open({ checkoutUrl: url });
+    } catch (e) { redirectTo(url, true); }
+  }
 
   /* Pay page (owner comments, 28 Oct): Transform selected until the student changes it; the landing's taped
      before/after instead of a blurred board; a clear "Write your email" label; the Pay button floats at the bottom. */
   V.price = () => {
     const t = S.tier || 'great';
-    const card = (id, name, price, items) => '<button class="tier' + (t === id ? ' sel' : '') + '" data-act="tier" data-t="' + id + '" aria-pressed="' + (t === id) + '"><span class="kicker">' + name + '</span><span class="price">$' + price + '</span>' + aboutLocal(price) + '<ul>' + items.map((x) => '<li>' + x + '</li>').join('') + '</ul></button>';
     const note = S.payNote === 'cancelled' ? '<div class="card"><p class="kicker">Payment cancelled</p><p class="lede">Nothing was charged. Pick your finish and try again when you are ready.</p></div>'
       : S.payNote === 'unconfirmed' ? '<div class="card"><p class="kicker">Payment not confirmed yet</p><p class="lede">If you paid, it can take a minute: we email your receipt as soon as it is confirmed. If you cancelled, nothing was charged.</p><div class="row"><button class="btn small" data-act="recheck">Check again</button></div></div>' : '';
-    return '<main class="wrap narrow paywrap">' + backbar([['← Back to your preview', 'plan'], ['Change your answers', 'q'], ['Add or remove drawings', 'upload']]) + note + '<p class="kicker">Step 4</p><h1 class="big">Pick your finish</h1><p class="lede">Both give you the A1 board and the jury deck, as PDF and PowerPoint, with an editor to fix anything. Pay once. No subscription.</p>' +
-      '<div class="tiers">' + card('nice', ...TIERS.nice) + card('great', ...TIERS.great) + '</div>' +
-      '<section class="paywow"><p class="kicker">What AI Studio does</p>' + heroArt() + '</section>' +
+    const back = PAYWALL ? backbar([['← Change your answers', 'q'], ['Add or remove drawings', 'upload']])
+      : backbar([['← Back to your preview', 'plan'], ['Change your answers', 'q'], ['Add or remove drawings', 'upload']]);
+    return '<main class="wrap narrow paywrap">' + back + note + '<p class="kicker">' + (PAYWALL ? 'Step 3' : 'Step 4') + '</p><h1 class="big">Pick your finish</h1><p class="lede">Both give you the A1 board and the jury deck, as PDF and PowerPoint, with an editor to fix anything. Pay once. No subscription.' +
+      (PAYWALL ? ' Ready in about 5–7 minutes after you pay.' : '') + '</p>' +
+      '<div class="tiers">' + tierCard('nice', 'pay', t === 'nice') + tierCard('great', 'pay', t === 'great') + '</div>' +
+      '<section class="paywow"><p class="kicker">What AI Studio does</p>' + heroArt() + '</section>' + studentProof('payment') +
       '<div class="field"><label for="email" class="biglabel">Write your email</label><p class="hint" style="margin:0 0 6px">For your receipt and a link back to your files.</p><input id="email" class="input" type="email" autocomplete="email" placeholder="you@school.edu" value="' + esc(S.email) + '"></div><p class="err" id="emailErr" role="alert"></p>' +
-      '<div class="ctabar paybar"><div><b>' + TIERS[t][0] + ' · board + deck</b><span>$' + TIERS[t][1] + ' · one payment, no subscription</span></div>' +
-      '<button class="btn primary" data-act="pay" id="payBtn">Pay $' + TIERS[t][1] + '</button></div>' +
-      '<p class="hint"><b>No refunds. One free redo within 7 days.</b> ' + LEGALLINKS + '</p>' +
-      (DEMO ? '<p class="status">Demo: no card and no charge. The live app opens the Dodo Payments checkout here.</p>' : '<p class="status">Secure checkout by Dodo Payments, shown in your currency.</p>') + '</main>';
+      payTrust(t) +
+      '<div class="ctabar paybar"><div><b>' + TIERS[t][0] + '\u00a0·\u00a0' + usd(TIERS[t][1]) + aboutLocalInline(TIERS[t][1]) + '</b><span>A1 board + jury deck · free redo or money back in 7 days</span>' +
+      '<span class="bsec">' + dic('lock') + 'Secure payment · Dodo Payments</span></div>' +
+      '<button class="btn primary" data-act="pay" id="payBtn">Pay ' + usd(TIERS[t][1]) + '</button></div>' +
+      (DEMO ? '<p class="status">Demo: no card and no charge. The live app opens the Dodo Payments checkout here.</p>' : '<p class="status" id="payStatus" role="status" aria-live="polite"></p>') +
+      '<p class="hint">' + LEGALLINKS + '</p>' + '</main>';
   };
 
+  /* the waiting screens: the sheets shuffle above the progress steps (outside #mkzone, which is redrawn at every poll, so it never restarts) */
+  const WAITSHUF = '<div class="mkshuf">' + SHUF('l') + '</div>';
   const isGreat = () => (S.tier || 'great') === 'great';
   const MAKE = () => ['Drawings cleaned and placed on the grid', 'Plan, section and site set to scale, scale bars and north drawn']
     .concat(isGreat() ? ['Re-rendering the entrance view', 'Redrawing the plan and section: tones, shadows, trees', 'Drawing new diagrams in the same family'] : ['Rendering the plan, section and elevation', 'Polishing your drawings, with up to 10 AI images'])
@@ -879,18 +1352,18 @@
     'Laying out the board and deck', 'Filling every slot', 'Building the files', 'Final checks'];
   V.makingLive = () => {
     const st = ST || {}, b = st.build || {}, g = (st.tier || S.tier) === 'great', mail = esc(st.email || S.email || 'you');
-    if (!st.paid) return '<main class="wrap narrow"><p class="kicker">Step 4</p><h1 class="big">Confirming your payment</h1><div class="making"><div class="mk now"><i aria-hidden="true"></i>Waiting for Dodo Payments to confirm</div></div>' +
+    if (!st.paid) return '<main class="wrap narrow">' + WAITSHUF + '<p class="kicker">Step 4</p><h1 class="big">Confirming your payment</h1><div class="making"><div class="mk now"><i aria-hidden="true"></i>Waiting for Dodo Payments to confirm</div></div>' +
       '<p class="lede">This usually takes a few seconds. Keep this page open; it moves on by itself.</p></main>';
     if (st.stage === 'failed') return '<main class="wrap narrow"><p class="kicker">Paid · receipt sent to ' + mail + '</p><h1 class="big">Something went wrong on our side</h1>' +
       '<div class="card"><p class="lede">We are rerunning it for free. You will get an email at <b>' + mail + '</b> as soon as your board and deck are ready, with a link back here.</p></div>' +
       '<p class="hint">Nothing to do on your side. Questions: hello@findgreatarchitecture.com</p></main>';
-    return '<main class="wrap narrow"><div id="mkzone">' + makingZone() + '</div>' + waitFeedback() + '</main>';
+    return '<main class="wrap narrow">' + WAITSHUF + '<div id="mkzone">' + makingZone() + '</div>' + waitFeedback() + '</main>';
   };
   function makingZone() {
     const st = ST || {}, b = st.build || {}, g = (st.tier || S.tier) === 'great', mail = esc(st.email || S.email || 'you');
     const at = stepAt(BUILD_KEYS, BUILD, b.stage || st.step_key, b.label || st.step), held = b.status === 'held';
     return '<p class="kicker">Paid · receipt sent to ' + mail + '</p><h1 class="big">Making your board and deck</h1>' +
-      '<div class="row"><span class="chip ink">' + (g ? 'TRANSFORM · ABOUT 5 MINUTES' : 'POLISH · UNDER 10 MINUTES') + '</span><span class="chip">' + (held || b.status === 'queued' || b.status === 'none' ? 'IN THE QUEUE' : 'STEP ' + (at + 1) + ' OF ' + BUILD.length) + '</span>' + (typeof st.progress === 'number' ? '<span class="chip">' + st.progress + '%</span>' : '') + totalChip() + '</div>' +
+      '<div class="row"><span class="chip ink">' + (PAYWALL ? (g ? 'TRANSFORM' : 'POLISH') + ' · ABOUT 5–7 MINUTES' : g ? 'TRANSFORM · ABOUT 5 MINUTES' : 'POLISH · UNDER 10 MINUTES') + '</span><span class="chip">' + (held || b.status === 'queued' || b.status === 'none' ? 'IN THE QUEUE' : 'STEP ' + (at + 1) + ' OF ' + BUILD.length) + '</span>' + (typeof st.progress === 'number' ? '<span class="chip">' + st.progress + '%</span>' : '') + totalChip() + '</div>' +
       (held ? '<div class="card"><p class="lede">It is a busy day, so your build waits in a short queue. We will email you when it starts and when it is ready.</p></div>' : '') +
       '<div class="making" id="mk">' + stepList(BUILD, at, b.status === 'running') + '</div>' +
       '<p class="lede">You can close this tab. We will email <b>' + mail + '</b> when it is ready, with a link back to your board.</p>';
@@ -920,31 +1393,32 @@
       '<div class="card"><p class="lede">' + esc(S.pvErr || pv.error || 'The preview could not be made this time. Try again in a minute.') + '</p></div>' +
       '<div class="row"><button class="btn primary" data-act="preview">Try again</button><button class="btn" data-act="go" data-s="upload">Add or change drawings</button></div></main>';
     const at = stepAt(PLAN_KEYS, PLANS, pv.stage || st.step_key, pv.label || st.step), running = pv.status === 'running';
-    return '<main class="wrap narrow"><p class="kicker">Step 3 · free</p><h1 class="big">Planning your board and deck</h1>' +
+    return '<main class="wrap narrow">' + WAITSHUF + '<p class="kicker">Step 3 · free</p><h1 class="big">Planning your board and deck</h1>' +
       '<div class="row"><span class="chip ink">FREE PREVIEW</span><span class="chip">' + (running ? 'STEP ' + (at + 1) + ' OF ' + PLANS.length : 'STARTING') + '</span>' + totalChip() + '</div>' +
       '<div class="making" id="mk">' + stepList(PLANS, at, running) + '</div>' +
       '<p class="lede">AI Studio is reading every sheet and planning the story from your answers. It opens here by itself, usually in a minute or two.</p></main>';
   };
+  const demoSteps = () => MAKE().map((m, i) => '<div class="mk ' + (i < S.mk ? 'done' : i === S.mk ? 'now' : 'todo') + '"><i aria-hidden="true">' + (i < S.mk ? '✓' : '') + '</i>' + esc(m) + '</div>').join('');
   V.making = () => {
     if (!DEMO) return V.makingLive();
     const g = isGreat(), n = MAKE().length, k = Math.min(S.mk || 0, n - 1) + 1;
-    return '<main class="wrap narrow"><p class="kicker">Paid · receipt sent to ' + esc(S.email || 'your email') + '</p><h1 class="big">Making your board and deck</h1>' +
-      '<div class="row"><span class="chip ink">' + (g ? 'TRANSFORM · ABOUT 5 MINUTES' : 'POLISH · UNDER 10 MINUTES') + '</span><span class="chip">STEP ' + k + ' OF ' + n + '</span><span class="chip sun">DEMO: SPED UP</span></div>' +
-      '<div class="making" id="mk">' + MAKE().map((m, i) => '<div class="mk ' + (i < S.mk ? 'done' : i === S.mk ? 'now' : 'todo') + '"><i aria-hidden="true">' + (i < S.mk ? '✓' : '') + '</i>' + esc(m) + '</div>').join('') + '</div>' +
+    return '<main class="wrap narrow">' + WAITSHUF + '<p class="kicker">Paid · receipt sent to ' + esc(S.email || 'your email') + '</p><h1 class="big">Making your board and deck</h1>' +
+      '<div class="row"><span class="chip ink">' + (PAYWALL ? (g ? 'TRANSFORM' : 'POLISH') + ' · ABOUT 5–7 MINUTES' : g ? 'TRANSFORM · ABOUT 5 MINUTES' : 'POLISH · UNDER 10 MINUTES') + '</span><span class="chip" id="mkstep">STEP ' + k + ' OF ' + n + '</span><span class="chip sun">DEMO: SPED UP</span></div>' +
+      '<div class="making" id="mk">' + demoSteps() + '</div>' +
       '<p class="lede">' + (g ? 'You can close this tab. We will email <b>' + esc(S.email || 'you') + '</b> when it is ready, with a link back to your board.' : 'You can stay on this page. It opens on its own when it is done.') + '</p>' +
       '<p class="status">In this demo nothing is being generated: the steps are shown sped up.</p><button class="link" data-act="toResult">Skip ahead</button></main>';
   };
 
-  const DID = [['raw/sheet-4.jpg', 'board/hero.jpg', 'Sketch to hero render', 'Your entrance sketch, rendered in light and material.'],
-    ['raw/sheet-6.jpg', 'board/plan.jpg', 'Plan, cleaned and coloured', 'Walls in poché, rooms labelled, greenery, north and scale.'],
-    ['raw/sheet-5.jpg', 'board/section.jpg', 'Section, redrawn', 'Clear cut, terracotta street, trees for context.'],
-    ['raw/sheet-1.jpg', 'board/site.jpg', 'Site map to site plan', 'The garden in colour, the site marked, labels aligned.'],
-    ['raw/sheet-3.jpg', 'board/sk1.jpg', 'Sketches, sharpened', 'Paper whitened, charcoal kept, each one captioned.']];
+  const DID = [['raw/sheet-4.webp', 'board/hero.webp', 'Sketch to hero render', 'Your entrance sketch, rendered in light and material.'],
+    ['raw/sheet-6.webp', 'board/plan.webp', 'Plan, cleaned and coloured', 'Walls in poché, rooms labelled, greenery, north and scale.'],
+    ['raw/sheet-5.webp', 'board/section.webp', 'Section, redrawn', 'Clear cut, terracotta street, trees for context.'],
+    ['raw/sheet-1.webp', 'board/site.webp', 'Site map to site plan', 'The garden in colour, the site marked, labels aligned.'],
+    ['raw/sheet-3.webp', 'board/sk1.webp', 'Sketches, sharpened', 'Paper whitened, charcoal kept, each one captioned.']];
   const date = (iso) => { try { return new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long' }); } catch (e) { return ''; } };
   let redoArm = false;
   function redoCard() {
     const st = ST || {};
-    if (st.redo_available) return '<section class="card"><p class="kicker">One free redo</p><h2 class="mid">Not quite right?</h2><p class="lede">Redo it free, once, until ' + esc(date(st.redo_until)) + '. Change your answers or drawings first if you like; the redo uses them.</p>' +
+    if (st.redo_available) return '<section class="card"><p class="kicker">One free redo</p><h2 class="mid">Not quite right?</h2><p class="lede">Redo it free, once, until ' + esc(date(st.redo_until)) + '. Change your answers or drawings first if you like; the redo uses them. Or ask for your money back: email hello@findgreatarchitecture.com with your order number.</p>' +
       '<div class="row"><button class="btn primary" data-act="redoJob">' + (redoArm ? 'Click again to start the redo' : 'Redo it free') + '</button><button class="btn" data-act="redoQ">Change answers</button><button class="btn" data-act="go" data-s="upload">Change drawings</button></div></section>';
     return st.redo_used ? '<p class="hint">Your free redo has been used. Something still wrong? Email hello@findgreatarchitecture.com.</p>' : '';
   }
@@ -991,9 +1465,9 @@
     const board = outOf('board/board.png'), slides = ((ST || {}).outputs || []).filter((o) => /^deck\/slides\/.+\.png$/i.test(o.name)).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
     const cache = PDFIMG[pdfKey()] || {}, deckImgs = slides.length ? slides.map((o) => o.url) : cache.deck || [];
     const nSl = deckImgs.length || cache.deckN || 0, hasPptx = !!outOf('deck/deck.pptx');
-    const boardHTML = board ? '<img class="rboardimg" src="' + esc(board.url) + '" alt="Your A1 board">' : cache.board ? '<img class="rboardimg" src="' + cache.board + '" alt="Your A1 board">' : '<div class="rboardimg ph" id="rboard" aria-label="Your A1 board, loading"></div>';
+    const boardHTML = board ? '<img class="rboardimg" src="' + esc(board.url) + '" alt="Your A1 board">' : cache.board ? '<img class="rboardimg" src="' + cache.board + '" alt="Your A1 board">' : '<div class="rboardimg ph" id="rboard" role="img" aria-label="Your A1 board, loading">' + SHUF('m') + '</div>';
     const strip = deckImgs.length ? deckImgs.map((u, k) => '<div class="ewrap"><img class="rslide" src="' + esc(u) + '" alt="Slide ' + (k + 1) + '" loading="lazy"></div>').join('')
-      : outOf('deck/deck.pdf') ? Array.from({ length: 6 }, () => '<div class="ewrap"><div class="rslide ph"></div></div>').join('') : '';
+      : outOf('deck/deck.pdf') ? Array.from({ length: 6 }, () => '<div class="ewrap"><div class="rslide ph">' + SHUF('s') + '</div></div>').join('') : '';
     const editNote = '<div class="card rguide"><h3 class="h3">Keep editing</h3><p class="lede" style="margin:0">' + (hasPptx ? 'Open the PowerPoint in PowerPoint, Keynote or Google Slides, or in Canva: Upload, then Import. Every word stays editable.' : 'Open the PDF in any editor you like.') + '</p></div>';
     return '<main class="wrap"><span class="chip lime" style="align-self:flex-start">READY</span><h1 class="big">Your board and deck are ready</h1><p class="lede">Check every word before the jury does, then download everything at once.</p>' +
       '<div class="result"><div class="list"><p class="rlabel"><b class="chip lime">Board · A1</b> 594 × 841 mm, portrait</p><div class="ewrap">' + boardHTML + '</div></div>' +
@@ -1031,7 +1505,7 @@
         if (needBoard) { const [im] = await pdfImages(outOf('board/board.pdf').url, 900, 1); cache.board = im[0]; const el = document.getElementById('rboard'); if (el) el.outerHTML = '<img class="rboardimg" src="' + im[0] + '" alt="Your A1 board">'; }
         if (needDeck) {
           const [imgs, n] = await pdfImages(outOf('deck/deck.pdf').url, 320, 15, (imgs, n) => { cache.deckN = n; const dn = document.getElementById('rdeckn'); if (dn) dn.textContent = 'Deck · ' + n + ' slides'; const st = document.getElementById('rstrip');
-            if (st) st.innerHTML = imgs.map((u, k) => '<div class="ewrap"><img class="rslide" src="' + u + '" alt="Slide ' + (k + 1) + '"></div>').join('') + Array.from({ length: Math.max(0, n - imgs.length) }, () => '<div class="ewrap"><div class="rslide ph"></div></div>').join(''); });
+            if (st) st.innerHTML = imgs.map((u, k) => '<div class="ewrap"><img class="rslide" src="' + u + '" alt="Slide ' + (k + 1) + '"></div>').join('') + Array.from({ length: Math.max(0, n - imgs.length) }, () => '<div class="ewrap"><div class="rslide ph">' + SHUF('s') + '</div></div>').join(''); });
           cache.deck = imgs; cache.deckN = n;
         }
       } catch (e) { console.warn('preview pictures', e); }
@@ -1116,22 +1590,90 @@
     '<div class="seg" role="group" aria-label="History"><button data-act="undo" id="undo" title="Undo (Ctrl or Cmd + Z)" aria-label="Undo">↶<span class="hide-phone"> Undo</span></button><button data-act="redo" id="redo" title="Redo (Shift + Ctrl or Cmd + Z)" aria-label="Redo">↷<span class="hide-phone"> Redo</span></button></div>' +
     '<div class="seg" role="group" aria-label="Text style"><button data-act="ts" data-v="A" class="' + (P.ts === 'A' ? 'on' : '') + '">A<span class="hide-phone"> · Swiss Bold</span></button><button data-act="ts" data-v="C" class="' + (P.ts === 'C' ? 'on' : '') + '">C<span class="hide-phone"> · Drawing Sheet</span></button></div>' +
     '<div class="seg hide-phone" role="group" aria-label="View zoom"><button data-act="vz" data-v="-1" aria-label="Zoom out">−</button><button data-act="vz" data-v="0">Fit</button><button data-act="vz" data-v="1" aria-label="Zoom in">+</button></div>' +
+    /* D118: the name is typed here, in the title block (click the red [Your name]); or left off for an anonymous entry */
+    '<button class="btn small" data-act="noNameEd" title="Leave your name off the board and deck (anonymous)">No name</button>' +
     '<span class="spacer"></span><span class="saved hide-phone" id="saved">Saved on this device</span><button class="btn small dlall" data-act="dlAll" id="dlall"><span>Download all</span><small>Board PDF + JPG · Deck PDF + PowerPoint</small></button></div>' +
     '<div class="edbody ' + (S.edView === 'deck' ? 'deck' : 'board') + '"><nav class="rail" id="rail" aria-label="Slides"></nav><div class="viewport" id="vp"></div><aside class="panel" id="panel" aria-label="Edit panel"></aside></div></div>';
+
+  /* Student-approved Studio FGA stories: each exact quote stays paired with its original board ID.
+     Locations reflect the owner's recollection and remain anonymous until student names are restored. */
+  const STUDENT_STORIES = [["P-038", "P-038_deck_038.webp", "I had two submissions due and rough drawings everywhere. I wasn’t sure AI would understand what I meant, but it helped me turn them into a board that felt calm and clear.", "New York, United States", "🇺🇸"], ["P-089", "P-089_deck_089.webp", "I was worried AI would make my work look generic. It kept my idea at the centre and gave the drawings a clear order.", "Boston, United States", "🇺🇸"], ["P-014", "P-014_deck_014.webp", "I already had the renders and plans; I just couldn’t make them sit together. This gave me a cleaner layout without another night moving things around.", "Chicago, United States", "🇺🇸"], ["P-034", "P-034_deck_034.webp", "I kept adding diagrams because I was afraid the jury wouldn’t get it. The board was crowded. This helped me say more with less.", "Mumbai, India", "🇮🇳"], ["P-039", "P-039_deck_039.webp", "My plans were messy, and I wasn’t sure the tool could read them. It gave me a clean starting point while keeping the project colours consistent.", "Delhi, India", "🇮🇳"], ["A-028", "A-028_deck_028.webp", "With several submissions due, I didn’t have time to try a dozen layouts. I found a clear focal point and moved on.", "London, United Kingdom", "🇬🇧"], ["A-099", "A-099_deck_099.webp", "I thought the result would look like generic AI. The drawings still felt like my project, just clearer and more put together.", "Paris, France", "🇫🇷"], ["P-042", "P-042_deck_042.webp", "I had lots to explain and didn’t know what to show first. This helped me put the site and section in an order that made sense.", "Berlin, Germany", "🇩🇪"], ["P-091", "P-091_deck_091.webp", "I wanted it to look professional without losing my design. The restrained colour and layout made it feel polished and still mine.", "Amsterdam, Netherlands", "🇳🇱"], ["A-033", "A-033_deck_033.webp", "I had too many environmental diagrams and not much time. This helped group them into one clear story rather than a crowded sheet.", "Almaty, Kazakhstan", "🇰🇿"]];
+  function studentProof(kind) {
+    const full = kind === 'landing';
+    if (!full) return '<section class="student-proof student-proof-optional" aria-label="Optional boards from previous customers"><div class="student-proof-head"><h2 class="student-proof-title">From previous Studio FGA customers</h2><div class="student-proof-controls" aria-label="Board controls"><button type="button" data-story-dir="prev" aria-label="Previous boards">←</button><button type="button" data-story-dir="next" aria-label="Next boards">→</button></div></div>' +
+      '<div class="student-proof-rail" data-story-rail tabindex="0" role="region" aria-label="Swipe through student boards">' + STUDENT_STORIES.map((s, i) => '<article class="student-story" data-story-card>' +
+        '<img src="student-boards/' + s[1] + '" alt="Board by a previous Studio FGA customer" ' + (i === 0 ? 'loading="eager"' : 'loading="lazy"') + ' decoding="async"></article>').join('') + '</div></section>';
+    return '<section class="student-proof student-proof-full" aria-label="Boards and testimonials from previous customers">' +
+      '<div class="student-proof-head"><h2 class="student-proof-title">From our previous customers</h2>' +
+      '<div class="student-proof-controls" aria-label="Testimonial controls"><button type="button" data-story-dir="prev" aria-label="Previous testimonial">←</button><button type="button" data-story-dir="next" aria-label="Next testimonial">→</button></div></div>' +
+      '<div class="student-proof-rail" data-story-rail tabindex="0" role="region" aria-label="Student boards and testimonials">' + STUDENT_STORIES.map((s, i) => '<article class="student-story" data-story-card>' +
+        '<img src="student-boards/' + s[1] + '" alt="Architecture student work" ' + (i === 0 ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"') + ' decoding="async">' +
+        '<div class="student-story-copy"><blockquote>“' + esc(s[2]) + '”</blockquote><p class="student-story-location"><span aria-hidden="true">' + s[4] + '</span> ' + esc(s[3]) + '</p></div></article>').join('') + '</div>' +
+      '<p class="student-proof-invite">Made your board with Studio FGA? <a href="mailto:hello@findgreatarchitecture.com?subject=I%20would%20like%20my%20Studio%20FGA%20board%20featured">Let us know if you’d like to be featured</a>. We’ll always ask before sharing.</p></section>';
+  }
+  function bindStudentProof() {
+    app.querySelectorAll('.student-proof').forEach((section) => {
+      const rail = section.querySelector('[data-story-rail]');
+      if (!rail) return;
+      const cards = [...rail.querySelectorAll('[data-story-card]')];
+      let paused = false, frame = 0, lastFrame = 0, visible = true;
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const current = () => {
+        const mid = rail.scrollLeft + rail.clientWidth / 2;
+        let idx = 0, best = Infinity;
+        cards.forEach((card, i) => { const d = Math.abs(card.offsetLeft + card.offsetWidth / 2 - mid); if (d < best) { idx = i; best = d; } });
+        return idx;
+      };
+      const move = (dir) => {
+        const i = current(), next = (i + dir + cards.length) % cards.length;
+        rail.scrollTo({ left: cards[next].offsetLeft, behavior: reduced ? 'auto' : 'smooth' });
+      };
+      section.querySelectorAll('[data-story-dir]').forEach((button) => button.addEventListener('click', () => move(button.dataset.storyDir === 'next' ? 1 : -1)));
+      section.addEventListener('mouseenter', () => { paused = true; });
+      section.addEventListener('mouseleave', () => { paused = false; });
+      section.addEventListener('focusin', () => { paused = true; });
+      section.addEventListener('focusout', (e) => { if (!section.contains(e.relatedTarget)) paused = false; });
+      rail.addEventListener('touchstart', () => { paused = true; }, { passive: true });
+      rail.addEventListener('touchend', () => { paused = false; }, { passive: true });
+      if (section.classList.contains('student-proof-full') && matchMedia('(min-width: 761px)').matches && !reduced) {
+        cards.forEach((card) => {
+          const clone = card.cloneNode(true);
+          clone.removeAttribute('data-story-card');
+          clone.setAttribute('aria-hidden', 'true');
+          const img = clone.querySelector('img'); if (img) img.alt = '';
+          rail.appendChild(clone);
+        });
+        const loopAt = cards[cards.length - 1].offsetLeft + cards[cards.length - 1].offsetWidth + (parseFloat(getComputedStyle(rail).columnGap) || 0);
+        const tick = (now) => {
+          if (!section.isConnected) { cancelAnimationFrame(frame); return; }
+          if (!lastFrame) lastFrame = now;
+          const elapsed = Math.min(now - lastFrame, 48); lastFrame = now;
+          if (!paused && visible && !document.hidden) {
+            rail.scrollLeft += elapsed * 0.024;
+            if (rail.scrollLeft >= loopAt) rail.scrollLeft -= loopAt;
+          }
+          frame = requestAnimationFrame(tick);
+        };
+        const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; });
+        observer.observe(section);
+        frame = requestAnimationFrame(tick);
+      }
+    });
+  }
 
   /* ---------------------------------------------------------- landing page: findgreatarchitecture.com/studio */
   function lnav() {
     return '<header class="top lnav"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Studio FGA</a><nav class="llinks hide-phone" aria-label="Page">' +
       [['how', 'How it works'], ['get', 'What you get'], ['pricing', 'Pricing'], ['faq', 'FAQ']].map(([id, t]) => '<a href="#' + id + '" data-act="sec" data-id="' + id + '">' + t + '</a>').join('') + '</nav><span class="spacer"></span>' +
-      '<button class="btn small on" data-act="start">Start free</button></header>';
+      '<button class="btn small on" data-act="start">' + (PAYWALL ? 'Start' : 'Start free') + '</button>' + SHAREBTN + '</header>';
   }
   const PH = (t) => '<span class="ph">[' + t + ']</span>';
   /* Hero before/after (prototype commit 3ed209a, option B, owner picked 28 Oct): six small crops of the student's real
      sheets (three rough: sketches and a model photo; three decent: plan, section, site map) -> green arrow -> the
      finished A1 board. Crops are CSS windows on the original files: [file, x0, y0, x1, y1 as fractions, label, rough]. */
-  const RAWSZ = { 'raw/sheet-1.jpg': [900, 609], 'raw/sheet-3.jpg': [900, 503], 'raw/sheet-5.jpg': [900, 611], 'raw/sheet-6.jpg': [806, 576] };
-  const CROPS = [['raw/sheet-6.jpg', 0, 0, 1, 1, 'Plan', 0], ['raw/sheet-3.jpg', .228, .036, .474, .338, 'Sketch', 1], ['raw/sheet-5.jpg', .10, .03, .75, .52, 'Section', 0],
-    ['raw/sheet-3.jpg', .609, .507, .987, .740, 'Model photo', 1], ['raw/sheet-1.jpg', .15, .225, .578, .97, 'Site map', 0], ['raw/sheet-3.jpg', .609, .258, .987, .497, 'Elevation sketch', 1]];
+  const RAWSZ = { 'raw/sheet-1.webp': [900, 609], 'raw/sheet-3.webp': [900, 503], 'raw/sheet-5.webp': [900, 611], 'raw/sheet-6.webp': [806, 576] };
+  const CROPS = [['raw/sheet-6.webp', 0, 0, 1, 1, 'Plan', 0], ['raw/sheet-3.webp', .228, .036, .474, .338, 'Sketch', 1], ['raw/sheet-5.webp', .10, .03, .75, .52, 'Section', 0],
+    ['raw/sheet-3.webp', .609, .507, .987, .740, 'Model photo', 1], ['raw/sheet-1.webp', .15, .225, .578, .97, 'Site map', 0], ['raw/sheet-3.webp', .609, .258, .987, .497, 'Elevation sketch', 1]];
   function cropEl([src, x0, y0, x1, y1, lab, rough], i) {
     const [W, H] = RAWSZ[src], w = x1 - x0, h = y1 - y0, bp = (a, span) => span >= 1 ? '0' : (a / (1 - span) * 100).toFixed(2) + '%';
     return '<div class="crop c' + i + (rough ? ' rough' : '') + '" role="img" aria-label="' + lab + ', as uploaded" style="aspect-ratio:' + (w * W / (h * H)).toFixed(3) +
@@ -1146,11 +1688,24 @@
   }
   /* The upload box sits in the hero, so a visitor starts by dropping their sheets, not by finding a button (owner,
      5 Nov 2026, after MagicSlides). The chips answer "will my files work?" before anyone asks. */
-  const heroDrop = () => '<div class="hdrop" id="hdrop" data-act="hpick" role="button" tabindex="0" aria-label="Choose or drop your drawings to start a free preview">' +
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>' +
-    '<div class="hdt"><b>Drop your sheets here</b><span><u>or choose files</u> · free preview, no login</span></div>' +
-    '<input id="hadd" type="file" multiple accept="image/png,image/jpeg,image/webp,application/pdf,.pdf,.png,.jpg,.jpeg,.webp" hidden></div>' +
-    '<div class="row fmts ins"><span class="flab">You upload</span><span class="chip">PDF</span><span class="chip">JPG · PNG</span><span class="chip">Sketch photos</span><span class="chip">Model photos</span><span class="chip">Your brief</span></div>';
+  /* Pressed, focused, hovered by a drag or opened for file choice, the box grows (taller, a bigger icon and bigger words:
+     owner, 13 Nov 2026, "more surface area"). It grows over a wrapper that keeps its resting height, so nothing below moves. */
+  const DROPICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>';
+  /* the upload panel's own version: a cover that appears over the whole files panel while files are dragged or chosen */
+  const DZMSG = '<div class="dzmsg" aria-hidden="true">' + DROPICO + '<b>Drop your sheets anywhere here</b><span>PNG, JPG, WebP or PDF</span></div>';
+  const heroDrop = () => '<div class="hdwrap" id="hdwrap"><div class="hdrop" id="hdrop" data-act="hpick" role="button" tabindex="0" aria-label="Choose or drop your drawings to start' + (PAYWALL ? '' : ' a free preview') + '">' + DROPICO +
+    '<div class="hdt"><b><span class="hd-a">Drop your sheets here</span><span class="hd-b" aria-hidden="true">Drop your sheets anywhere here</span></b><span class="hd-sub"><u>or choose files</u> · ' + (PAYWALL ? 'pay once, from ' + FROM : 'PDF, JPG, PNG · free, no login') + '</span></div>' +
+    '<input id="hadd" type="file" multiple accept="image/png,image/jpeg,image/webp,application/pdf,.pdf,.png,.jpg,.jpeg,.webp" hidden></div></div>';
+  /* "What you download" (owner, 7 Nov 2026: "this is the main deliverable", seen right away): one tile per file,
+     each saying what it holds and which apps open it. File-type icons, not app logos: Microsoft and Adobe don't
+     allow their logos without permission, and the app names say it plainly. */
+  const DOCICO = (fmt, c) => '<svg class="docico" viewBox="0 0 48 60" aria-hidden="true"><path d="M4 3h28l12 12v42H4z" fill="' + c + '"/><path d="M32 3v12h12" fill="#FFFFFF"/>' +
+    '<path d="M4 3h28l12 12v42H4zM32 3v12h12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-linejoin="round"/><text x="24" y="46" text-anchor="middle">' + fmt + '</text></svg>';
+  const OUTS = [['PDF', '#FF5A36', 'PDF', 'Board + deck, to print at A1 and present'],
+    ['PPTX', '#FFD84D', 'PowerPoint', 'Jury deck, every word editable. Also opens in Keynote, Google Slides, Canva'],
+    ['IDML', '#E4DAFF', 'InDesign', 'A1 board, every frame editable']];
+  const outsStrip = () => '<section class="wrap louts" aria-labelledby="louts-h"><h2 class="kicker" id="louts-h">What you download</h2><ul class="outs">' +
+    OUTS.map(([f, c, t, d]) => '<li>' + DOCICO(f, c) + '<div><b>' + t + '</b><span>' + d + '</span></div></li>').join('') + '</ul></section>';
   /* files dropped or chosen in the hero go straight onto the upload screen */
   function heroFiles(list) {
     if (!list || !list.length) return;
@@ -1158,25 +1713,53 @@
     if (!DEMO && S.job) { toast('You have a saved project. Continue it, or start a new one first.'); return; }
     go('upload'); asBrief = false; addFiles(list);
   }
+  /* a drag only counts when it carries files (not a dragged word or link) */
+  const hasFiles = (e) => !!e.dataTransfer && [...(e.dataTransfer.types || [])].includes('Files');
+  /* While a file is dragged anywhere over `zone`, `box` gets the class `hot` (it grows). A counter, because dragenter and
+     dragleave also fire for every child the pointer crosses. */
+  function dragZone(zone, box, onDrop) {
+    let n = 0;
+    zone.addEventListener('dragenter', (e) => { if (!hasFiles(e)) return; e.preventDefault(); n++; box.classList.add('hot'); });
+    zone.addEventListener('dragover', (e) => { if (!hasFiles(e)) return; e.preventDefault(); box.classList.add('hot'); });
+    zone.addEventListener('dragleave', () => { n = Math.max(0, n - 1); if (!n) box.classList.remove('hot'); });
+    zone.addEventListener('drop', (e) => { if (!hasFiles(e)) return; e.preventDefault(); n = 0; box.classList.remove('hot'); onDrop(e.dataTransfer.files); });
+  }
+  /* "opened for file choice": the box stays grown while the system's file window is up, until a choice, a cancel or the window coming back */
+  function whileChoosing(box, inp) {
+    const done = () => box.classList.remove('open');
+    inp.addEventListener('change', done); inp.addEventListener('cancel', done);
+    return () => { box.classList.add('open'); window.addEventListener('focus', () => setTimeout(done, 400), { once: true }); };
+  }
   function bindHeroDrop() {
-    const d = document.getElementById('hdrop'), inp = document.getElementById('hadd');
+    const d = document.getElementById('hdrop'), inp = document.getElementById('hadd'), wrap = document.getElementById('hdwrap');
     if (!d || !inp) return;
-    ['dragenter', 'dragover'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.add('hot'); }));
-    ['dragleave', 'drop'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.remove('hot'); }));
-    d.addEventListener('drop', (e) => heroFiles(e.dataTransfer.files));
-    d.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); } });
+    const opened = whileChoosing(d, inp);
+    /* the whole top of the page takes a drop, not only the box */
+    dragZone(document.querySelector('.lhero') || d, d, heroFiles);
+    d.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); opened(); } });
+    d.addEventListener('click', () => { if (!(!DEMO && S.job)) opened(); });
     inp.addEventListener('click', (e) => e.stopPropagation());
     inp.addEventListener('change', (e) => { const f = [...e.target.files]; e.target.value = ''; heroFiles(f); });
+    /* reserve the resting height, so the box can grow over what is below it without pushing it */
+    if (!wrap) return;
+    const fit = () => {
+      if (d.matches(':active, :focus-visible, .hot, .open')) return;
+      wrap.classList.remove('on'); wrap.style.setProperty('--hd0', d.offsetHeight + 'px'); wrap.classList.add('on');
+    };
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    let rt = null;
+    window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fit, 150); });
   }
   /* "Not one slide. The whole deck." (owner, 5 Nov 2026, after MagicSlides): every slide of the sample deck as cards
      to swipe or arrow through. Each slide draws only when it nears the screen. */
   const deckFlip = () => {
     const sl = F.visibleSlides(HP);
     return '<section class="wrap" id="deck"><h2 class="kicker">The whole deck</h2><p class="big hd">Not one slide. The whole deck.</p>' +
-      '<p class="lede">All ' + sl.length + ' slides of the Law Garden sample, made from the same six files as the board. Flip through.</p>' +
+      '<p class="lede">All ' + sl.length + ' slides, from the same six files as the board.</p>' +
       '<div class="flip"><button class="farr" data-act="flip" data-v="prev" aria-label="Previous slide" disabled>←</button>' +
       '<div class="ftrack" id="ftrack" tabindex="0" role="region" aria-label="Sample deck, ' + sl.length + ' slides">' +
-      sl.map((x, i) => '<div class="fcard" data-i="' + i + '" aria-label="Slide ' + (i + 1) + ' of ' + sl.length + '"><div class="sth" data-lmini="slide:' + x.n + '" data-m="h" data-w="620" data-fit="1"></div></div>').join('') +
+      sl.map((x, i) => '<div class="fcard" data-i="' + i + '" aria-label="Slide ' + (i + 1) + ' of ' + sl.length + '"><div class="sth" data-lmini="slide:' + x.n + '" data-m="h" data-w="620" data-fit="1" data-ttl="' + esc(slideTitle(x)) + '"></div>' + LDOV('m') + '</div>').join('') +
       '</div><button class="farr" data-act="flip" data-v="next" aria-label="Next slide">→</button></div>' +
       '<p class="fcount" aria-live="polite"><b id="fnum">1</b> / ' + sl.length + ' · <span id="ftitle">' + esc(slideTitle(sl[0])) + '</span></p></section>';
   };
@@ -1184,7 +1767,8 @@
     const tr = document.getElementById('ftrack');
     if (!tr) return;
     const cards = [...tr.querySelectorAll('.fcard')], sl = F.visibleSlides(HP);
-    const draw = (c) => { const el = c.querySelector('[data-lmini]'); if (!el) return; el.dataset.mini = el.dataset.lmini; el.removeAttribute('data-lmini'); fillMinis(c); };
+    const draw = (c) => idle(() => drawCard(c));
+    armSweep();   // whatever the observers do, every card is drawn soon after the page has loaded
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { draw(e.target); io.unobserve(e.target); } }), { root: tr, rootMargin: '0px 120% 0px 120%' });
       const outer = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { cards.forEach((c) => io.observe(c)); outer.disconnect(); } }, { rootMargin: '300px 0px' });
@@ -1216,22 +1800,25 @@
   /* "What your free preview looks like" (owner, 5 Nov 2026): the demo's real preview screen (preview-shot.webp, the
      Law Garden sample at ?demo=1#plan) with numbered callouts, so visitors know what they get before uploading. The
      building check only appears on a live job, so it is drawn here as a still copy of that card. */
-  const PVCALL = [[13.5, 42, 'Your drawings, placed', 'Every sheet you upload lands on the board and in the deck, retouched by AI and labelled.'],
-    [17, 33, 'Grey boxes: what AI Studio makes', 'Striped boxes are the new pictures: a hero render, an elevation, a section. You see where each one goes before it exists.'],
+  const PVCALL = [[13.5, 42, 'Your drawings, placed', 'Retouched by AI and labelled.'],
+    [17, 33, 'Striped boxes: what AI Studio makes', 'New pictures, shown where they will go.'],
     [0, 0, 'A quick check of your building', ''],
-    [70.5, 9, 'Change anything before you pay', 'Move, swap or remove any picture, reorder the deck, turn an idea off. The preview is free.']];
+    [70.5, 9, 'Change anything before you pay', 'Move, swap, reorder or remove.']];
   const previewShow = () => '<section class="wrap" id="preview"><h2 class="kicker">Your free preview</h2><p class="big hd">What your free preview looks like</p>' +
-    '<p class="lede">The real preview screen, from the Law Garden sample. Yours shows your own sheets.</p><div class="pvshow"><figure class="pvshot">' +
-    '<img src="preview-shot.webp" width="1400" height="986" loading="lazy" alt="The free preview: an A1 board laid out with the student\'s drawings, striped boxes for new AI images, and the order card">' +
-    PVCALL.map(([x, y], i) => x ? '<span class="pvpin" style="left:' + x + '%;top:' + y + '%" aria-hidden="true">' + (i + 1) + '</span>' : '').join('') + '</figure>' +
+    '<div class="pvshow"><figure class="pvshot ldwrap">' +
+    '<img src="preview-shot.webp" width="1400" height="986" loading="lazy" decoding="async" alt="The free preview: an A1 board laid out with the student\'s drawings, striped boxes for new AI images, and the order card">' +
+    PVCALL.map(([x, y], i) => x ? '<span class="pvpin" style="left:' + x + '%;top:' + y + '%" aria-hidden="true">' + (i + 1) + '</span>' : '').join('') + LDOV('l') + '</figure>' +
     '<ol class="pvlist">' + PVCALL.map(([, , t, d], i) => '<li><span class="pvpin" aria-hidden="true">' + (i + 1) + '</span><div><b>' + t + '</b>' +
-      (i === 2 ? '<span>Studio tells you what it read from your drawings. One tap says yes; “Fix it” corrects it.</span><div class="bcheck pvbc" aria-hidden="true"><p class="bq"><span><b>We read:</b> 1 block · tensile roof. <b>Right?</b></span></p><div class="bopts"><span class="bopt yes">Yes</span><span class="bopt">Fix it</span></div></div>' : '<span>' + d + '</span>') +
-      '</div></li>').join('') + '</ol></div>' +
-    '<p class="pvgo"><button class="link" data-act="toHero">Try it with your sheets →</button></p></section>';
+      (i === 2 ? '<span>One tap to confirm what Studio read.</span><div class="bcheck pvbc" aria-hidden="true"><p class="bq"><span><b>We read:</b> 1 block · tensile roof. <b>Right?</b></span></p><div class="bopts"><span class="bopt yes">Yes</span><span class="bopt">Fix it</span></div></div>' : '<span>' + d + '</span>') +
+      '</div></li>').join('') + '</ol></div></section>';
+  /* the paywall flow has no free preview, so its spot points to the real boards and the walkthrough instead (owner, 10 Nov 2026) */
+  const seeFirst = () => '<section class="wrap" id="seefirst"><h2 class="kicker">See it first</h2><p class="big hd">Real boards, before you pay</p>' +
+    '<p class="lede">Look through boards made with Studio FGA, or watch one project go from sheets to a jury board.</p><div class="row">' +
+    '<button class="btn" data-act="sec" data-id="boards">Boards made with Studio FGA</button><button class="btn" data-act="sec" data-id="watch">Watch it work · 2:43</button></div></section>';
   /* "Watch it work" (owner, 6 Nov 2026): the 2:43 walkthrough of the Law Garden sample, captions burned in. Nothing
      downloads until play (preload="none"); the poster is one frame from the video. */
   const watch = () => '<section class="wrap" id="watch"><h2 class="kicker">Watch it work</h2><p class="big hd">One real project, start to finish</p>' +
-    '<p class="lede">A student’s Law Garden sheets become an A1 board and a jury deck, and you see what the AI did to each drawing. Under three minutes, captions on.</p>' +
+    '<p class="lede">Under three minutes, captions on.</p>' +
     '<figure class="wvid"><video controls playsinline preload="none" poster="video/poster.webp" width="1920" height="1080" aria-label="Studio FGA walkthrough: a student’s sheets to a jury-ready A1 board and deck">' +
     '<source src="video/studio-fga-walkthrough.mp4" type="video/mp4"></video></figure></section>';
   /* "Boards made with Studio FGA" (owner, 5 Nov 2026): five boards from our own pipeline. k5 is the real student
@@ -1244,6 +1831,17 @@
     ['k3', 0, 'Based on the Sydney Opera House · Jørn Utzon', 7, '', 600, 424, 'Harbour Arts Centre, a cluster of shell roofs on a stepped platform by the water'],
     ['k4', 0, 'Based on the Farnsworth House · Mies van der Rohe', 10, 'Drawing Sheet text style', 600, 849, 'River Pavilion again, from more files, in the Drawing Sheet text style']];
   const GBASE = 'sample/gallery/';
+  function studentBoardOpen(i) {
+    const s = STUDENT_STORIES[Number(i)];
+    if (!s || !window.HTMLDialogElement) return;
+    const back = document.activeElement, d = document.createElement('dialog');
+    d.className = 'glight student-board-lightbox'; d.setAttribute('aria-label', 'Student board example');
+    d.innerHTML = '<div class="glbar"><b>Student board example</b><span class="spacer"></span><a class="link" href="student-boards/' + encodeURIComponent(s[1]) + '" target="_blank" rel="noopener">Full size ↗</a><button class="gx" aria-label="Close" autofocus>×</button></div><div class="glimg"><img src="student-boards/' + encodeURIComponent(s[1]) + '" decoding="async" alt="Architecture student board example"></div>';
+    document.body.appendChild(d);
+    d.addEventListener('close', () => { d.remove(); if (back && back.focus) back.focus({ preventScroll: true }); });
+    d.addEventListener('click', (e) => { if (e.target === d || e.target.classList.contains('glimg') || e.target.closest('.gx')) d.close(); else if (e.target.tagName === 'IMG') e.target.closest('.glimg').classList.toggle('zoom'); });
+    d.showModal();
+  }
   let galCredits = null;
   const galTag = (stu) => '<span class="chip' + (stu ? ' lime' : '') + '">' + (stu ? 'Student project' : 'Test project') + '</span>';
   /* licence names in a credit become links; "CC BY-SA 3.0 AT" (the Austrian port) and CC0 stay plain text */
@@ -1254,15 +1852,16 @@
     const src = galCredits && galCredits.sources && /^https:\/\/commons\.wikimedia\.org\//.test(galCredits.sources[k] || '') ? galCredits.sources[k] : '';
     return (c ? licLinks(esc(c)) : 'Credits being added') + (c && src ? ' <a class="link" href="' + esc(src) + '" target="_blank" rel="noopener">(sources)</a>' : '');
   };
-  const galCreditLine = () => '<p class="kicker">Photo credits</p>' + GAL.map(([k, stu, t, n]) =>
+  const galCreditLine = () => GAL.map(([k, stu, t, n]) =>
     '<p><b>' + (stu ? 'Law Garden student project' : esc(t.replace(/ · .*$/, '')) + ' (' + n + ' files)') + ':</b> ' + galCredit(k) + '</p>').join('') +
     (galCredits && typeof galCredits.note === 'string' && galCredits.note.trim() ? '<p class="gnote">' + licLinks(esc(galCredits.note.trim())) + '</p>' : '');
   const gallery = () => '<section class="wrap" id="boards"><h2 class="kicker">Examples</h2><p class="big hd">Boards made with Studio FGA</p>' +
-    '<p class="lede">One real student project and four test projects we ran on famous buildings, to show what different inputs give you.</p><div class="ggrid">' +
+    '<p class="lede">One student project and four tests on famous buildings.</p><div class="ggrid">' +
     GAL.map(([k, stu, t, n, extra, w, h, alt]) => '<button class="gcard" data-act="gopen" data-k="' + k + '" aria-haspopup="dialog">' +
-      '<span class="gimg"><img src="' + GBASE + k + '-thumb.webp" width="' + w + '" height="' + h + '" loading="lazy" decoding="async" alt="A1 board: ' + esc(alt) + '"></span>' +
+      '<span class="gimg ldwrap"><img src="' + GBASE + k + '-thumb.webp" width="' + w + '" height="' + h + '" loading="lazy" decoding="async" alt="A1 board: ' + esc(alt) + '">' + LDOV('s') + '</span>' +
       '<span class="gtxt">' + galTag(stu) + '<b>' + esc(t) + '</b><span class="gmeta">From ' + n + ' files' + (extra ? ' · ' + esc(extra) : '') + '</span></span></button>').join('') + '</div>' +
-    '<div class="gcred" id="gcred">' + galCreditLine() + '</div></section>';
+    '<div class="student-gallery"><h3 class="kicker">Student board examples</h3><div class="student-gallery-grid">' + STUDENT_STORIES.map((s, i) => '<button class="student-gallery-card" data-act="studentBoard" data-i="' + i + '" aria-haspopup="dialog" aria-label="Open student board example ' + (i + 1) + '"><img src="student-boards/' + s[1] + '" loading="lazy" decoding="async" alt="Architecture student board example"></button>').join('') + '</div></div>' +
+    '<details class="gcredw"><summary>Photo credits</summary><div class="gcred" id="gcred">' + galCreditLine() + '</div></details></section>';
   function bindGallery() {
     if (galCredits || !document.getElementById('gcred')) return;
     fetch(GBASE + 'credits.json', { cache: 'no-cache' }).then((r) => r.ok ? r.json() : {}).catch(() => ({})).then((j) => {
@@ -1279,56 +1878,49 @@
     d.className = 'glight'; d.setAttribute('aria-label', (stu ? 'Student project: ' : 'Test project: ') + t);
     d.innerHTML = '<div class="glbar">' + galTag(stu) + '<b>' + esc(t) + '</b><span class="gmeta">From ' + n + ' files</span><span class="spacer"></span>' +
       '<a class="link" href="' + GBASE + k + '-large.webp" target="_blank" rel="noopener">Full size ↗</a><button class="gx" aria-label="Close" autofocus>×</button></div>' +
-      '<div class="glimg"><img src="' + GBASE + k + '-large.webp" width="1600" height="' + Math.round(h * 1600 / w) + '" alt="A1 board: ' + esc(alt) + '"></div>' +
+      '<div class="glimg"><div class="glbox ldwrap" style="--ar:' + w + ' / ' + h + ';--arn:' + (w / h).toFixed(4) + '"><img src="' + GBASE + k + '-large.webp" width="1600" height="' + Math.round(h * 1600 / w) + '" decoding="async" alt="A1 board: ' + esc(alt) + '">' + LDOV('l') + '</div></div>' +
       '<p class="glcred"><b>Photo credits:</b> ' + galCredit(k) + '</p>';
     document.body.appendChild(d);
     d.addEventListener('close', () => { d.remove(); if (back && back.focus) back.focus({ preventScroll: true }); });
     d.addEventListener('click', (e) => {
       if (e.target === d || e.target.classList.contains('glimg') || e.target.closest('.gx')) d.close();
-      else if (e.target.tagName === 'IMG') e.target.parentElement.classList.toggle('zoom'); /* tap the board to read it at full width */
+      else if (e.target.tagName === 'IMG') e.target.closest('.glimg').classList.toggle('zoom'); /* tap the board to read it at full width */
     });
     d.showModal();
+    watchLoad(d);
   }
   /* a saved job is offered on the landing, never opened by itself (owner's live test, 28 Oct) */
   const newJobLink = () => '<button class="link" data-act="newJob">' + (S.newArm ? 'Click again: this clears your saved project from this browser' : 'Start a new project') + '</button>';
   const savedJobRow = () => !DEMO && S.job ? '<div class="row savedjob"><button class="chip lime" data-act="resume">Continue your project →</button>' + newJobLink() + '</div>' : '';
   V.home = () => {
-    const steps = [['Upload', 'Drop in what you have: plans, sections, sketches, model photos, even screenshots of your sheets. 5 to 10 is best.', 'up'],
-      ['Answer a few questions', 'A few quick taps and your concept in a few words.', 'q'],
-      ['Preview your board and deck, free', 'See which drawing goes where and what each slide says. Move, swap or remove anything.', 'plan'],
-      ['Pay once, then download', 'Your A1 board and jury deck. Fix anything in the editor, then take PDF, PowerPoint or InDesign.', 'dl']];
+    const steps = PAYWALL ? [['Upload', 'Plans, sections, sketches, model photos. 5 to 10 is best.', 'up'],
+      ['Answer a few questions', 'Your title block, how far AI goes, your concept.', 'q'],
+      ['Pay once', 'Polish ' + usd(PRICE.nice) + ' or Transform ' + usd(PRICE.great) + '. Ready in about 5–7 minutes.', 'plan'],
+      ['Edit and download', 'Fix anything in the editor. Not jury-ready? Free redo or money back.', 'dl']]
+      : [['Upload', 'Plans, sections, sketches, model photos. 5 to 10 is best.', 'up'],
+      ['Answer a few questions', 'Your title block, how far AI goes, your concept.', 'q'],
+      ['Preview free', 'See every page. Move, swap or remove anything.', 'plan'],
+      ['Pay once, download', 'Fix anything in the editor, then download.', 'dl']];
     const sico = { up: '<path d="M12 16V4M7 9l5-5 5 5M5 20h14"/>', q: '<path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .8-1 1.6M12 17h.01"/><circle cx="12" cy="12" r="9"/>', plan: '<path d="M4 6h16M4 12h10M4 18h7"/><circle cx="19" cy="16" r="3"/>', dl: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>' };
-    const faq = [
-      ['What if I don’t like the result?', 'You preview your whole board and deck before you pay. If the result is not right, you get one free redo within 7 days. There are no refunds, so check the preview first. <a class="link" href="refund/">Refund policy</a>'],
-      ['Can I keep editing after I download?', 'Yes. Swap pictures, crop them and fix any line in Studio’s editor, then keep going in PowerPoint, Keynote, Google Slides, Canva or InDesign.'],
-      ['How many free previews can I make?', 'Two a day. Each one is a full preview of your board and deck.'],
-      ['What happens to my files?', 'Your uploads, your answers (with the name, project title, location and program you type) and your finished board and deck are kept for 30 days so you can reopen, edit and redo them, then deleted. We don’t sell your data or use your files to train AI models. <a class="link" href="privacy/">Privacy policy</a>'],
-      ['Does it work on my phone?', 'Yes. A laptop is easier for editing a big board, and it is usually where your drawings are.']];
     return '<main class="land">' +
       '<section class="lhero wrap"><div class="lcopy">' +
       /* one H1 that names the product for search (owner, 29 Oct 2026): the small line plus the big headline, same look */
       '<h1 class="lh1"><span class="kicker">AI architecture presentation generator · for students and studios<span class="sr">: </span></span><span class="huge">Messy drawings. <span class="hl">Jury-ready board.</span></span></h1>' +
-      '<p class="lede">Upload your plans, sections, sketches and model photos. Answer a few quick questions. AI Studio plans the story, writes the text and sets an A1 board and a matching jury deck that you can still edit.</p>' +
-      heroDrop() + savedJobRow() +
-      '<div class="row fmts"><span class="flab">You get</span><span class="chip">A1 board</span><span class="chip">16:9 jury deck</span><span class="chip">PDF · PowerPoint · InDesign</span></div></div>' +
-      heroArt() + '</section>' +
-      '<section class="wrap opens"><p class="kicker">Opens in</p><div class="row"><span class="chip">PowerPoint</span><span class="chip">Keynote</span><span class="chip">Google Slides</span><span class="chip">Canva</span><span class="chip">InDesign</span></div>' +
-      '<p class="status">Sample: a real student’s community centre for the cloth vendors of Law Garden, Ahmedabad, shown with the owner’s permission.</p></section>' +
-      '<section class="wrap" id="how"><h2 class="kicker">How it works</h2><p class="big hd">Four steps. The first three are free.</p><div class="lsteps">' +
+      '<p class="lede">Upload your plans, sections and sketches. Get an A1 board and a matching jury deck, written and laid out, still editable.</p>' +
+      heroDrop() + savedJobRow() + '</div>' +
+      heroArt() + '</section>' + studentProof('landing') + outsStrip() +
+      '<section class="wrap" id="how"><h2 class="kicker">How it works</h2><p class="big hd">' + (PAYWALL ? 'Four steps. Pay once, from ' + FROM + '.' : 'Four steps. The first three are free.') + '</p><div class="lsteps">' +
       steps.map((t, i) => '<div class="lstep card"><span class="lnum">' + (i + 1) + '</span><svg viewBox="0 0 24 24" aria-hidden="true">' + sico[t[2]] + '</svg><h3 class="h3">' + t[0] + '</h3><p>' + t[1] + '</p></div>').join('') + '</div></section>' +
-      watch() + previewShow() +
-      '<section class="band"><div class="wrap bandin"><div><p class="big hd">See it before you pay.</p><p class="lede">Upload, answer a few questions and preview your board and deck for free. Pay only when you want the final files.</p></div>' + shiny('start', 'Start free', 'No login · preview free') + '</div></section>' +
+      watch() + (PAYWALL ? seeFirst() : previewShow()) +
+      '<section class="band"><div class="wrap bandin"><p class="big hd">' + (PAYWALL ? 'Jury-ready, or your money back.' : 'See it before you pay.') + '</p>' + (PAYWALL ? shiny('start', PAY_CTA[0], PAY_CTA[1]) : shiny('start', 'Start free', 'No login · preview free')) + '</div></section>' +
       '<section class="wrap" id="get"><h2 class="kicker">What you get</h2><p class="big hd">Everything a jury expects, done for you</p><div class="deal deal2">' + sheets(8, '', 'h') +
       '<div class="dealtxt">' + getsList(null, F.visibleSlides(HP).length) + '</div></div></section>' +
       deckFlip() + gallery() +
-      '<section class="wrap" id="examples"><h2 class="kicker">Before and after</h2><p class="big hd">From your sheets to a jury board</p><p class="lede">Real pairs from the sample project.</p>' + didCards() + '</section>' +
+      '<section class="wrap" id="examples"><h2 class="kicker">Before and after</h2><p class="big hd">From your sheets to a jury board</p>' + didCards() + '</section>' +
       '<section class="wrap" id="pricing"><h2 class="kicker">Pricing</h2><p class="big hd">Pay once per project. No subscription.</p><div class="tiers">' +
-      ['nice', 'great'].map((k) => '<div class="tier ltier' + (k === 'great' ? ' sel' : '') + '"><span class="kicker">' + TIERS[k][0] + (k === 'great' ? ' · the full treatment' : '') + '</span><span class="price">$' + TIERS[k][1] + '</span>' + aboutLocal(TIERS[k][1]) + '<p class="per">A1 board + jury deck</p><ul>' + TIERS[k][2].map((x) => '<li>' + x + '</li>').join('') + '</ul></div>').join('') +
-      '</div><p class="lede">Both include the editor and one free redo within 7 days. No refunds. Charged in your currency at checkout. Opens in PowerPoint, Keynote, Google Slides, Canva and InDesign.</p>' + shiny('start', 'Start free', 'Preview free before you pay') + '</section>' +
-      '<section class="wrap narrow2" id="faq"><h2 class="kicker">FAQ</h2><p class="big hd">Before you start</p><div class="faq">' +
-      faq.map(([q, a]) => '<details><summary>' + q + '</summary><p>' + a + '</p></details>').join('') + '</div>' +
-      '<p class="lede">Making it by hand? Read our <a class="link" href="../guides/a1-presentation-board/">step-by-step guide to an A1 presentation board</a>.</p></section>' +
-      '<section class="band dark"><div class="wrap bandin"><p class="big hd">Your jury is closer than you think.</p>' + shiny('start', 'Start free', 'No login · preview free') + '</div></section>' +
+      tierCard('nice', 'land') + tierCard('great', 'land') +
+      '</div><p class="lede">Both make an A1 board and a jury deck. ' + GUARANTEE + ' Charged in your currency.</p>' + (PAYWALL ? '' : shiny('start', 'Start free', 'Preview free before you pay')) + '</section>' +
+      '<section class="band dark"><div class="wrap bandin"><p class="big hd">Your jury is closer than you think.</p>' + (PAYWALL ? shiny('start', PAY_CTA[0], PAY_CTA[1]) : shiny('start', 'Start free', 'No login · preview free')) + '</div></section>' +
       lfoot() + '</main>';
   };
 
@@ -1336,7 +1928,7 @@
   const LEGALLINKS = '<a class="link" href="terms/">Terms</a> · <a class="link" href="privacy/">Privacy</a> · <a class="link" href="refund/">Refund policy</a> · <a class="link" href="../pricing/">Pricing</a> · <a class="link" href="guides/">Guides</a>';
   const FOOTLINE = 'Studio FGA is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record';
   const lfoot = () => '<footer class="lfoot wrap"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Studio FGA</a><p>' + FOOTLINE + '</p><p class="row">' + LEGALLINKS + '</p>' +
-    '<p>Part of <a class="link" href="/">Find Great Architecture</a> · findgreatarchitecture.com/studio · @findgreatarchitecture</p>' + (DEMO ? '' : '<a class="link" href="?demo=1#home">Try the demo with a sample project</a>') + '</footer>';
+    '<p>Part of <a class="link" href="/">Find Great Architecture</a> · findgreatarchitecture.com/studio · @findgreatarchitecture</p>' + SOCIALROW + (DEMO ? '' : '<a class="link" href="?demo=1#home">Try the demo with a sample project</a>') + '</footer>';
 
   /* ---------------------------------------------------------- render */
   let ed = null;
@@ -1347,11 +1939,15 @@
     if (sc !== 'edit') ed = null;
     if ((sc === 'edit' && !P) || (sc === 'plan' && !Q())) { S.screen = sc = (sc === 'edit' ? 'result' : 'upload'); }
     app.innerHTML = (VIEW ? viewBanner() : '') + (sc === 'edit' ? '' : (STEP[sc] === -1) ? lnav() : top()) + V[sc]();
-    fillMinis(app);
+    if (STEXT) { if (sc === 'home') { const f = app.querySelector('.land > .band.dark') || app.querySelector('.land > .lfoot'); if (f) f.before(STEXT); else app.appendChild(STEXT); } else STEXT.remove(); }
+    fillMinis(app, sc === 'home');
+    bindStudentProof();
+    watchLoad(app);
     if (sc === 'edit') startEditor();
     if (sc === 'making' && DEMO) runMaking();
     if (sc === 'result' && !P && !DEMO) fillResultArt();
     if (VIEW) { viewOnlyMarks(); return; }   // no drop zones, no focus in a box
+    if (sc === 'price') warmDodo();   // the checkout's script loads here, not on the landing
     if (sc === 'upload') bindDrop();
     if (sc === 'home') { bindHeroDrop(); bindFlip(); bindGallery(); }
     if (sc === 'q') { const ci = document.getElementById('cardin'); if (ci) ci.focus(); }
@@ -1369,17 +1965,105 @@
     app.innerHTML = viewBanner() + '<main class="wrap narrow"><p class="kicker">Owner view</p><h1 class="mid">' + esc(msg) + '</h1>' +
       '<p class="lede">Open a new link with “View their preview” on the admin page. Nothing here changes the student’s job.</p></main>';
   }
-  function fillMinis(root) {
-    root.querySelectorAll('[data-mini]').forEach((el) => {
-      const M = modelOf(el.dataset.m);
-      if (!M) return;
-      const [kind, n] = el.dataset.mini.split(':');
-      const page = kind === 'board' ? M.board : M.slides.find((s) => s.n === +n);
-      if (!page) return;
-      el.innerHTML = '';
-      const w = el.dataset.fit ? Math.max(+(el.dataset.min || 110), Math.min(+el.dataset.w, (el.parentElement.clientWidth || +el.dataset.w) - 6)) : +el.dataset.w;
-      el.appendChild(F.miniSheet(M, page, w));
-    });
+  /* Thumbnails (data-mini) are drawn where they are, but the ones far down the landing page are only RESERVED at first (an empty box
+     of the final size with the shuffle, marked data-rsv) so the first paint isn't spent building twenty sheets. Drawing them
+     later is an optimisation, never a dependency (owner, 15 Nov 2026: the whole "what you get" section sat empty): they are drawn
+     (1) when they near the screen (IntersectionObserver), AND, whether or not that ever fires, (2) by a sweep that draws what is
+     left a few at a time once the page has loaded, nearest first, (3) on any scroll or resize, and (4) all at once at the latest
+     4 s after load. Timers carry all of it, because idle callbacks are throttled in background tabs and not there in Safari. */
+  const ric = window.requestIdleCallback ? (f) => window.requestIdleCallback(f, { timeout: 400 }) : (f) => setTimeout(f, 16);
+  /* run f once, in idle time, but never later than 300 ms (a throttled idle callback must not hold a picture back) */
+  function idle(f) { let done = 0; const run = () => { if (!done) { done = 1; f(); } }; ric(run); setTimeout(run, 300); }
+  const miniPage = (el) => { const M = modelOf(el.dataset.m); if (!M) return null; const [kind, n] = el.dataset.mini.split(':'); const pg = kind === 'board' ? M.board : M.slides.find((s) => s.n === +n); return pg ? [M, pg] : null; };
+  const miniW = (el) => el.dataset.fit ? Math.max(+(el.dataset.min || 110), Math.min(+el.dataset.w, (el.parentElement.clientWidth || +el.dataset.w) - 6)) : +el.dataset.w;
+  const shufSize = (w) => w < 120 ? 'xs' : w < 260 ? 's' : 'm';
+  function drawMini(el, w) {
+    const mp = miniPage(el);
+    if (!mp) { el.removeAttribute('data-rsv'); const o = el.querySelector(':scope > .ldov'); if (o) o.remove(); return; }
+    if (w === undefined) w = miniW(el);
+    el.removeAttribute('data-rsv');
+    if (!el.dataset.ttl) el.dataset.ttl = mp[1].kind === 'board' || el.dataset.mini === 'board' ? 'A1 board' : slideTitle(mp[1]);
+    el.innerHTML = ''; el.style.width = el.style.height = '';
+    el.appendChild(F.miniSheet(mp[0], mp[1], w, !!el.closest('.lhero')));   // the hero's own board loads at once, everything else lazily
+    el.classList.add('ldwrap'); el.classList.remove('ready'); el._ld = 0;
+    el.insertAdjacentHTML('beforeend', LDOV(shufSize(w)));
+    watchLoad(el);
+  }
+  /* a card of "The whole deck" (its sheet waits in data-lmini until drawn) */
+  function drawCard(c) {
+    const el = c && c.querySelector('[data-lmini]');
+    if (!el) return;
+    el.dataset.mini = el.dataset.lmini; el.removeAttribute('data-lmini');
+    drawMini(el);
+    const o = c.querySelector(':scope > .ldov'); if (o) o.remove();
+  }
+  /* an empty box of the sheet's final size (w, plus the box's own border bx, by), the shuffle in it. Marked data-rsv: watchLoad leaves it
+     alone (it is not "ready", it is not drawn) until drawMini draws it */
+  function reserveMini(el, w, bx, by) {
+    const mp = miniPage(el);
+    if (!mp) return;
+    el.innerHTML = '';
+    el.dataset.rsv = '1';
+    el.style.width = (w + bx) + 'px';
+    el.style.height = (mp[1].h / mp[1].w * w + by) + 'px';
+    el.classList.add('ldwrap'); el.classList.remove('ready'); el._ld = 0;
+    el.insertAdjacentHTML('beforeend', LDOV(shufSize(w)));
+  }
+  /* the safety sweep: draws whatever is still reserved, nearest to the screen first, 4 at a time, on timers */
+  let sweepT = 0, capT = 0, sweepArmed = 0;
+  const lateLeft = () => [...document.querySelectorAll('[data-rsv], [data-lmini]')];
+  function drawLate(el) { if (el.hasAttribute('data-lmini')) drawCard(el.closest('.fcard')); else if (el.hasAttribute('data-rsv')) drawMini(el); }
+  function sweep(mode) {   // mode: 'all' (the 4 s cap), 'near' (a scroll or resize: only what is near the screen), else everything, nearest first
+    sweepT = 0;
+    const left = lateLeft();
+    if (!left.length) return;
+    const vh = window.innerHeight;
+    let take = left;
+    if (mode !== 'all') {
+      const ds = left.map((el) => { const r = el.getBoundingClientRect(); return [r.bottom < 0 ? -r.bottom : r.top > vh ? r.top - vh : 0, el]; }).sort((a, b) => a[0] - b[0]);
+      take = (mode === 'near' ? ds.filter((x) => x[0] < vh * 1.5) : ds).slice(0, 4).map((x) => x[1]);
+    }
+    take.forEach(drawLate);
+    if (take.length && take.length < left.length) sweepT = setTimeout(() => sweep(mode), 60);
+  }
+  /* called whenever thumbnails have been reserved: start sweeping 1.5 s after the page has loaded, finish by 4 s after it */
+  function armSweep() {
+    if (sweepArmed) return;
+    sweepArmed = 1;
+    let t0 = 0;
+    const go = () => {
+      if (t0) return;
+      t0 = 1; sweepArmed = 0;
+      clearTimeout(sweepT); sweepT = setTimeout(() => sweep(), 1500);
+      if (!capT) capT = setTimeout(() => { capT = 0; sweep('all'); }, 4000);
+    };
+    if (document.readyState === 'complete') go();
+    else { window.addEventListener('load', go, { once: true }); setTimeout(go, 3000); }   // a page whose load event is held up by something else still sweeps
+  }
+  const kick = () => { if (!sweepT && document.querySelector('[data-rsv], [data-lmini]')) sweepT = setTimeout(() => sweep('near'), 100); };
+  window.addEventListener('scroll', kick, { passive: true });
+  window.addEventListener('resize', kick);
+  let miniIO = null;
+  function fillMinis(root, lazy, resizing) {
+    let els = [...root.querySelectorAll('[data-mini]')];
+    /* on a resize, a sheet that is already drawn at the right width is left alone (no flash of the shuffle) */
+    if (resizing) els = els.filter((el) => { const m = el.querySelector(':scope > .mini'); return !(m && parseFloat(m.style.width) === miniW(el)); });
+    if (miniIO && (lazy || root === app)) { miniIO.disconnect(); miniIO = null; }
+    if (!lazy || !('IntersectionObserver' in window)) { els.forEach((el) => drawMini(el)); return; }
+    /* all the measuring first, then all the writing: one layout, not one per thumbnail */
+    const vh = window.innerHeight;
+    const info = els.map((el) => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
+      return { el, w: miniW(el), near: r.top < vh * 1.15 && r.bottom > 0, bx: parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth), by: parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth) }; });
+    const later = [];
+    info.forEach((o) => { if (o.near) drawMini(o.el, o.w); else { reserveMini(o.el, o.w, o.bx, o.by); later.push(o.el); } });
+    if (!later.length) return;
+    armSweep();
+    miniIO = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      miniIO.unobserve(e.target);
+      idle(() => { if (e.target.isConnected && e.target.hasAttribute('data-rsv')) drawMini(e.target); });
+    }), { rootMargin: '700px 0px' });
+    later.forEach((el) => miniIO.observe(el));
   }
 
   /* ---------- making */
@@ -1390,17 +2074,26 @@
     mkT = setTimeout(() => {
       if (S.screen !== 'making') return;
       S.mk += 1; saveS();
-      if (S.mk >= MAKE().length) { S.mk = 0; go('result'); } else render();
+      if (S.mk >= MAKE().length) { S.mk = 0; go('result'); return; }
+      /* tick the step in place, so the shuffling sheets above it keep moving instead of restarting */
+      const mk = document.getElementById('mk'), st = document.getElementById('mkstep');
+      if (mk && st) { mk.innerHTML = demoSteps(); st.textContent = 'STEP ' + (S.mk + 1) + ' OF ' + MAKE().length; runMaking(); } else render();
     }, 1100);
   }
 
   /* ---------- upload */
   function bindDrop() {
-    const d = document.getElementById('drop');
-    ['dragenter', 'dragover'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.add('hot'); }));
-    ['dragleave', 'drop'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.remove('hot'); }));
-    d.addEventListener('drop', (e) => { asBrief = false; addFiles(e.dataTransfer.files); });
-    document.getElementById('add').addEventListener('change', (e) => { addFiles(e.target.files); e.target.value = ''; });
+    const d = document.getElementById('drop'), main = d.closest('main') || d, add = document.getElementById('add');
+    /* the whole screen takes a drop and the whole files panel lights up (not only the dashed edge) */
+    dragZone(main, d, (files) => { asBrief = false; addFiles(files); });
+    add.addEventListener('change', (e) => { addFiles(e.target.files); e.target.value = ''; });
+    const opened = whileChoosing(d, add);
+    const bare = (t) => t === d || (t.closest && t.closest('.dzmsg')) || (t.matches && t.matches('.files, .row, .status') && t.closest('#drop') === d && !t.closest('button, a, .file'));
+    d.addEventListener('pointerdown', (e) => { if (bare(e.target)) d.classList.add('press'); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach((t) => d.addEventListener(t, () => d.classList.remove('press')));
+    /* the empty parts of the panel are a button too: a click anywhere on it that is not a file or a button chooses files */
+    d.addEventListener('click', (e) => { if (bare(e.target) && !e.target.closest('input')) { asBrief = false; add.click(); opened(); } });
+    d.querySelector('[data-act="add"]').addEventListener('click', opened);
   }
   let asBrief = false;
   /* live: check each file here first (type and size, as server/core/uploads.py does), then send them one by one */
@@ -1481,6 +2174,9 @@
     ed.view = S.edView === 'deck' ? 'deck' : 'board';
     ed.slideN = S.edSlide || 1;
     ed.render();
+    /* the board's pictures are big: the sheets shuffle over the canvas until they have arrived */
+    const vp = document.getElementById('vp');
+    if (vp && !vp.querySelector(':scope > .ldov')) { vp.classList.add('ldwrap'); vp.insertAdjacentHTML('beforeend', LDOV('l')); watchLoad(vp); }
     rail(); panel(); bar();
   }
   function rail() {
@@ -1547,7 +2243,8 @@
       const tb = ed.sheet && ed.sheet.querySelector(q);
       over = !!(tb && tb.classList.contains('over'));
       h = '<h3>' + esc(name) + '</h3>' + (locked
-        ? '<p class="tip">These lines come from your preview. Reorder, swap or turn off ideas there and both the board and the deck follow.</p><button class="btn small" data-act="toPlan">Open the preview</button>'
+        ? (PAYWALL ? '<p class="tip">These lines come from your project’s plan. To rewrite them, change your answers and use your free redo.</p>'
+          : '<p class="tip">These lines come from your preview. Reorder, swap or turn off ideas there and both the board and the deck follow.</p><button class="btn small" data-act="toPlan">Open the preview</button>')
         : '<p class="tip">' + (sel.type === 'info' ? 'Click a value to type. Red values are placeholders: replace them before the jury sees the board.' : 'Click the text again to type. Enter finishes, Esc too. Pasted text comes in plain.') + '</p>') +
         '<p class="warn" id="overwarn"' + (over ? '' : ' hidden') + '>Too long for its box. Cut a few words so nothing is hidden.</p>';
     }
@@ -1571,9 +2268,11 @@
   }
 
   /* ---------------------------------------------------------- actions */
+  let picking = false;   // one tap moves on: a second tap in the short pause does nothing
   const A = {
     home: (el, e) => { e.preventDefault(); go('home'); },
-    start: () => {
+    start: (el) => {
+      if (el && (el.dataset.t === 'nice' || el.dataset.t === 'great')) { S.tier = el.dataset.t; saveS(); }   // a pricing card's Start: that tier is picked on the pay screen
       if (!DEMO && !API.ready) { location.href = location.pathname + '?demo=1#upload'; return; }
       if (!DEMO && S.job) { S.screen = 'home'; refresh(); return; }   // the job's status picks the screen
       go('upload');
@@ -1588,6 +2287,7 @@
     hpick: () => { if (!DEMO && S.job) { A.start(); return; } document.getElementById('hadd').click(); },
     flip: (el) => flipBy(el.dataset.v === 'prev' ? -1 : 1),
     gopen: (el) => galOpen(el.dataset.k),
+    studentBoard: (el) => studentBoardOpen(el.dataset.i),
     toHero: () => { const d = document.getElementById('hdrop'); if (!d) return; d.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); d.focus({ preventScroll: true }); },
     add: () => { asBrief = false; document.getElementById('add').click(); },
     addBrief: () => { asBrief = true; document.getElementById('add').click(); },
@@ -1597,16 +2297,77 @@
         if (why) { upErr = why; const e = document.getElementById('upErr'); if (e) e.textContent = why; return; }
         upErr = '';
       }
-      S.q = 1; S.fromHeard = false; go('q');
+      const back = S.qReturn, cm = S.cardMode;
+      S.q = 1; S.qReturn = false; S.fromHeard = false; startRead();
+      /* D122: back from "Add it to your files" to the last question; a brief is never read for the title block, so the
+         answered card stands */
+      if (back && cm) { S.cardMode = cm; S.q = path().length; }
+      go('q');
     },
-    pick: (el) => { const k = curKey(), j = +el.dataset.j; S.ans[k] = S.ans[k] === j ? null : j; S.oth[k] = ''; if (k === 'where') delete S.noName; saveS(); render(); },
+    /* one tap picks and moves on; tapping the picked option again moves on too (changing an answer from the
+       preview still waits for "Back to preview") */
+    pick: (el) => {
+      if (picking) return;
+      const k = curKey(), j = +el.dataset.j;
+      S.ans[k] = j; S.oth[k] = ''; saveS();
+      if (k === 'making' && MAKING[j]) track('studio/making/' + MAKING[j], 'Studio: making ' + MAKING[j]);
+      if (S.fromHeard) { render(); return; }
+      picking = true;
+      document.querySelectorAll('.opt, .thumb').forEach((b) => { const on = b === el; b.classList.toggle('sel', on); b.setAttribute('aria-pressed', String(on)); });
+      setTimeout(() => { picking = false; if (S.screen === 'q' && curKey() === k) A.qnext(); }, 180);
+    },
     qnext: () => {
-      const ck = CARD[curKey()];
-      if (ck && !(S.card[ck[0]] || '').trim()) { document.getElementById('cardErr').textContent = 'Needed for the title block, so it never shows a blank.'; document.getElementById('cardin').focus(); return; }
-      if (S.fromHeard || S.q === path().length) { if (DEMO) { S.fromHeard = false; applyIntake(); go('plan'); } else finishQuestions(); } else { S.q += 1; saveS(); render(); }
+      const k = curKey();
+      if (k === 'email' && qEmail() && !EMAIL_RE.test(qEmail())) {
+        const er = document.getElementById('qErr'), m = document.getElementById('qemail');
+        if (er) er.textContent = 'That email doesn’t look right. Check it, or tap Skip.';
+        if (m) m.focus();
+        return;
+      }
+      if (k === 'email' && !qEmail()) S.optin = false;
+      if (k === 'concept' && cmode() === 'own' && !ownWords()) {   // D122: the box was opened: it needs a few words
+        const er = document.getElementById('qErr'), t = document.getElementById('ownwords');
+        if (er) er.textContent = 'Write a few words, or pick another way.';
+        if (t) t.focus();
+        return;
+      }
+      if (!S.fromHeard && k === 'making' && readDone()) settleCard();   // the read is back: the counter knows the length now
+      if (!S.fromHeard && k === 'email' && !S.cardMode) { decideCard(() => { S.q += 1; saveS(); render(); }); return; }
+      if (S.fromHeard || S.q === path().length) { if (DEMO) { S.fromHeard = false; applyIntake(); go(PAYWALL ? 'price' : 'plan'); } else finishQuestions(); } else { S.q += 1; saveS(); render(); }
     },
-    qback: () => { if (S.fromHeard) { S.fromHeard = false; go(paid() ? 'result' : 'plan'); } else if (S.q > 1) { S.q -= 1; saveS(); render(); } else go('upload'); },
-    student: () => { studentAnswers(); S.fromHeard = false; S.q = path().indexOf('cname') + 1; saveS(); go('q'); toast(S.card.name ? 'Filled in the student’s real answers.' : 'Filled in the student’s answers. Type any name to test.'); },
+    /* D118: the anonymous choice after payment: the name row leaves every title block, and the name leaves the deck's credits */
+    noNameEd: () => {
+      const KEYS = /^(student|by|architect|name|estudiante|por|estudante|réalisé par|par|öğrenci|hazırlayan)$/i, PHN = /^\[(your name|your name or firm|name|tu nombre|tu nombre o estudio|seu nome|seu nome ou escritório|adınız|adınız veya ofisiniz|votre nom|votre nom ou agence)\]$/i;
+      const np = F.clone(P), names = new Set();
+      [np.board].concat(np.slides).forEach((pg) => pg.texts.forEach((t) => {
+        if (t.kind === 'info' && t.rows) { t.rows.filter((r) => KEYS.test(String(r.k).trim())).forEach((r) => names.add(String(r.v).trim())); t.rows = t.rows.filter((r) => !KEYS.test(String(r.k).trim())); }
+      }));
+      np.slides.forEach((sl) => {   // the deck cover's title block: a key frame and a value frame, row by row
+        const fr = sl.texts.filter((t) => t.name === 'info' && t.paras);
+        if (fr.length !== 2) return;
+        const txt = (pa) => pa.runs.map((r) => r.t).join('').trim();
+        for (let i = fr[0].paras.length - 1; i >= 0; i--) if (KEYS.test(txt(fr[0].paras[i]))) { if (fr[1].paras[i]) names.add(txt(fr[1].paras[i])); fr[0].paras.splice(i, 1); fr[1].paras.splice(i, 1); }
+      });
+      [np.board].concat(np.slides).forEach((pg) => pg.texts.forEach((t) => (t.paras || []).forEach((pa) => {
+        pa.runs = pa.runs.filter((r) => !PHN.test(r.t.trim()) && !names.has(r.t.trim()));
+      })));
+      setP(np, 'No name'); render(); toast('Your name is off the board and deck. Undo brings it back.');
+    },
+    rcYes: () => { S.cardOk = true; saveS(); A.qnext(); },
+    rcNo: () => { S.cardOk = false; saveS(); A.qnext(); },   // D121: the guess is dropped: a working title and an editable location
+    chip: (el) => { const c = el.dataset.c, on = themesOn();
+      S.chips = on.includes(c) ? on.filter((x) => x !== c) : ideasN() < IDEAS_MAX ? on.concat(c) : on; saveS(); paintIdeas(); },
+    focus: (el) => { const f = el.dataset.c, on = focusOn();   // D122: Text-heavy and Image-led swap for each other
+      const X = { text_heavy: 'image_led', image_led: 'text_heavy' }, other = on.filter((x) => x !== X[f]);
+      S.focus = on.includes(f) ? on.filter((x) => x !== f) : ideasN() - (on.length - other.length) < IDEAS_MAX ? other.concat(f) : on;
+      saveS(); paintIdeas(); },
+    cmode: (el) => { S.cmode = el.dataset.m; saveS(); paintIdeas();
+      const er = document.getElementById('qErr'); if (er) er.textContent = '';
+      if (S.cmode === 'own') { const t = document.getElementById('ownwords'); if (t) t.focus(); } },
+    toBrief: () => { S.qReturn = true; saveS(); go('upload'); },   // back to this question after adding the note
+    qskip: () => { S.email = ''; S.optin = false; saveS(); A.qnext(); },
+    qback: () => { if (S.fromHeard) { S.fromHeard = false; go(paid() ? 'result' : PAYWALL ? 'price' : 'plan'); } else if (S.q > 1) { S.q -= 1; saveS(); render(); } else go('upload'); },
+    student: () => { studentAnswers(); S.fromHeard = false; S.q = path().length; saveS(); go('q'); toast('Filled in the student’s real answers.'); },
     editq: (el) => { S.q = path().indexOf(el.dataset.k) + 1; S.fromHeard = true; go('q'); },
     toPlan: () => go('plan'),
     ideaUp: (el) => { moveIdea(+el.dataset.i, -1); },
@@ -1665,11 +2426,11 @@
       el.disabled = true; el.textContent = 'Opening the secure checkout…';
       await flushPlan();
       const r = await API.checkout(S.job, S.tier, v);
-      if (r.ok && r.data.checkout_url) { S.payStarted = Date.now(); S.payNote = null; saveS(); location.href = r.data.checkout_url; return; }
-      el.disabled = false; el.textContent = 'Pay $' + TIERS[S.tier || 'great'][1];
+      if (r.ok && r.data.checkout_url) { S.payStarted = Date.now(); S.payNote = null; saveS(); openCheckout(r.data.checkout_url); return; }
+      el.disabled = false; el.textContent = 'Pay ' + usd(TIERS[S.tier || 'great'][1]);
       if (r.status === 409 && /already paid/i.test(r.data.error || '')) { await refresh(); return; }
       er.textContent = r.status === 0 ? 'Studio can’t be reached right now. Check your connection and try again.'
-        : r.status === 409 ? 'Your preview needs to finish first. ' + (r.data.error || '') : r.status === 503 ? 'Payments are not open yet. Please try again later.' : (r.data.error || 'The checkout could not be opened. Try again in a minute.');
+        : r.status === 409 ? (PAYWALL ? (r.data.error ? r.data.error.charAt(0).toUpperCase() + r.data.error.slice(1) + '.' : 'Finish the questions first.') : 'Your preview needs to finish first. ' + (r.data.error || '')) : r.status === 503 ? 'Payments are not open yet. Please try again later.' : (r.data.error || 'The checkout could not be opened. Try again in a minute.');
     },
     toResult: () => { clearTimeout(mkT); go('result'); },
     preview: () => startPreview(),
@@ -1791,20 +2552,25 @@
       saveS();
     }
     if (e.target.id === 'concept' || (e.target.dataset && e.target.dataset.card)) { const fx = document.getElementById('fixed'); if (fx) fx.outerHTML = onSheet(e.target.id === 'concept' ? 'concept' : e.target.dataset.card, e.target.value); }
-    if (e.target.id === 'concept') { S.concept = e.target.value; saveS(); const nb = document.querySelector('[data-act="qnext"]'); if (nb) { nb.textContent = conceptLabel(); nb.classList.toggle('primary', !!concept()); } }
+    if (e.target.id === 'concept') { S.concept = e.target.value; saveS(); if (!S.lang) { const sel = document.getElementById('lang'); if (sel) sel.value = guessLang(); } const nb = document.querySelector('[data-act="qnext"]'); if (nb) { nb.textContent = conceptLabel(); nb.classList.toggle('primary', !!concept()); } }
     if (e.target.dataset && e.target.dataset.card) { S.card[e.target.dataset.card] = e.target.value; saveS(); const on = !!e.target.value.trim(), er = document.getElementById('cardErr'); if (er && on) er.textContent = ''; const nb = document.querySelector('[data-act="qnext"]'); if (nb) nb.classList.toggle('primary', on); }
     if (e.target.id === 'wfnote') { S.waitNote = e.target.value; saveS(); }
+    if (e.target.id === 'ownwords') { S.own = e.target.value.slice(0, OWN_MAX); saveS(); const c = document.getElementById('owncount'); if (c) c.textContent = S.own.length + ' / ' + OWN_MAX; const er = document.getElementById('qErr'); if (er) er.textContent = ''; }
+    if (e.target.id === 'qemail') { S.email = e.target.value; saveS(); const er = document.getElementById('qErr'); if (er) er.textContent = ''; const nb = document.querySelector('[data-act="qnext"]'); if (nb) nb.classList.toggle('primary', !!e.target.value.trim()); }
+    if (e.target.id === 'other') { const g = document.getElementById('qgo'); if (g && !S.fromHeard) g.hidden = S.ans[curKey()] !== 'other'; }
     if (e.target.id === 'email') { S.email = e.target.value; saveS(); e.target.classList.remove('needs'); const er = document.getElementById('emailErr'); if (er) er.textContent = ''; }
   });
   app.addEventListener('change', (e) => {
     if (e.target.id === 'other') render();
+    if (e.target.id === 'optin') { S.optin = e.target.checked; saveS(); }
+    if (e.target.id === 'lang') { S.lang = e.target.value; saveS(); track('studio/language/' + S.lang, 'Studio: board language ' + S.lang); }
     if (e.target.id === 'noname') { S.noName = e.target.checked; saveS(); const n = document.getElementById('cardNote'); if (n) n.textContent = nameNote(); }
     if (e.target.name === 'wfr') { S.waitRate = +e.target.value; saveS(); document.querySelectorAll('#waitfb .rstars label').forEach((l, i) => l.classList.toggle('on', i < S.waitRate)); }
   });
   document.addEventListener('keydown', (e) => {
     if (VIEW) return;   // owner view: no typing, no editor shortcuts
     if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('span[role="button"][data-act]')) { e.preventDefault(); e.target.click(); return; }
-    if (e.key === 'Enter' && e.target.matches && e.target.matches('#cardin, #concept')) { e.preventDefault(); A.qnext(); return; }
+    if (e.key === 'Enter' && e.target.matches && e.target.matches('#cardin, #concept, #qemail, #other, .rc-in')) { e.preventDefault(); if (e.target.id !== 'other' || S.ans[curKey()] === 'other') A.qnext(); return; }
     if (S.screen !== 'edit') return;
     const mod = e.metaKey || e.ctrlKey;
     if (mod && (e.key === 'z' || e.key === 'Z')) { e.preventDefault(); if (e.shiftKey) redo(); else undo(); }
@@ -1812,7 +2578,7 @@
     else if (e.key === 'Escape' && ed && !ed.editing) ed.select(null);
   });
   let rsT = null;
-  window.addEventListener('resize', () => { clearTimeout(rsT); rsT = setTimeout(() => { if (ed) { ed.render(); rail(); } else if (S.screen === 'home' || S.screen === 'plan') fillMinis(app); }, 150); });
+  window.addEventListener('resize', () => { clearTimeout(rsT); rsT = setTimeout(() => { if (ed) { ed.render(); rail(); } else if (S.screen === 'home' || S.screen === 'plan') fillMinis(app, S.screen === 'home', true); }, 150); });
 
   /* Rating pop-up right after the first download (owner, 28 Oct). A native <dialog>: focus stays inside, Esc closes,
      the page behind is inert. The stars are real radio buttons, so arrow keys and screen readers work. */
@@ -1868,10 +2634,16 @@
   async function finishQuestions() {
     const er = document.getElementById('qErr'), btn = document.querySelector('[data-act="qnext"]');
     const body = intakeBody(), same = JSON.stringify(body) === S.lastIntake && fileSig() === S.pvSig;
-    if (same && PV && !paid()) { S.fromHeard = false; saveS(); go('plan'); return; }
+    if (same && PV && !paid() && !PAYWALL) { S.fromHeard = false; saveS(); go('plan'); return; }
     if (btn) { btn.disabled = true; btn.textContent = 'Saving…'; }
     let r = await API.intake(S.job, body);
     if (r.status === 422 && body.no_name && /no_name/.test(r.data.error || '')) { delete body.no_name; r = await API.intake(S.job, body); }   // a server from before C8
+    if (r.status === 422 && body.email && /email/.test(r.data.error || '') && /extra|permitted/i.test(r.data.error || '')) { delete body.email; delete body.email_optin; r = await API.intake(S.job, body); }   // a server from before the email step
+    if (r.status === 422 && (/focus_chips|concept_mode/.test(r.data.error || '') && /extra|permitted/i.test(r.data.error || '') || /concept_chips: at most 2/.test(r.data.error || ''))) {   // a server from before D122
+      delete body.focus_chips; delete body.concept_mode; body.concept_chips = body.concept_chips.filter((c) => OLD_CHIPS.includes(c)).slice(0, 2);
+      r = await API.intake(S.job, body);
+    }
+    if (r.status === 422 && /language|card_read|concept_chips/.test(r.data.error || '') && /extra|permitted/i.test(r.data.error || '')) { delete body.language; delete body.card_read; delete body.concept_chips; r = await API.intake(S.job, body); }   // a server from before D116-D117
     if (!r.ok) {
       if (btn) { btn.disabled = false; btn.textContent = 'Try again'; }
       if (er) er.textContent = r.status === 0 ? offline : r.status === 422 ? 'Something in your answers needs a look: ' + (r.data.error || '') : (r.data.error || 'Your answers could not be saved. Try again.');
@@ -1879,6 +2651,7 @@
     }
     S.lastIntake = JSON.stringify(body); S.fromHeard = false; saveS();
     if (paid()) { toast('Answers saved. Your free redo will use them.'); go('result'); return; }
+    if (PAYWALL) { S.pvSig = fileSig(); saveS(); go('price'); return; }   // D108: no free preview; the server plans after payment
     startPreview();
   }
   async function startPreview() {
@@ -2008,7 +2781,8 @@
   /* where a job belongs, from its status (a reload, the receipt link on another device, or the return from Dodo) */
   async function refresh(fromReceipt) {
     if (DEMO || !S.job) { render(); return; }
-    if (!app.innerHTML) app.innerHTML = '<main class="wrap narrow"><p class="kicker">Studio FGA</p><h1 class="mid">Opening your project…</h1></main>';
+    const boot = app.querySelector('.boot span:last-child');   // the shuffling sheets from index.html stay up while the project opens
+    if (boot) boot.textContent = 'Opening your project…'; else if (!app.innerHTML) app.innerHTML = '<main class="wrap narrow"><p class="kicker">Studio FGA</p><h1 class="mid">Opening your project…</h1></main>';
     const r = await API.status(S.job);
     if (!r.ok) {
       if (VIEW) { viewLost(r.status === 0 ? offline : r.status === 404 ? 'This student’s job is no longer there.' : (r.data.error ? r.data.error.charAt(0).toUpperCase() + r.data.error.slice(1) + '.' : 'This owner link is not valid.')); return; }
@@ -2019,8 +2793,9 @@
     trackPaid();
     S.files = ST.files || S.files || [];
     UC = ST.upload_checks || null;
-    if (ST.intake && (!S.lastIntake || fromReceipt || !Object.keys(S.card || {}).length)) { fromIntake(ST.intake); S.lastIntake = JSON.stringify(intakeBody()); }
     if (ST.email && !S.email) S.email = ST.email;
+    if (ST.email_optin && S.optin === undefined) S.optin = true;
+    if (ST.intake && (!S.lastIntake || fromReceipt || !Object.keys(S.card || {}).length)) { fromIntake(ST.intake); S.lastIntake = JSON.stringify(intakeBody()); }
     const stg = ST.stage, cur = S.screen;
     let to = cur;
     if (stg === 'upload' || stg === 'questions') to = ['upload', 'q'].includes(cur) ? cur : 'upload';
@@ -2031,6 +2806,7 @@
       if (!S.pvSig) S.pvSig = fileSig();
       if (S.payStarted && fromReceipt) { S.payDeadline = S.payDeadline || Date.now() + 120000; to = 'making'; }
       else if (S.payStarted) { S.payStarted = null; S.payNote = 'cancelled'; to = 'price'; }
+      else if (PAYWALL) to = ['price', 'q', 'upload'].includes(cur) ? cur : 'price';   // no preview to show: the pay screen
       else to = ['plan', 'price', 'q', 'upload'].includes(cur) ? cur : 'plan';
     } else if (stg === 'building' || stg === 'failed') to = 'making';
     else if (stg === 'ready') { await openResult(); to = ['result', 'edit', 'files', 'share', 'q', 'upload'].includes(cur) ? cur : 'result'; }
@@ -2050,27 +2826,30 @@
     if (API.ready) refresh(true); else viewLost('Studio can’t be reached from this page.');
     return;
   }
-  const h = (location.hash || '').replace(/^#/, '');
-  if (LEGAL.includes(h)) { location.replace(h + '/'); return; }
-  /* the receipt link: #job=<id>&t=<token>. Dodo may add ?payment_id=…&status=… after it: ignored. */
-  const mj = /(?:^|[#&?])job=([A-Za-z0-9_-]+)/.exec(location.hash), mt = /(?:^|[#&?])t=([A-Za-z0-9_-]+)/.exec(location.hash);
-  const fromReceipt = !DEMO && !!(mj && mt);
-  if (fromReceipt) {
-    if (!S.job || S.job.id !== mj[1]) S = freshS();   // a new device: the status decides the screen
-    else if (!['plan', 'price', 'making'].includes(S.screen)) S.screen = 'home';
-    S.job = { id: mj[1], t: mt[1] }; saveS();
-  } else if (SCREENS.includes(h)) S.screen = h;
-  else if (!h && !DEMO) S.screen = 'home';   // a plain /studio/ opens on the landing; a saved job is offered with a pill
-  if (S.screen === 'q' && !(S.q >= 1 && S.q <= path().length)) S.q = 1;
-  if (DEMO) {
-    if (restored && hist.length === 1 && S.screen === 'edit') setTimeout(() => toast('Your edits from last time are back.'), 600);
-    render();
-  } else if (S.job && API.ready) {
-    if (S.screen === 'home' && !fromReceipt) render();   // the landing page needs nothing from the API
-    else refresh(fromReceipt);
-  } else {
-    if (!['home'].includes(S.screen) && !API.ready) S.screen = 'home';
-    if (!S.job && !['home', 'upload'].includes(S.screen)) S.screen = 'home';
-    render();
-  }
+  const start = () => {
+    const h = (location.hash || '').replace(/^#/, '');
+    if (LEGAL.includes(h)) { location.replace(h + '/'); return; }
+    /* the receipt link: #job=<id>&t=<token>. Dodo may add ?payment_id=…&status=… after it: ignored. */
+    const mj = /(?:^|[#&?])job=([A-Za-z0-9_-]+)/.exec(location.hash), mt = /(?:^|[#&?])t=([A-Za-z0-9_-]+)/.exec(location.hash);
+    const fromReceipt = !DEMO && !!(mj && mt);
+    if (fromReceipt) {
+      if (!S.job || S.job.id !== mj[1]) S = freshS();   // a new device: the status decides the screen
+      else if (!['plan', 'price', 'making'].includes(S.screen)) S.screen = 'home';
+      S.job = { id: mj[1], t: mt[1] }; saveS();
+    } else if (SCREENS.includes(h)) S.screen = h;
+    else if (!h && !DEMO) S.screen = 'home';   // a plain /studio/ opens on the landing; a saved job is offered with a pill
+    if (S.screen === 'q' && !(S.q >= 1 && S.q <= path().length)) S.q = 1;
+    if (DEMO) {
+      if (restored && hist.length === 1 && S.screen === 'edit') setTimeout(() => toast('Your edits from last time are back.'), 600);
+      render();
+    } else if (S.job && API.ready) {
+      if (S.screen === 'home' && !fromReceipt) render();   // the landing page needs nothing from the API
+      else refresh(fromReceipt);
+    } else {
+      if (!['home'].includes(S.screen) && !API.ready) S.screen = 'home';
+      if (!S.job && !['home', 'upload'].includes(S.screen)) S.screen = 'home';
+      render();
+    }
+  };
+  start();
 })();
