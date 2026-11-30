@@ -30,8 +30,8 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture and Planning, MANIT (NIT Bhopal) | Bhopal | department or library | 2026-11-27 (head of department, department address from manit.ac.in's contact page) |
 | Department of Architecture, NIT Patna | Patna | department or library | no verified address 2026-11-27 (department address only on an unofficial mirror; official site lists the HoD without an email); try again later |
 | Department of Architecture, NIT Raipur | Raipur | department or library | 2026-11-27 (head of department, department address from an NIT Raipur notice on nitrr.ac.in) |
-| Department of Architecture, BIT Mesra | Ranchi | department or library | |
-| Department of Architecture, Aligarh Muslim University | Aligarh | department or library | |
-| Goa College of Architecture | Panaji | library | |
-| Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | |
+| Department of Architecture, BIT Mesra | Ranchi | department or library | 2026-11-30 (head of department, department address from bitmesra.ac.in) |
+| Department of Architecture, Aligarh Muslim University | Aligarh | department or library | no verified official address 2026-11-30 (only personal addresses on profiles); try again later |
+| Goa College of Architecture | Panaji | library | no library address 2026-11-30 (conflicting general addresses); try again later |
+| Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | 2026-11-30 (head of department, address from the department's site on cet.ac.in) |
 | School of Planning and Architecture, JNAFAU | Hyderabad | department or library | |

@@ -54,10 +54,10 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 44 | University of Tennessee, Knoxville | Landscape Architecture guide | 2026-11-07 | 2026-11-09 | none by 23 Nov; followed up 2026-11-25; auto-reply: Thanksgiving, back 30 Nov (no more emails) |
 | 45 | Thomas Jefferson University | Landscape Architecture guide | 2026-11-07 | 2026-11-09 | none by 23 Nov; followed up 2026-11-25 |
 | 46 | Oklahoma State University | Finding Images guide | 2026-11-07 | 2026-11-09 | none by 23 Nov; followed up 2026-11-25; auto-reply: Thanksgiving closure (no more emails) |
-| 47 | School of Planning and Architecture, Delhi (India) | Department of Architecture (head of department) | 2026-11-16 | 2026-11-16 | |
-| 48 | School of Planning and Architecture, Bhopal (India) | Library | 2026-11-16 | 2026-11-16 | |
-| 49 | University of California, Berkeley | American Architecture guide · Images (general library address) | 2026-11-16 | 2026-11-16 | |
-| 50 | Washington University in St. Louis | Guide to Architecture Resources · Images for Architecture | 2026-11-16 | 2026-11-16 | |
+| 47 | School of Planning and Architecture, Delhi (India) | Department of Architecture (head of department) | 2026-11-16 | 2026-11-16 | none by 30 Nov; followed up 2026-11-30 |
+| 48 | School of Planning and Architecture, Bhopal (India) | Library | 2026-11-16 | 2026-11-16 | none by 30 Nov; followed up 2026-11-30 |
+| 49 | University of California, Berkeley | American Architecture guide · Images (general library address) | 2026-11-16 | 2026-11-16 | none by 30 Nov; followed up 2026-11-30 |
+| 50 | Washington University in St. Louis | Guide to Architecture Resources · Images for Architecture | 2026-11-16 | 2026-11-16 | none by 30 Nov; followed up 2026-11-30 |
 | 51 | School of Planning and Architecture, Vijayawada (India) | Central Library | 2026-11-18 | 2026-11-18 | |
 | 52 | Manipal School of Architecture and Planning (India) | School office (to pass on to faculty and library) | 2026-11-18 | 2026-11-18 | |
 | 53 | New York Institute of Technology | Architecture & Design guide · Architectural History (general library address) | 2026-11-18 | 2026-11-18 | |
@@ -91,8 +91,13 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 81 | Worcester Polytechnic Institute | Architecture & Architectural Engineering guide (named librarian) | 2026-11-27 | 2026-11-27 | |
 | 82 | Lake Forest College | Art, Art History & Design guide · Finding Images (general library address) | 2026-11-27 | 2026-11-27 | |
 | 83 | Tidewater Community College | Architecture Research Guide (general reference address) | 2026-11-27 | 2026-11-27 | |
-| 84 | Department of Architecture and Planning, MANIT Bhopal (India) | Head of department (department address from manit.ac.in's contact page) | 2026-11-27 | 2026-11-27 | |
+| 84 | Department of Architecture and Planning, MANIT Bhopal (India) | Head of department (department address from manit.ac.in's contact page) | 2026-11-27 | 2026-11-27 | 28 Nov: head of department replied "Thanks a lot for sharing" (no reply needed; no follow-up) |
 | 85 | Department of Architecture, NIT Raipur (India) | Head of department (department address from an NIT Raipur notice on nitrr.ac.in) | 2026-11-27 | 2026-11-27 | |
+| 86 | Department of Architecture and Planning, BIT Mesra (India) | Head of department (department address from bitmesra.ac.in's department page and phone directory) | 2026-11-30 | 2026-11-30 | |
+| 87 | Department of Architecture, College of Engineering Trivandrum (India) | Head of department (department address from the department's own site on cet.ac.in) | 2026-11-30 | 2026-11-30 | |
+| 88 | Mississippi State University | Interior Design research guide (architecture library address) | 2026-11-30 | 2026-11-30 | |
+| 89 | Florida State University | Interior Design Guide for Canvas (guide address) | 2026-11-30 | 2026-11-30 | |
+| 90 | Pasadena City College | Architecture Research Guide (general library address) | 2026-11-30 | 2026-11-30 | |
 
 Follow-ups for 1–5 sent 16 Nov (no more emails to them). Skipped on 16 Nov: UCLA (only the guide software's admin address; no architecture librarian found), MIT (no address found; the architecture librarian has a profile but no public email). Queue positions 0–3 are done. 18 Nov: positions 4–9 read; Boston Architectural College and SCI-Arc have no address (skipped), Academy of Art University (general address) left for a later day; positions 0–9 done. 19 Nov: positions 10–15 read; Cincinnati, Roger Williams, Miami and College of DuPage have no address (skipped); queue positions 0–15 done. Tue 17 Nov's run arrived a day late and was skipped. Manitoba: out of office 9–16 Nov (auto-reply to the 16 Nov reminder).
 
@@ -115,3 +120,5 @@ Test run of the fresh-session routine, 19 Nov 2026: repository, Gmail and push O
 26 Nov: queue positions 31-37 read; Portsmouth (32), Plymouth (33) and Mount Holyoke (35) sent; RPI (34) and CSU Northridge (37) have no address (skip); Sheffield Hallam (31, university help desk only) and Santa Barbara City College (36, reference address) left for a later day. Queue positions 0-35 done except 31. No follow-ups or reminders due (47-50 due from 30 Nov; UCL guide check after 1 Dec). Inbox since 25 Nov: auto-replies from Oklahoma State and Tennessee (Thanksgiving) and Centennial (general mailbox); no complaints, no new yes or no. One bounce in the inbox was a test message to the owner's own address, not outreach.
 
 27 Nov: queue positions 36 and 38-43 read; WPI (43, named librarian), Lake Forest (38) and Tidewater (40) sent; Marist (39, only an Ask-a-Librarian address), Montgomery (41, several staff addresses, guide owner unclear), Winthrop (42, reference desk) and Santa Barbara City College (36) left for a later day. NIT Patna skipped (department address only on an unofficial mirror). No follow-ups or reminders due (47-50 due from 30 Nov; UCL guide check after 1 Dec). Inbox since 26 Nov: auto-reply from Plymouth (general mailbox); no complaints, no new yes or no.
+
+30 Nov: queue positions 44-50 read; Mississippi State (49), Florida State (47) and Pasadena City College (44) sent; Montana State (45), UNC Charlotte (46) and CSU Chico (50) have no address (skip); Columbus College of Art and Design (48, general library address) left for a later day. Queue positions 0-50 done except 31, 36, 39, 41, 42, 48. AMU, Goa and JNAFAU: no verified official address found this run (college sites can't be opened from the cloud session). Follow-ups for 47-50 sent 30 Nov; 51-55 due from 2 Dec. UCL guide check after 1 Dec. Inbox since 27 Nov: MANIT Bhopal's head of department thanked us (row 84); no complaints, bounces, new yes or no.
