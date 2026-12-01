@@ -1,7 +1,7 @@
-# Guide check for daily, 2026-11-18
+# Guide check for daily, 2026-12-01
 
-1 guides loaded, 1 look strong, 0 failed.
+2 guides loaded, 2 look strong, 1 failed.
 
 ## Failed or weak (replace these)
 
-None.
+- University College London: https://library-guides.ucl.ac.uk/architecture/websites — could not open (404)

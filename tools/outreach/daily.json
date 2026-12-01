@@ -4,8 +4,8 @@
   "country": "UK",
   "guide": "Architecture library guide",
   "url": "https://library-guides.ucl.ac.uk/architecture",
-  "why": "said yes on 10 Nov: check the listing",
-  "checked": "2026-11-18",
+  "why": "said yes on 10 Nov, hoped to add it the week of 23 Nov: check the listing 1 Dec",
+  "checked": "2026-12-01",
   "page_title": "Welcome - Architecture - Library guides and databases at University College London, Global",
   "about_architecture": true,
   "outside_sites": [
@@ -17,6 +17,25 @@
   ],
   "n_outside": 5,
   "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "University College London",
+  "country": "UK",
+  "guide": "Architecture library guide: databases",
+  "url": "https://library-guides.ucl.ac.uk/architecture/databases",
+  "why": "databases page (may not exist): check the listing 1 Dec",
+  "checked": "2026-12-01",
+  "page_title": "Databases - Architecture - Library guides and databases at University College London, Global",
+  "about_architecture": true,
+  "outside_sites": [
+   "aata.getty.edu",
+   "digimap.edina.ac.uk",
+   "findgreatarchitecture.com",
+   "riba.sirsidynix.net.uk"
+  ],
+  "n_outside": 4,
+  "links_to_us": true,
   "profile_found": ""
  }
 ]
