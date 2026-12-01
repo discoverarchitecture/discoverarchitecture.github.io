@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-11-30T16:02:21+00:00",
+ "fetched_at": "2026-12-01T23:01:09+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-03",
- "end": "2026-11-30",
+ "start": "2026-11-04",
+ "end": "2026-12-01",
  "web": {
   "total": {
-   "clicks": 7,
-   "impressions": 105,
-   "ctr": 0.0667,
-   "position": 45
+   "clicks": 5,
+   "impressions": 104,
+   "ctr": 0.0481,
+   "position": 49.4
   },
   "queries": [
    {
@@ -78,9 +78,9 @@
    {
     "query": "cocoon tower tokyo",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 99
+    "position": 89
    },
    {
     "query": "design architecture building",
@@ -163,10 +163,10 @@
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
-    "clicks": 7,
-    "impressions": 40,
-    "ctr": 0.175,
-    "position": 40.7
+    "clicks": 5,
+    "impressions": 36,
+    "ctr": 0.1389,
+    "position": 44.9
    },
    {
     "page": "https://findgreatarchitecture.com/architects/toyo-ito/",
@@ -174,13 +174,6 @@
     "impressions": 2,
     "ctr": 0,
     "position": 1
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/agios-dimitrios-circular-school/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 20
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/ananta-samakhom-throne-hall/",
@@ -267,13 +260,6 @@
     "position": 3
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/hanoi-opera-house/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/hopkins-house/",
     "clicks": 0,
     "impressions": 1,
@@ -283,9 +269,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/hotel-humboldt/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 6.3
+    "position": 8
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/house-with-chimaeras/",
@@ -344,11 +330,18 @@
     "position": 2
    },
    {
+    "page": "https://findgreatarchitecture.com/buildings/mercedes-benz-museum/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 62
+   },
+   {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 12,
     "ctr": 0,
-    "position": 89.8
+    "position": 88.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/montreal-biosphere/",
@@ -421,6 +414,13 @@
     "position": 9
    },
    {
+    "page": "https://findgreatarchitecture.com/buildings/rmit-design-hub/",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 89
+   },
+   {
     "page": "https://findgreatarchitecture.com/buildings/rogers-centre/",
     "clicks": 0,
     "impressions": 4,
@@ -437,9 +437,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/shanghai-exhibition-centre/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 30
+    "position": 47
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/siedlung-halen/",
@@ -465,7 +465,7 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
     "position": 2
    },
@@ -475,6 +475,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/universita-luigi-bocconi-building/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 60
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/virasat-e-khalsa/",
@@ -508,9 +515,9 @@
   "countries": [
    {
     "country": "egy",
-    "clicks": 3,
-    "impressions": 4,
-    "ctr": 0.75,
+    "clicks": 2,
+    "impressions": 3,
+    "ctr": 0.6667,
     "position": 1
    },
    {
@@ -519,13 +526,6 @@
     "impressions": 5,
     "ctr": 0.4,
     "position": 6.6
-   },
-   {
-    "country": "phl",
-    "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 1
    },
    {
     "country": "tur",
@@ -540,6 +540,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 56
+   },
+   {
+    "country": "arg",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 82
    },
    {
     "country": "aus",
@@ -558,23 +565,23 @@
    {
     "country": "bgd",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 82
+    "position": 86.7
    },
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 47.8
+    "position": 67.2
    },
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 70.7
+    "position": 71.9
    },
    {
     "country": "chn",
@@ -617,13 +624,6 @@
     "impressions": 5,
     "ctr": 0,
     "position": 81.8
-   },
-   {
-    "country": "grc",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 20
    },
    {
     "country": "hkg",
@@ -738,11 +738,18 @@
     "position": 94
    },
    {
+    "country": "ury",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 81
+   },
+   {
     "country": "usa",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 31,
     "ctr": 0,
-    "position": 38.3
+    "position": 39.3
    },
    {
     "country": "vnm",
@@ -750,29 +757,29 @@
     "impressions": 1,
     "ctr": 0,
     "position": 36
+   },
+   {
+    "country": "zaf",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 62
    }
   ],
   "devices": [
    {
     "device": "DESKTOP",
-    "clicks": 6,
-    "impressions": 77,
-    "ctr": 0.0779,
-    "position": 47.2
-   },
-   {
-    "device": "TABLET",
-    "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 1
+    "clicks": 5,
+    "impressions": 72,
+    "ctr": 0.0694,
+    "position": 51.0
    },
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 26,
+    "impressions": 32,
     "ctr": 0,
-    "position": 41.8
+    "position": 45.9
    }
   ],
   "query_pages": [
@@ -852,9 +859,9 @@
     "query": "cocoon tower tokyo",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 99
+    "position": 89
    },
    {
     "query": "design architecture building",
