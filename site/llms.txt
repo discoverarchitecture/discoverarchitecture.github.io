@@ -50,6 +50,8 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [How to develop an architecture concept, from brief to form](https://findgreatarchitecture.com/studio/guides/how-to-develop-an-architecture-concept/): How to find one strong architecture concept in the brief, site and programme, test it in sketches and models, and carry it through to the jury.
 - [How to write an architecture project statement (with examples)](https://findgreatarchitecture.com/studio/guides/how-to-write-an-architecture-project-statement/): What an architecture project statement must say, a five-sentence structure, what to cut, a before and after, and board, portfolio and competition versions.
 - [Architectural scales explained: 1:500 to 1:5, and 1/8" = 1'-0"](https://findgreatarchitecture.com/studio/guides/architectural-scales-explained/): What 1:500, 1:100, 1:50 and 1:5 are for, their US equivalents such as 1/4" = 1'-0", how to read a scale ruler, and how to print a drawing to scale.
+- [How to make an architecture model: materials, scale and tools](https://findgreatarchitecture.com/studio/guides/how-to-make-an-architecture-model/): Which architecture model to make, at what scale, in which materials, with which tools and glue, and a time plan that leaves room for photographs.
+- [How to draw an exploded axonometric, by hand or in Rhino, Revit and SketchUp](https://findgreatarchitecture.com/studio/guides/how-to-draw-an-exploded-axonometric/): Draw a clear exploded axonometric: what it explains, which layers, the angle, gaps, line weights and labels, by hand or in Rhino, Revit and SketchUp.
 
 ## Reading lists
 

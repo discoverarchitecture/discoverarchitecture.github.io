@@ -9,21 +9,18 @@ near-duplicates).
 
 ## Next
 
-1. **How to make an architecture model: materials, scale and tools** (search: architecture model making, model
-   materials). Massing vs detail models, card, foam, wood, cutting, glue, base, time plan.
-2. **How to draw an exploded axonometric** (search: exploded axonometric architecture). Choosing layers, angle, gaps,
-   line weight, labels; by hand and in Rhino/Revit/SketchUp.
-3. **How to draw a section perspective** (search: section perspective architecture). Cut, vanishing point, people,
+1. **How to draw a section perspective** (search: section perspective architecture). Cut, vanishing point, people,
    light; when it beats a plain section.
-4. **How to read and respond to a design brief** (search: architecture design brief). Programme, site, constraints,
+2. **How to read and respond to a design brief** (search: architecture design brief). Programme, site, constraints,
    questions to ask the tutor, turning it into a checklist.
-5. **How to choose an architecture thesis topic** (search: architecture thesis topics). A question, a site, a
+3. **How to choose an architecture thesis topic** (search: architecture thesis topics). A question, a site, a
    programme; testing a topic before committing.
-6. **Hand sketching for architecture students: what to practise** (search: architectural sketching). Lines,
-    perspective, people, quick site sketches, keeping a sketchbook.
+4. **Hand sketching for architecture students: what to practise** (search: architectural sketching). Lines,
+   perspective, people, quick site sketches, keeping a sketchbook.
 
 ## Done
 
+- 2026-12-01: How to make an architecture model (`how-to-make-an-architecture-model`); How to draw an exploded axonometric (`how-to-draw-an-exploded-axonometric`).
 - 2026-11-24: How to write an architecture project statement (`how-to-write-an-architecture-project-statement`); Architectural scales explained (`architectural-scales-explained`).
 - 2026-11-17: How to make an architecture portfolio (`how-to-make-an-architecture-portfolio`); How to develop an architecture concept (`how-to-develop-an-architecture-concept`).
 
