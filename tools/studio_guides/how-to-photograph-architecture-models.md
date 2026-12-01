@@ -5,7 +5,7 @@ seo_title: How to Photograph Architecture Models (With a Phone)
 description: Photograph architecture models well with a phone: a plain backdrop, one low side light, the camera at a person's eye height, straight verticals, consistent views, and honest editing.
 kicker: Drawings
 published: 2026-11-07
-related: architecture-concept-diagram-ideas, how-to-present-architectural-plans-and-sections, architecture-jury-presentation-ideas
+related: architecture-concept-diagram-ideas, how-to-present-architectural-plans-and-sections, architecture-jury-presentation-ideas, how-to-make-an-architecture-model
 ---
 Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method that works in a studio corner the night before a jury.
 
