@@ -13,7 +13,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Sir J.J. College of Architecture | Mumbai | library | no verified address found 2026-11-20 (only directory listings); try again later |
 | Faculty of Architecture, Manipal (MSAP) | Manipal | library | 2026-11-18 (school office) |
 | IIT Kharagpur, Department of Architecture and Regional Planning | Kharagpur | department or central library | 2026-11-19 (head of department) |
-| IIT Roorkee, Department of Architecture and Planning | Roorkee | department or central library | no verified address found 2026-11-19; try again later |
+| IIT Roorkee, Department of Architecture and Planning | Roorkee | department or central library | 2026-12-01 (head of department, department address from the department's contact page on iitr.ac.in) |
 | NIT Calicut, Department of Architecture | Kozhikode | department or library | 2026-11-19 (head of department) |
 | NIT Tiruchirappalli, Department of Architecture | Tiruchirappalli | department or library | 2026-11-20 (head of department, from the department page on nitt.edu) |
 | Chandigarh College of Architecture | Chandigarh | library | no verified address found 2026-11-20; try again later |
@@ -35,3 +35,6 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Goa College of Architecture | Panaji | library | no library address 2026-11-30 (conflicting general addresses); try again later |
 | Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | 2026-11-30 (head of department, address from the department's site on cet.ac.in) |
 | School of Planning and Architecture, JNAFAU | Hyderabad | department or library | |
+| Department of Architecture and Planning, MNIT Jaipur | Jaipur | department or library | 2026-12-01 (head of department, department address from MNIT's list of institute authorities) |
+| Department of Architecture, NIT Hamirpur | Hamirpur | department or library | |
+| Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | |
