@@ -1,3 +1,149 @@
-[{"school":"University College London","country":"UK","guide":"Architecture library guide","url":"https://library-guides.ucl.ac.uk/architecture","why":"said yes on 10 Nov, hoped to add it the week of 23 Nov: check the listing 1 Dec"},
-{"school":"University College London","country":"UK","guide":"Architecture library guide: databases","url":"https://library-guides.ucl.ac.uk/architecture/databases","why":"databases page (may not exist): check the listing 1 Dec"},
-{"school":"University College London","country":"UK","guide":"Architecture library guide: websites","url":"https://library-guides.ucl.ac.uk/architecture/websites","why":"websites page (may not exist): check the listing 1 Dec"}]
+[
+{
+"school": "University College Cork",
+"country": "IE",
+"guide": "Architecture guide: Web Resources for Architecture",
+"url": "https://libguides.ucc.ie/architecture/webresourcesforarchitecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Oxford (Bodleian Libraries)",
+"country": "UK",
+"guide": "Art & Architecture: Databases, Finding Images",
+"url": "https://libguides.bodleian.ox.ac.uk/art-architecture/databases-finding-images",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Dundee",
+"country": "UK",
+"guide": "Architecture subject guide",
+"url": "https://libguides.dundee.ac.uk/IGarchitecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Norwich University",
+"country": "US",
+"guide": "Architecture guide: Images",
+"url": "https://guides.norwich.edu/architecture/images",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Reading",
+"country": "UK",
+"guide": "Architecture guide: E-resources",
+"url": "https://libguides.reading.ac.uk/architecture/e-resources",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Ulster University",
+"country": "UK",
+"guide": "Built Environment guide: Architectural Technology",
+"url": "https://guides.library.ulster.ac.uk/built_environment/archtechnology",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "New York University",
+"country": "US",
+"guide": "Urban Design & Architecture Studies guide: Images",
+"url": "https://guides.nyu.edu/urbandesignarchitecture/images",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Virginia",
+"country": "US",
+"guide": "Architecture guide: Precedent research",
+"url": "https://guides.lib.virginia.edu/architecture/precedent",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Pratt Institute",
+"country": "US",
+"guide": "Architecture Research guide",
+"url": "https://libguides.pratt.edu/architectureresearch",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Northwestern University",
+"country": "US",
+"guide": "Architecture guide: Organizations",
+"url": "https://libguides.northwestern.edu/architecture/organizations",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Southern California",
+"country": "US",
+"guide": "Architecture research guide",
+"url": "https://libguides.usc.edu/arch",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Colorado Boulder",
+"country": "US",
+"guide": "Environmental Design guide: Landscape",
+"url": "https://libguides.colorado.edu/envd/land",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Massachusetts Amherst",
+"country": "US",
+"guide": "Architecture research guide",
+"url": "https://guides.library.umass.edu/architecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Laurentian University",
+"country": "CA",
+"guide": "Architecture research guide",
+"url": "https://biblio.laurentian.ca/research/guides/architecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of Toronto",
+"country": "CA",
+"guide": "Architecture, Landscape Architecture and Urban Design guide",
+"url": "https://guides.library.utoronto.ca/c.php?g=250699",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Western Technical College",
+"country": "US",
+"guide": "Interior Design Program guide: Images",
+"url": "https://westerntc.libguides.com/interiordesignprogram/images",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Penn State University",
+"country": "US",
+"guide": "Landscape Architecture guide",
+"url": "https://guides.libraries.psu.edu/landscapearchitecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of California, Davis",
+"country": "US",
+"guide": "Landscape Architecture guide",
+"url": "https://guides.library.ucdavis.edu/landscape-architecture",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Stanford University",
+"country": "US",
+"guide": "Architectural History research guide",
+"url": "https://guides.library.stanford.edu/architecturalhistoryguide",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "Indiana University",
+"country": "US",
+"guide": "Architecture research guide",
+"url": "https://guides.libraries.indiana.edu/c.php?g=1384174",
+"why": "queue top-up 2 Dec"
+},
+{
+"school": "University of the West of England",
+"country": "UK",
+"guide": "Interior Design subject resources",
+"url": "https://www.uwe.ac.uk/study/library/resources-for-your-subject/interior-design",
+"why": "queue top-up 2 Dec"
+}
+]
