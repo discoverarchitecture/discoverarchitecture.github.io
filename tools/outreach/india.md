@@ -36,5 +36,11 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | 2026-11-30 (head of department, address from the department's site on cet.ac.in) |
 | School of Planning and Architecture, JNAFAU | Hyderabad | department or library | |
 | Department of Architecture and Planning, MNIT Jaipur | Jaipur | department or library | 2026-12-01 (head of department, department address from MNIT's list of institute authorities) |
-| Department of Architecture, NIT Hamirpur | Hamirpur | department or library | |
-| Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | |
+| Department of Architecture, NIT Hamirpur | Hamirpur | department or library | 2026-12-02 (head of department, department address from nith.ac.in) |
+| Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | no verified address 2026-12-02 (only a 2023 personal address in a senate list and an unofficial directory); try again later |
+| Department of Architecture, Planning and Design, IIT (BHU) | Varanasi | department or library | 2026-12-02 (head of department, department address from the department's HoD page and the RTI list on iitbhu.ac.in) |
+| Department of Architecture and Planning, NIT Rourkela | Rourkela | department or library | |
+| Dr. B.N. College of Architecture (BNCA) | Pune | library | |
+| Department of Architecture, Thiagarajar College of Engineering | Madurai | department or library | |
+| Department of Architecture, Guru Nanak Dev University | Amritsar | department or library | |
+| Indubhai Parekh School of Architecture | Rajkot | library | |
