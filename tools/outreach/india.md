@@ -39,8 +39,8 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, NIT Hamirpur | Hamirpur | department or library | 2026-12-02 (head of department, department address from nith.ac.in) |
 | Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | no verified address 2026-12-02 (only a 2023 personal address in a senate list and an unofficial directory); try again later |
 | Department of Architecture, Planning and Design, IIT (BHU) | Varanasi | department or library | 2026-12-02 (head of department, department address from the department's HoD page and the RTI list on iitbhu.ac.in) |
-| Department of Architecture and Planning, NIT Rourkela | Rourkela | department or library | |
-| Dr. B.N. College of Architecture (BNCA) | Pune | library | |
-| Department of Architecture, Thiagarajar College of Engineering | Madurai | department or library | |
-| Department of Architecture, Guru Nanak Dev University | Amritsar | department or library | |
+| Department of Architecture and Planning, NIT Rourkela | Rourkela | department or library | 2026-12-03 (head of department, department address from nitrkl.ac.in's Heads of Department list) |
+| Dr. B.N. College of Architecture (BNCA) | Pune | library | no library address 2026-12-03 (librarian named on the college site, no email; only a general address in a directory); try again later |
+| Department of Architecture, Thiagarajar College of Engineering | Madurai | department or library | 2026-12-03 (head of department, address from the department's contact page on tce.edu) |
+| Department of Architecture, Guru Nanak Dev University | Amritsar | department or library | no verified address 2026-12-03 (only an aggregator listing); try again later |
 | Indubhai Parekh School of Architecture | Rajkot | library | |
