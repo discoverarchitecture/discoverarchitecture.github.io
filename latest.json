@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-04T07:45:06+00:00",
+ "fetched_at": "2026-12-04T20:40:26+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 5942,
+ "visits_30d": 5996,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 981,
+     "count": 985,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 146,
+     "count": 149,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 146,
+     "count": 149,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 104,
+     "count": 106,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 49,
+     "count": 50,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -79,6 +79,14 @@
      "max": 3
     },
     {
+     "count": 34,
+     "path_id": 116837291,
+     "path": "studio/scroll/50",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 50",
+     "max": 1
+    },
+    {
      "count": 33,
      "path_id": 119289179,
      "path": "studio/click/home/hpick",
@@ -93,14 +101,6 @@
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
      "max": 3
-    },
-    {
-     "count": 33,
-     "path_id": 116837291,
-     "path": "studio/scroll/50",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 50",
-     "max": 1
     },
     {
      "count": 28,
@@ -151,7 +151,7 @@
      "max": 1
     },
     {
-     "count": 22,
+     "count": 23,
      "path_id": 116837478,
      "path": "studio/scroll/75",
      "event": true,
@@ -167,11 +167,27 @@
      "max": 1
     },
     {
-     "count": 18,
+     "count": 19,
      "path_id": 121016913,
      "path": "/studio/guides/how-to-present-site-analysis",
      "event": false,
      "title": "How to Do and Present an Architecture Site Analysis",
+     "max": 1
+    },
+    {
+     "count": 19,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
+     "max": 2
+    },
+    {
+     "count": 16,
+     "path_id": 120824340,
+     "path": "/studio/guides/architecture-presentation-board-templates",
+     "event": false,
+     "title": "Architecture Presentation Board Templates, Explained",
      "max": 1
     },
     {
@@ -199,14 +215,6 @@
      "max": 1
     },
     {
-     "count": 15,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
-    },
-    {
      "count": 14,
      "path_id": 121730585,
      "path": "studio/readcard/questions",
@@ -216,10 +224,10 @@
     },
     {
      "count": 14,
-     "path_id": 120824340,
-     "path": "/studio/guides/architecture-presentation-board-templates",
+     "path_id": 113703681,
+     "path": "/styles/brutalism",
      "event": false,
-     "title": "Architecture Presentation Board Templates, Explained",
+     "title": "Brutalist architecture: 249 buildings with photos & plans",
      "max": 1
     },
     {
@@ -232,11 +240,11 @@
     },
     {
      "count": 13,
-     "path_id": 113703681,
-     "path": "/styles/brutalism",
-     "event": false,
-     "title": "Brutalist architecture: 249 buildings with photos & plans",
-     "max": 1
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
     },
     {
      "count": 12,
@@ -263,14 +271,6 @@
      "max": 1
     },
     {
-     "count": 12,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
-    },
-    {
      "count": 11,
      "path_id": 121730660,
      "path": "studio/click/q/chip",
@@ -279,20 +279,20 @@
      "max": 1
     },
     {
+     "count": 11,
+     "path_id": 117583511,
+     "path": "/styles/high-tech",
+     "event": false,
+     "title": "High-tech architecture: 96 buildings with photos & plans",
+     "max": 2
+    },
+    {
      "count": 10,
      "path_id": 118824825,
      "path": "studio/screen/planning",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 planning",
      "max": 3
-    },
-    {
-     "count": 10,
-     "path_id": 117583511,
-     "path": "/styles/high-tech",
-     "event": false,
-     "title": "High-tech architecture: 96 buildings with photos & plans",
-     "max": 2
     },
     {
      "count": 10,
@@ -368,6 +368,14 @@
     },
     {
      "count": 8,
+     "path_id": 113976891,
+     "path": "play/endless/over",
+     "event": true,
+     "title": "Endless run over",
+     "max": 1
+    },
+    {
+     "count": 8,
      "path_id": 112475234,
      "path": "/buildings/ningbo-history-museum",
      "event": false,
@@ -404,14 +412,6 @@
      "path": "studio/screen/plan",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 plan",
-     "max": 1
-    },
-    {
-     "count": 7,
-     "path_id": 113976891,
-     "path": "play/endless/over",
-     "event": true,
-     "title": "Endless run over",
      "max": 1
     },
     {
@@ -512,6 +512,14 @@
     },
     {
      "count": 5,
+     "path_id": 121021380,
+     "path": "/studio/guides/architecture-jury-presentation-slides",
+     "event": false,
+     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
+     "max": 1
+    },
+    {
+     "count": 5,
      "path_id": 120478613,
      "path": "/buildings/sendai-mediatheque",
      "event": false,
@@ -524,6 +532,14 @@
      "path": "studio/click/upload/retryUp",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
+     "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 120236433,
+     "path": "/buildings/uea-ziggurats",
+     "event": false,
+     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
      "max": 1
     },
     {
@@ -552,11 +568,27 @@
     },
     {
      "count": 4,
+     "path_id": 131521213,
+     "path": "/buildings/potala-palace",
+     "event": false,
+     "title": "Potala Palace by 5th Dalai Lama, 1694: photos & key features",
+     "max": 2
+    },
+    {
+     "count": 4,
      "path_id": 129981397,
      "path": "/buildings/poliedro-de-caracas",
      "event": false,
      "title": "Poliedro de Caracas by Thomas C. Howard: photos",
      "max": 4
+    },
+    {
+     "count": 4,
+     "path_id": 128691146,
+     "path": "/buildings/kingdom-centre",
+     "event": false,
+     "title": "Kingdom Centre by Ellerbe Becket with Omrania: photos",
+     "max": 2
     },
     {
      "count": 4,
@@ -704,14 +736,6 @@
     },
     {
      "count": 4,
-     "path_id": 121021380,
-     "path": "/studio/guides/architecture-jury-presentation-slides",
-     "event": false,
-     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 120998608,
      "path": "/studio/guides/how-to-present-architectural-plans-and-sections",
      "event": false,
@@ -732,14 +756,6 @@
      "path": "studio/typed/home",
      "event": true,
      "title": "Studio \u00b7 typed \u00b7 home",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 120236433,
-     "path": "/buildings/uea-ziggurats",
-     "event": false,
-     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
      "max": 1
     },
     {
@@ -784,49 +800,33 @@
     },
     {
      "count": 4,
-     "path_id": 114317607,
-     "path": "/ideas/adaptive-reuse",
+     "path_id": 114404358,
+     "path": "/ideas/cantilever",
      "event": false,
-     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 113992483,
-     "path": "/buildings/farnsworth-house",
-     "event": false,
-     "title": "Farnsworth House by Mies van der Rohe: photos & plans",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 112746486,
-     "path": "/buildings/house-in-white",
-     "event": false,
-     "title": "House in White \u2014 Kazuo Shinohara, 1966: photos",
+     "title": "Cantilever architecture examples: 178 buildings & photos",
      "max": 1
     }
    ],
-   "total": 2438,
+   "total": 2466,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2444,
+     "count": 2468,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 248,
+     "count": 256,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 155,
+     "count": 160,
      "ref_scheme": "h"
     },
     {
@@ -844,13 +844,13 @@
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 32,
+     "count": 33,
      "ref_scheme": "c"
     },
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 28,
+     "count": 31,
      "ref_scheme": "h"
     },
     {
@@ -896,6 +896,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "tab",
+     "name": "tab",
+     "count": 6,
+     "ref_scheme": "c"
+    },
+    {
      "id": "www.facebook.com",
      "name": "www.facebook.com",
      "count": 6,
@@ -916,12 +922,6 @@
     {
      "id": "site",
      "name": "site",
-     "count": 5,
-     "ref_scheme": "c"
-    },
-    {
-     "id": "tab",
-     "name": "tab",
      "count": 5,
      "ref_scheme": "c"
     },
@@ -1047,17 +1047,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3055
+     "count": 3106
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 422
+     "count": 423
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 52
+     "count": 54
     },
     {
      "name": "",
@@ -1071,7 +1071,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2633
+     "count": 2672
     },
     {
      "id": "iOS",
@@ -1081,17 +1081,17 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 285
+     "count": 287
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 215
+     "count": 222
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 96
+     "count": 102
     },
     {
      "name": "",
@@ -1110,22 +1110,22 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 808
+     "count": 811
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 414
+     "count": 420
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 205
+     "count": 211
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 193
+     "count": 200
     },
     {
      "id": "AR",
@@ -1155,7 +1155,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 76
+     "count": 78
     },
     {
      "id": "EC",
@@ -1163,29 +1163,29 @@
      "count": 73
     },
     {
+     "id": "GB",
+     "name": "United Kingdom",
+     "count": 71
+    },
+    {
      "id": "MX",
      "name": "Mexico",
      "count": 69
     },
     {
-     "id": "GB",
-     "name": "United Kingdom",
-     "count": 68
-    },
-    {
      "id": "EG",
      "name": "Egypt",
-     "count": 65
+     "count": 66
+    },
+    {
+     "id": "PH",
+     "name": "Philippines",
+     "count": 59
     },
     {
      "id": "PK",
      "name": "Pakistan",
      "count": 57
-    },
-    {
-     "id": "PH",
-     "name": "Philippines",
-     "count": 52
     },
     {
      "id": "FR",
@@ -1195,7 +1195,7 @@
     {
      "id": "ID",
      "name": "Indonesia",
-     "count": 48
+     "count": 49
     },
     {
      "id": "KR",
@@ -1225,7 +1225,7 @@
     {
      "id": "BE",
      "name": "Belgium",
-     "count": 34
+     "count": 40
     },
     {
      "id": "IQ",
@@ -1248,6 +1248,11 @@
      "count": 29
     },
     {
+     "id": "NL",
+     "name": "Netherlands",
+     "count": 27
+    },
+    {
      "id": "BD",
      "name": "Bangladesh",
      "count": 26
@@ -1255,11 +1260,6 @@
     {
      "id": "JO",
      "name": "Hashemite Kingdom of Jordan",
-     "count": 26
-    },
-    {
-     "id": "NL",
-     "name": "Netherlands",
      "count": 26
     },
     {
@@ -1313,6 +1313,11 @@
      "count": 13
     },
     {
+     "id": "TH",
+     "name": "Thailand",
+     "count": 13
+    },
+    {
      "id": "HK",
      "name": "Hong Kong",
      "count": 12
@@ -1323,9 +1328,9 @@
      "count": 12
     },
     {
-     "id": "TH",
-     "name": "Thailand",
-     "count": 12
+     "id": "KH",
+     "name": "Cambodia",
+     "count": 11
     },
     {
      "id": "RU",
@@ -1333,13 +1338,13 @@
      "count": 11
     },
     {
-     "id": "KH",
-     "name": "Cambodia",
+     "id": "NP",
+     "name": "Nepal",
      "count": 10
     },
     {
-     "id": "NP",
-     "name": "Nepal",
+     "id": "ZA",
+     "name": "South Africa",
      "count": 10
     },
     {
@@ -1368,6 +1373,11 @@
      "count": 7
     },
     {
+     "id": "NG",
+     "name": "Nigeria",
+     "count": 7
+    },
+    {
      "id": "SA",
      "name": "Saudi Arabia",
      "count": 7
@@ -1375,11 +1385,6 @@
     {
      "id": "AL",
      "name": "Albania",
-     "count": 6
-    },
-    {
-     "id": "NG",
-     "name": "Nigeria",
      "count": 6
     },
     {
@@ -1423,11 +1428,6 @@
      "count": 5
     },
     {
-     "id": "ZA",
-     "name": "South Africa",
-     "count": 5
-    },
-    {
      "id": "IE",
      "name": "Ireland",
      "count": 4
@@ -1438,14 +1438,19 @@
      "count": 4
     },
     {
+     "id": "AT",
+     "name": "Austria",
+     "count": 3
+    },
+    {
      "id": "PL",
      "name": "Poland",
      "count": 3
     },
     {
-     "id": "AT",
-     "name": "Austria",
-     "count": 2
+     "id": "PT",
+     "name": "Portugal",
+     "count": 3
     },
     {
      "id": "BG",
@@ -1485,11 +1490,6 @@
     {
      "id": "MM",
      "name": "Myanmar",
-     "count": 2
-    },
-    {
-     "id": "PT",
-     "name": "Portugal",
      "count": 2
     },
     {
@@ -1548,6 +1548,11 @@
      "count": 1
     },
     {
+     "id": "EE",
+     "name": "Estonia",
+     "count": 1
+    },
+    {
      "id": "GH",
      "name": "Ghana",
      "count": 1
@@ -1601,11 +1606,6 @@
      "id": "NO",
      "name": "Norway",
      "count": 1
-    },
-    {
-     "id": "PA",
-     "name": "Panama",
-     "count": 1
     }
    ],
    "more": true
@@ -1615,22 +1615,22 @@
     {
      "id": "phone",
      "name": "",
-     "count": 459
+     "count": 465
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 131
+     "count": 132
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2830
+     "count": 2869
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 110
+     "count": 118
     },
     {
      "id": "unknown",
@@ -1645,7 +1645,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3530
+     "count": 3584
     }
    ],
    "more": false
