@@ -1,18 +1,26 @@
 {
- "fetched_at": "2026-12-03T06:57:05+00:00",
+ "fetched_at": "2026-12-04T07:45:06+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 5841,
+ "visits_30d": 5942,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 985,
+     "count": 981,
      "path_id": 112020267,
      "path": "/",
      "event": false,
      "title": "Find Great Architecture: buildings for architects & students",
      "max": 29
+    },
+    {
+     "count": 146,
+     "path_id": 116720890,
+     "path": "studio/screen/home",
+     "event": true,
+     "title": "Studio \u00b7 screen \u00b7 home",
+     "max": 3
     },
     {
      "count": 146,
@@ -23,15 +31,7 @@
      "max": 3
     },
     {
-     "count": 145,
-     "path_id": 116720890,
-     "path": "studio/screen/home",
-     "event": true,
-     "title": "Studio \u00b7 screen \u00b7 home",
-     "max": 3
-    },
-    {
-     "count": 101,
+     "count": 104,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -103,14 +103,6 @@
      "max": 1
     },
     {
-     "count": 29,
-     "path_id": 117976646,
-     "path": "studio/typed/q",
-     "event": true,
-     "title": "Studio \u00b7 typed \u00b7 q",
-     "max": 3
-    },
-    {
      "count": 28,
      "path_id": 119289191,
      "path": "studio/files/home",
@@ -119,7 +111,15 @@
      "max": 2
     },
     {
-     "count": 25,
+     "count": 28,
+     "path_id": 117976646,
+     "path": "studio/typed/q",
+     "event": true,
+     "title": "Studio \u00b7 typed \u00b7 q",
+     "max": 3
+    },
+    {
+     "count": 26,
      "path_id": 118826722,
      "path": "studio/screen/price",
      "event": true,
@@ -127,7 +127,7 @@
      "max": 1
     },
     {
-     "count": 25,
+     "count": 24,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
@@ -167,19 +167,27 @@
      "max": 1
     },
     {
-     "count": 17,
-     "path_id": 116838001,
-     "path": "studio/scroll/100",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 100",
-     "max": 1
-    },
-    {
-     "count": 16,
+     "count": 18,
      "path_id": 121016913,
      "path": "/studio/guides/how-to-present-site-analysis",
      "event": false,
      "title": "How to Do and Present an Architecture Site Analysis",
+     "max": 1
+    },
+    {
+     "count": 16,
+     "path_id": 117212605,
+     "path": "studio/click/home/sec",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
+     "max": 1
+    },
+    {
+     "count": 16,
+     "path_id": 116838001,
+     "path": "studio/scroll/100",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 100",
      "max": 1
     },
     {
@@ -188,14 +196,6 @@
      "path": "studio/making/jury",
      "event": true,
      "title": "Studio: making jury",
-     "max": 1
-    },
-    {
-     "count": 15,
-     "path_id": 117212605,
-     "path": "studio/click/home/sec",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
      "max": 1
     },
     {
@@ -216,14 +216,6 @@
     },
     {
      "count": 14,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
-     "max": 1
-    },
-    {
-     "count": 13,
      "path_id": 120824340,
      "path": "/studio/guides/architecture-presentation-board-templates",
      "event": false,
@@ -248,10 +240,26 @@
     },
     {
      "count": 12,
+     "path_id": 119572539,
+     "path": "studio/video/play",
+     "event": true,
+     "title": "Studio \u00b7 video \u00b7 play",
+     "max": 1
+    },
+    {
+     "count": 12,
      "path_id": 113751701,
      "path": "/styles/postmodernism",
      "event": false,
      "title": "Postmodern architecture: 150 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 12,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -271,15 +279,15 @@
      "max": 1
     },
     {
-     "count": 11,
-     "path_id": 119572539,
-     "path": "studio/video/play",
+     "count": 10,
+     "path_id": 118824825,
+     "path": "studio/screen/planning",
      "event": true,
-     "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
+     "title": "Studio \u00b7 screen \u00b7 planning",
+     "max": 3
     },
     {
-     "count": 11,
+     "count": 10,
      "path_id": 117583511,
      "path": "/styles/high-tech",
      "event": false,
@@ -288,11 +296,11 @@
     },
     {
      "count": 10,
-     "path_id": 118824825,
-     "path": "studio/screen/planning",
-     "event": true,
-     "title": "Studio \u00b7 screen \u00b7 planning",
-     "max": 3
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
     },
     {
      "count": 9,
@@ -320,22 +328,6 @@
     },
     {
      "count": 9,
-     "path_id": 118194828,
-     "path": "/buildings/barcelona-pavilion",
-     "event": false,
-     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
-     "max": 2
-    },
-    {
-     "count": 9,
-     "path_id": 117976873,
-     "path": "studio/click/upload/addBrief",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
-     "max": 1
-    },
-    {
-     "count": 9,
      "path_id": 117976867,
      "path": "studio/click/upload/rmFile",
      "event": true,
@@ -343,19 +335,51 @@
      "max": 1
     },
     {
-     "count": 9,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
-     "max": 1
-    },
-    {
-     "count": 7,
+     "count": 8,
      "path_id": 121452467,
      "path": "studio/click/q/qskip",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 qskip",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 120832161,
+     "path": "/studio/guides",
+     "event": false,
+     "title": "Guides for Architecture Students \u00b7 Studio FGA",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 118194828,
+     "path": "/buildings/barcelona-pavilion",
+     "event": false,
+     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
+     "max": 2
+    },
+    {
+     "count": 8,
+     "path_id": 117976873,
+     "path": "studio/click/upload/addBrief",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 112475234,
+     "path": "/buildings/ningbo-history-museum",
+     "event": false,
+     "title": "Ningbo History Museum \u2014 Wang Shu, 2008: photos",
+     "max": 2
+    },
+    {
+     "count": 7,
+     "path_id": 122011431,
+     "path": "studio/click/home/button",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 button",
      "max": 1
     },
     {
@@ -364,14 +388,6 @@
      "path": "/studio/guides/architecture-concept-diagram-ideas",
      "event": false,
      "title": "Architecture Concept Diagram Ideas: 10 That Work",
-     "max": 1
-    },
-    {
-     "count": 7,
-     "path_id": 120832161,
-     "path": "/studio/guides",
-     "event": false,
-     "title": "Guides for Architecture Students \u00b7 Studio FGA",
      "max": 1
     },
     {
@@ -391,6 +407,14 @@
      "max": 1
     },
     {
+     "count": 7,
+     "path_id": 113976891,
+     "path": "play/endless/over",
+     "event": true,
+     "title": "Endless run over",
+     "max": 1
+    },
+    {
      "count": 6,
      "path_id": 123726865,
      "path": "/types/pavilions",
@@ -404,14 +428,6 @@
      "path": "building/versohnungskirche-ulm",
      "event": true,
      "title": "Vers\u00f6hnungskirche (Ulm)",
-     "max": 1
-    },
-    {
-     "count": 6,
-     "path_id": 122011431,
-     "path": "studio/click/home/button",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 button",
      "max": 1
     },
     {
@@ -439,19 +455,19 @@
      "max": 1
     },
     {
-     "count": 6,
-     "path_id": 113976891,
-     "path": "play/endless/over",
-     "event": true,
-     "title": "Endless run over",
-     "max": 1
+     "count": 5,
+     "path_id": 124846373,
+     "path": "/buildings/galaxy-soho",
+     "event": false,
+     "title": "Galaxy SOHO by Zaha Hadid Architects: photos & plans",
+     "max": 2
     },
     {
-     "count": 6,
-     "path_id": 112475234,
-     "path": "/buildings/ningbo-history-museum",
+     "count": 5,
+     "path_id": 124510330,
+     "path": "/buildings/church-of-the-light",
      "event": false,
-     "title": "Ningbo History Museum \u2014 Wang Shu, 2008: photos",
+     "title": "Church of the Light by Tadao Ando: photos & plans",
      "max": 2
     },
     {
@@ -461,6 +477,14 @@
      "event": false,
      "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
      "max": 2
+    },
+    {
+     "count": 5,
+     "path_id": 123822273,
+     "path": "studio/click/q/focus",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 focus",
+     "max": 1
     },
     {
      "count": 5,
@@ -519,6 +543,14 @@
      "max": 1
     },
     {
+     "count": 5,
+     "path_id": 114334495,
+     "path": "/buildings/stockholm-court-house",
+     "event": false,
+     "title": "Stockholm Court House by Carl Westman: photos & key features",
+     "max": 1
+    },
+    {
      "count": 4,
      "path_id": 129981397,
      "path": "/buildings/poliedro-de-caracas",
@@ -540,6 +572,14 @@
      "path": "/buildings/daily-express-building-london",
      "event": false,
      "title": "Daily Express Building by Ellis, 1932: photos & key features",
+     "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 127985198,
+     "path": "/buildings/jin-mao-tower",
+     "event": false,
+     "title": "Jin Mao Tower by SOM, 1999: photos, plans & key features",
      "max": 2
     },
     {
@@ -576,11 +616,11 @@
     },
     {
      "count": 4,
-     "path_id": 124846373,
-     "path": "/buildings/galaxy-soho",
+     "path_id": 124566062,
+     "path": "/buildings/rose-seidler-house",
      "event": false,
-     "title": "Galaxy SOHO by Zaha Hadid Architects: photos & plans",
-     "max": 2
+     "title": "Rose Seidler House by Harry Seidler: photos & key features",
+     "max": 1
     },
     {
      "count": 4,
@@ -592,6 +632,14 @@
     },
     {
      "count": 4,
+     "path_id": 124251271,
+     "path": "studio/click/home/studentBoard",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 studentBoard",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 124168970,
      "path": "/buildings/nelum-pokuna-mahinda-rajapaksa-theatre",
      "event": false,
@@ -600,11 +648,11 @@
     },
     {
      "count": 4,
-     "path_id": 123822273,
-     "path": "studio/click/q/focus",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 focus",
-     "max": 1
+     "path_id": 124064454,
+     "path": "/buildings/national-museum-of-saudi-arabia",
+     "event": false,
+     "title": "National Museum of Saudi Arabia by Raymond Moriyama: photos",
+     "max": 2
     },
     {
      "count": 4,
@@ -616,11 +664,51 @@
     },
     {
      "count": 4,
+     "path_id": 122583161,
+     "path": "/buildings/parkroyal-collection-pickering",
+     "event": false,
+     "title": "Parkroyal Collection Pickering by WOHA: photos & plans",
+     "max": 2
+    },
+    {
+     "count": 4,
      "path_id": 122490178,
      "path": "/buildings/suzhou-museum",
      "event": false,
      "title": "Suzhou Museum by I. M. Pei: photos, plans & key features",
      "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 122011387,
+     "path": "studio/click/home/gopen",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 gopen",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 121837949,
+     "path": "studio/click/q/rcYes",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 rcYes",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 121837676,
+     "path": "studio/readcard/card",
+     "event": true,
+     "title": "Studio: title block read from the sheets",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 121021380,
+     "path": "/studio/guides/architecture-jury-presentation-slides",
+     "event": false,
+     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
+     "max": 1
     },
     {
      "count": 4,
@@ -680,14 +768,6 @@
     },
     {
      "count": 4,
-     "path_id": 116823479,
-     "path": "/styles/art-deco",
-     "event": false,
-     "title": "Art Deco architecture: 97 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 116042066,
      "path": "/styles",
      "event": false,
@@ -696,11 +776,11 @@
     },
     {
      "count": 4,
-     "path_id": 114334495,
-     "path": "/buildings/stockholm-court-house",
+     "path_id": 114582294,
+     "path": "/buildings/humble-administrator-s-garden",
      "event": false,
-     "title": "Stockholm Court House by Carl Westman: photos & key features",
-     "max": 1
+     "title": "Humble Administrator's Garden by Wang Xianchen: photos",
+     "max": 2
     },
     {
      "count": 4,
@@ -725,108 +805,28 @@
      "event": false,
      "title": "House in White \u2014 Kazuo Shinohara, 1966: photos",
      "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 126139305,
-     "path": "/buildings/king-abdullah-petroleum-studies-and-research-center",
-     "event": false,
-     "title": "King Abdullah Petroleum Studies and Research Center",
-     "max": 3
-    },
-    {
-     "count": 3,
-     "path_id": 125605096,
-     "path": "studio/screen/result",
-     "event": true,
-     "title": "Studio \u00b7 screen \u00b7 result",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 124674253,
-     "path": "/cities/tokyo",
-     "event": false,
-     "title": "Tokyo architecture: 73 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 124566062,
-     "path": "/buildings/rose-seidler-house",
-     "event": false,
-     "title": "Rose Seidler House by Harry Seidler: photos & key features",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 124510330,
-     "path": "/buildings/church-of-the-light",
-     "event": false,
-     "title": "Church of the Light by Tadao Ando: photos & plans",
-     "max": 2
-    },
-    {
-     "count": 3,
-     "path_id": 124369709,
-     "path": "/buildings/commerzbank-tower",
-     "event": false,
-     "title": "Commerzbank Tower by Foster, 1997: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 3,
-     "path_id": 124251271,
-     "path": "studio/click/home/studentBoard",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 studentBoard",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 124194093,
-     "path": "/styles/regionalism",
-     "event": false,
-     "title": "Critical regionalism in architecture: 255 buildings & photos",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 124077367,
-     "path": "/buildings/india-habitat-centre",
-     "event": false,
-     "title": "India Habitat Centre by Joseph Allen Stein: photos",
-     "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 123825612,
-     "path": "/buildings/milwaukee-art-museum-quadracci-pavilion",
-     "event": false,
-     "title": "Milwaukee Art Museum, Quadracci Pavilion: photos & plans",
-     "max": 1
     }
    ],
-   "total": 2419,
+   "total": 2438,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2416,
+     "count": 2444,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 239,
+     "count": 248,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 148,
+     "count": 155,
      "ref_scheme": "h"
     },
     {
@@ -850,7 +850,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 26,
+     "count": 28,
      "ref_scheme": "h"
     },
     {
@@ -884,12 +884,6 @@
      "ref_scheme": "h"
     },
     {
-     "id": "wall",
-     "name": "wall",
-     "count": 7,
-     "ref_scheme": "c"
-    },
-    {
      "id": "guides-top",
      "name": "guides-top",
      "count": 7,
@@ -902,16 +896,16 @@
      "ref_scheme": "h"
     },
     {
-     "id": "tab",
-     "name": "tab",
-     "count": 6,
-     "ref_scheme": "c"
-    },
-    {
      "id": "www.facebook.com",
      "name": "www.facebook.com",
      "count": 6,
      "ref_scheme": "h"
+    },
+    {
+     "id": "wall",
+     "name": "wall",
+     "count": 6,
+     "ref_scheme": "c"
     },
     {
      "id": "ig",
@@ -922,6 +916,12 @@
     {
      "id": "site",
      "name": "site",
+     "count": 5,
+     "ref_scheme": "c"
+    },
+    {
+     "id": "tab",
+     "name": "tab",
      "count": 5,
      "ref_scheme": "c"
     },
@@ -947,12 +947,6 @@
      "id": "wall-bar",
      "name": "wall-bar",
      "count": 4,
-     "ref_scheme": "c"
-    },
-    {
-     "id": "gads",
-     "name": "gads",
-     "count": 3,
      "ref_scheme": "c"
     },
     {
@@ -1053,17 +1047,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2990
+     "count": 3055
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 443
+     "count": 422
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 51
+     "count": 52
     },
     {
      "name": "",
@@ -1077,27 +1071,27 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2593
+     "count": 2633
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 305
+     "count": 299
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 295
+     "count": 285
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 198
+     "count": 215
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 92
+     "count": 96
     },
     {
      "name": "",
@@ -1116,32 +1110,32 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 801
+     "count": 808
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 441
+     "count": 414
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 186
+     "count": 205
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 177
+     "count": 193
     },
     {
      "id": "AR",
      "name": "Argentina",
-     "count": 131
+     "count": 119
     },
     {
      "id": "TR",
      "name": "Turkey",
-     "count": 106
+     "count": 108
     },
     {
      "id": "UZ",
@@ -1151,7 +1145,7 @@
     {
      "id": "CO",
      "name": "Colombia",
-     "count": 87
+     "count": 86
     },
     {
      "id": "VN",
@@ -1159,29 +1153,29 @@
      "count": 84
     },
     {
+     "id": "DE",
+     "name": "Germany",
+     "count": 76
+    },
+    {
      "id": "EC",
      "name": "Ecuador",
      "count": 73
     },
     {
-     "id": "DE",
-     "name": "Germany",
-     "count": 72
-    },
-    {
      "id": "MX",
      "name": "Mexico",
+     "count": 69
+    },
+    {
+     "id": "GB",
+     "name": "United Kingdom",
      "count": 68
     },
     {
      "id": "EG",
      "name": "Egypt",
-     "count": 67
-    },
-    {
-     "id": "GB",
-     "name": "United Kingdom",
-     "count": 64
+     "count": 65
     },
     {
      "id": "PK",
@@ -1191,12 +1185,12 @@
     {
      "id": "PH",
      "name": "Philippines",
-     "count": 50
+     "count": 52
     },
     {
      "id": "FR",
      "name": "France",
-     "count": 48
+     "count": 49
     },
     {
      "id": "ID",
@@ -1206,7 +1200,7 @@
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 46
+     "count": 47
     },
     {
      "id": "TN",
@@ -1216,6 +1210,11 @@
     {
      "id": "IT",
      "name": "Italy",
+     "count": 45
+    },
+    {
+     "id": "JP",
+     "name": "Japan",
      "count": 42
     },
     {
@@ -1224,9 +1223,9 @@
      "count": 41
     },
     {
-     "id": "JP",
-     "name": "Japan",
-     "count": 40
+     "id": "BE",
+     "name": "Belgium",
+     "count": 34
     },
     {
      "id": "IQ",
@@ -1249,29 +1248,24 @@
      "count": 29
     },
     {
+     "id": "BD",
+     "name": "Bangladesh",
+     "count": 26
+    },
+    {
      "id": "JO",
      "name": "Hashemite Kingdom of Jordan",
      "count": 26
     },
     {
-     "id": "BD",
-     "name": "Bangladesh",
-     "count": 25
-    },
-    {
      "id": "NL",
      "name": "Netherlands",
-     "count": 25
+     "count": 26
     },
     {
      "id": "DZ",
      "name": "Algeria",
      "count": 23
-    },
-    {
-     "id": "BE",
-     "name": "Belgium",
-     "count": 21
     },
     {
      "id": "CH",
@@ -1309,14 +1303,19 @@
      "count": 13
     },
     {
-     "id": "HK",
-     "name": "Hong Kong",
+     "id": "MT",
+     "name": "Malta",
      "count": 13
     },
     {
      "id": "OM",
      "name": "Oman",
      "count": 13
+    },
+    {
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 12
     },
     {
      "id": "NZ",
@@ -1334,8 +1333,8 @@
      "count": 11
     },
     {
-     "id": "AU",
-     "name": "Australia",
+     "id": "KH",
+     "name": "Cambodia",
      "count": 10
     },
     {
@@ -1344,18 +1343,23 @@
      "count": 10
     },
     {
-     "id": "KH",
-     "name": "Cambodia",
-     "count": 9
-    },
-    {
      "id": "KG",
      "name": "Kyrgyzstan",
      "count": 8
     },
     {
+     "id": "AU",
+     "name": "Australia",
+     "count": 7
+    },
+    {
      "id": "IL",
      "name": "Israel",
+     "count": 7
+    },
+    {
+     "id": "KE",
+     "name": "Kenya",
      "count": 7
     },
     {
@@ -1374,8 +1378,8 @@
      "count": 6
     },
     {
-     "id": "KE",
-     "name": "Kenya",
+     "id": "NG",
+     "name": "Nigeria",
      "count": 6
     },
     {
@@ -1404,13 +1408,8 @@
      "count": 5
     },
     {
-     "id": "NG",
-     "name": "Nigeria",
-     "count": 5
-    },
-    {
-     "id": "PL",
-     "name": "Poland",
+     "id": "PE",
+     "name": "Peru",
      "count": 5
     },
     {
@@ -1434,18 +1433,13 @@
      "count": 4
     },
     {
-     "id": "PE",
-     "name": "Peru",
-     "count": 4
-    },
-    {
      "id": "UA",
      "name": "Ukraine",
      "count": 4
     },
     {
-     "id": "RO",
-     "name": "Romania",
+     "id": "PL",
+     "name": "Poland",
      "count": 3
     },
     {
@@ -1494,8 +1488,13 @@
      "count": 2
     },
     {
-     "id": "NO",
-     "name": "Norway",
+     "id": "PT",
+     "name": "Portugal",
+     "count": 2
+    },
+    {
+     "id": "RO",
+     "name": "Romania",
      "count": 2
     },
     {
@@ -1599,18 +1598,13 @@
      "count": 1
     },
     {
+     "id": "NO",
+     "name": "Norway",
+     "count": 1
+    },
+    {
      "id": "PA",
      "name": "Panama",
-     "count": 1
-    },
-    {
-     "id": "PS",
-     "name": "Palestine",
-     "count": 1
-    },
-    {
-     "id": "PT",
-     "name": "Portugal",
      "count": 1
     }
    ],
@@ -1621,22 +1615,22 @@
     {
      "id": "phone",
      "name": "",
-     "count": 448
+     "count": 459
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 144
+     "count": 131
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2810
+     "count": 2830
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 83
+     "count": 110
     },
     {
      "id": "unknown",
@@ -1651,7 +1645,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3485
+     "count": 3530
     }
    ],
    "more": false
