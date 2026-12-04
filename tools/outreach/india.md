@@ -16,7 +16,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | IIT Roorkee, Department of Architecture and Planning | Roorkee | department or central library | 2026-12-01 (head of department, department address from the department's contact page on iitr.ac.in) |
 | NIT Calicut, Department of Architecture | Kozhikode | department or library | 2026-11-19 (head of department) |
 | NIT Tiruchirappalli, Department of Architecture | Tiruchirappalli | department or library | 2026-11-20 (head of department, from the department page on nitt.edu) |
-| Chandigarh College of Architecture | Chandigarh | library | no verified address found 2026-11-20; try again later |
+| Chandigarh College of Architecture | Chandigarh | library | 2026-12-04 (principal, college address from the Council of Architecture's approved-institutions lists; no library address published) |
 | Faculty of Architecture, Dr. A.P.J. Abdul Kalam Technical University | Lucknow | library | 2026-11-24 (Dean and Principal, from foaaktu.ac.in; no library address published) |
 | Rachana Sansad Academy of Architecture | Mumbai | library | 2026-11-24 (principal, from aoamumbai.in; no library address published) |
 | Kamla Raheja Vidyanidhi Institute for Architecture | Mumbai | library | 2026-11-20 (institute office, from krvia.ac.in and its RTI page; no library address published) |
@@ -24,7 +24,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Sushant School of Art and Architecture | Gurugram | library | 2026-11-25 (Chief Librarian, from the university's Library & Resource Centre page) |
 | R.V. College of Architecture | Bengaluru | library | no verified address 2026-11-26 (only directory listings; official site not reachable); try again later |
 | BMS College of Architecture | Bengaluru | library | no library address 2026-11-26 (only a general address in a directory listing); try again later |
-| Department of Architecture, Jadavpur University | Kolkata | department or library | no address found 2026-11-26; try again later |
+| Department of Architecture, Jadavpur University | Kolkata | department or library | no address found 2026-11-26 or 2026-12-04; try again later |
 | Department of Architecture, Anna University (School of Architecture and Planning) | Chennai | department or library | 2026-11-26 (head of department, from the department page and university directory) |
 | Department of Architecture, Jamia Millia Islamia | New Delhi | department or library | 2026-11-26 (head of department, address from a JMI notice) |
 | Department of Architecture and Planning, MANIT (NIT Bhopal) | Bhopal | department or library | 2026-11-27 (head of department, department address from manit.ac.in's contact page) |
@@ -43,4 +43,6 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Dr. B.N. College of Architecture (BNCA) | Pune | library | no library address 2026-12-03 (librarian named on the college site, no email; only a general address in a directory); try again later |
 | Department of Architecture, Thiagarajar College of Engineering | Madurai | department or library | 2026-12-03 (head of department, address from the department's contact page on tce.edu) |
 | Department of Architecture, Guru Nanak Dev University | Amritsar | department or library | no verified address 2026-12-03 (only an aggregator listing); try again later |
-| Indubhai Parekh School of Architecture | Rajkot | library | |
+| Indubhai Parekh School of Architecture | Rajkot | library | no verified address 2026-12-04 (only a general address in directory listings); try again later |
+| Department of Architecture and Planning, IIEST Shibpur | Howrah | department or library | 2026-12-04 (head of department, role address from IIEST's Heads of Department list on iiests.ac.in) |
+| School of Architecture (V-SPARC), VIT | Vellore | department or library | no address found 2026-12-04 (director named on vit.ac.in, no email); try again later |

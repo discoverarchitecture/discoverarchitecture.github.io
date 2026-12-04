@@ -68,11 +68,11 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 58 | Michigan State University | Landscape Architecture Research guide (named librarian) | 2026-11-19 | 2026-11-19 | none by 3 Dec; followed up 2026-12-03 |
 | 59 | Savannah College of Art and Design | Architectural History guide (general library address) | 2026-11-19 | 2026-11-19 | none by 3 Dec; followed up 2026-12-03 |
 | 60 | Academy of Art University | Landscape Architecture guide · Web Resources (general library address) | 2026-11-19 | 2026-11-19 | none by 3 Dec; followed up 2026-12-03 |
-| 61 | Princeton University | Architecture Research Fundamentals guide (named librarian) | 2026-11-20 | 2026-11-20 | |
-| 62 | Yale University | ARCH 3302 Tall Tales Library and Archive Research Guide (named librarian) | 2026-11-20 | 2026-11-20 | auto-reply: away until 2026-11-30 |
-| 63 | Marymount University | Interior Architecture & Design guide · Precedent studies (general library address) | 2026-11-20 | 2026-11-20 | auto-reply (general mailbox) 20 Nov |
-| 64 | NIT Tiruchirappalli (India) | Department of Architecture (head of department) | 2026-11-20 | 2026-11-20 | |
-| 65 | Kamla Raheja Vidyanidhi Institute for Architecture (India) | Institute office (to pass on to faculty and library) | 2026-11-20 | 2026-11-20 | |
+| 61 | Princeton University | Architecture Research Fundamentals guide (named librarian) | 2026-11-20 | 2026-11-20 | none by 4 Dec; followed up 2026-12-04 |
+| 62 | Yale University | ARCH 3302 Tall Tales Library and Archive Research Guide (named librarian) | 2026-11-20 | 2026-11-20 | auto-reply: away until 2026-11-30; none by 4 Dec; followed up 2026-12-04 |
+| 63 | Marymount University | Interior Architecture & Design guide · Precedent studies (general library address) | 2026-11-20 | 2026-11-20 | auto-reply (general mailbox) 20 Nov; none by 4 Dec; followed up 2026-12-04 |
+| 64 | NIT Tiruchirappalli (India) | Department of Architecture (head of department) | 2026-11-20 | 2026-11-20 | none by 4 Dec; followed up 2026-12-04 |
+| 65 | Kamla Raheja Vidyanidhi Institute for Architecture (India) | Institute office (to pass on to faculty and library) | 2026-11-20 | 2026-11-20 | none by 4 Dec; followed up 2026-12-04 |
 | 66 | Northampton Community College | Architecture (ARCH) guide (general library address) | 2026-11-24 | 2026-11-24 | auto-reply (general mailbox) 24 Nov |
 | 67 | Toronto Metropolitan University | MArch Graduate Guide · Drawings, Images and Videos · Image Collections on the Web (general reference address) | 2026-11-24 | 2026-11-24 | |
 | 68 | McMaster University | A Guide to Images · Websites · Art & Architecture (general library address) | 2026-11-24 | 2026-11-24 | |
@@ -113,6 +113,11 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 103 | New York University | Urban Design and Architecture Studies guide · Finding Images · Open Access Image Banks (named librarian) | 2026-12-03 | 2026-12-03 | |
 | 104 | University of Virginia | Architecture and Landscape guide · Precedent Research (named librarian) | 2026-12-03 | 2026-12-03 | |
 | 105 | University of Reading | Architecture guide · Key resources · Useful websites (named librarian) | 2026-12-03 | 2026-12-03 | |
+| 106 | Department of Architecture and Planning, IIEST Shibpur (India) | Head of department (department role address from IIEST's official Heads of Department list on iiests.ac.in) | 2026-12-04 | 2026-12-04 | |
+| 107 | Chandigarh College of Architecture (India) | Principal (college address from the Council of Architecture's approved-institutions lists on coa.gov.in and education.gov.in) | 2026-12-04 | 2026-12-04 | |
+| 108 | Pratt Institute | Architecture Research guide (named librarian) | 2026-12-04 | 2026-12-04 | |
+| 109 | University of Colorado Boulder | Environmental Design guide · Landscape Architecture · Precedent Research (named librarian) | 2026-12-04 | 2026-12-04 | |
+| 110 | University of Toronto | Architecture, Landscape, and Design Research Guide (named librarian) | 2026-12-04 | 2026-12-04 | |
 
 Follow-ups for 1–5 sent 16 Nov (no more emails to them). Skipped on 16 Nov: UCLA (only the guide software's admin address; no architecture librarian found), MIT (no address found; the architecture librarian has a profile but no public email). Queue positions 0–3 are done. 18 Nov: positions 4–9 read; Boston Architectural College and SCI-Arc have no address (skipped), Academy of Art University (general address) left for a later day; positions 0–9 done. 19 Nov: positions 10–15 read; Cincinnati, Roger Williams, Miami and College of DuPage have no address (skipped); queue positions 0–15 done. Tue 17 Nov's run arrived a day late and was skipped. Manitoba: out of office 9–16 Nov (auto-reply to the 16 Nov reminder).
 
@@ -145,3 +150,5 @@ Test run of the fresh-session routine, 19 Nov 2026: repository, Gmail and push O
 Queue topped up 2 Dec: 16 guides that passed the check added (positions 83-98; Western first). UCC and Indiana failed the architecture check; Ulster, USC and Penn State could not be opened.
 
 3 Dec: queue positions 71, 72 and 83-89 read; NYU (87, named librarian), Virginia (88, named librarian, Precedent Research page) and Reading (86, named librarian) sent; Fitchburg State (71, named librarian, engineering graphics guide), UNC Chapel Hill (72, named librarian, Islamic Art & Architecture), Oxford Bodleian (83, general reader-services address, Finding Images page lists Wikimedia Commons), Dundee (84, general address), Norwich University (85, general address) and Pratt (89, named librarian) left for a later day (Oxford and Pratt first). Position 92 (UMass Amherst) is already row 41: skip. Indian colleges: NIT Rourkela and Thiagarajar College of Engineering sent. Follow-ups for 56-60 sent 3 Dec; 61-65 due from 4 Dec (62 Yale was away until 30 Nov, so it can go). Inbox since 2 Dec: no replies, auto-replies, bounces or complaints.
+
+4 Dec: queue positions 83, 89-91 and 93-98 read; Pratt (89, named librarian), Colorado Boulder (91, named librarian, Precedent Research section) and Toronto (94, named librarian) sent; Laurentian (93), UC Davis (96) and UWE (98) have no address (skip); Stanford (97, two named librarians, architectural history guide), Northwestern (90, general library address) and Oxford Bodleian (83, general reader-services address) left for a later day (Stanford first). Queue positions 0-98 done except 31, 36, 39, 41, 42, 48, 53, 55, 64, 66, 68, 69, 70, 71, 72, 83, 84, 85, 90, 95, 97 (21 left, so no top-up yet). Indian colleges: IIEST Shibpur and Chandigarh College of Architecture sent. Follow-ups for 61-65 sent 4 Dec (Yale's away date had passed); 66-70 due from 8 Dec. Inbox since 3 Dec: no replies, auto-replies, bounces or complaints from outreach.
