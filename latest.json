@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-05T20:18:40+00:00",
+ "fetched_at": "2026-12-06T07:10:11+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 6043,
+ "visits_30d": 6069,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 981,
+     "count": 978,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 145,
+     "count": 139,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 144,
+     "count": 138,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 109,
+     "count": 110,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 49,
+     "count": 48,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 48,
+     "count": 46,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 40,
+     "count": 39,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -63,27 +63,11 @@
      "max": 3
     },
     {
-     "count": 36,
+     "count": 35,
      "path_id": 117976633,
      "path": "studio/screen/q",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 q",
-     "max": 3
-    },
-    {
-     "count": 33,
-     "path_id": 119289179,
-     "path": "studio/click/home/hpick",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
-     "max": 2
-    },
-    {
-     "count": 33,
-     "path_id": 117976651,
-     "path": "studio/click/q/pick",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 pick",
      "max": 3
     },
     {
@@ -95,6 +79,22 @@
      "max": 1
     },
     {
+     "count": 32,
+     "path_id": 119289179,
+     "path": "studio/click/home/hpick",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
+     "max": 2
+    },
+    {
+     "count": 32,
+     "path_id": 117976651,
+     "path": "studio/click/q/pick",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 pick",
+     "max": 3
+    },
+    {
      "count": 31,
      "path_id": 117976689,
      "path": "studio/click/q/qnext",
@@ -103,7 +103,7 @@
      "max": 3
     },
     {
-     "count": 28,
+     "count": 27,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
@@ -111,7 +111,7 @@
      "max": 2
     },
     {
-     "count": 25,
+     "count": 26,
      "path_id": 118826722,
      "path": "studio/screen/price",
      "event": true,
@@ -192,14 +192,6 @@
     },
     {
      "count": 16,
-     "path_id": 117212605,
-     "path": "studio/click/home/sec",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
-     "max": 1
-    },
-    {
-     "count": 15,
      "path_id": 121730585,
      "path": "studio/readcard/questions",
      "event": true,
@@ -212,6 +204,14 @@
      "path": "studio/making/jury",
      "event": true,
      "title": "Studio: making jury",
+     "max": 1
+    },
+    {
+     "count": 15,
+     "path_id": 117212605,
+     "path": "studio/click/home/sec",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
      "max": 1
     },
     {
@@ -256,14 +256,6 @@
     },
     {
      "count": 12,
-     "path_id": 119572539,
-     "path": "studio/video/play",
-     "event": true,
-     "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
-     "count": 12,
      "path_id": 113751701,
      "path": "/styles/postmodernism",
      "event": false,
@@ -279,20 +271,28 @@
      "max": 1
     },
     {
+     "count": 11,
+     "path_id": 119572539,
+     "path": "studio/video/play",
+     "event": true,
+     "title": "Studio \u00b7 video \u00b7 play",
+     "max": 1
+    },
+    {
+     "count": 10,
+     "path_id": 118194828,
+     "path": "/buildings/barcelona-pavilion",
+     "event": false,
+     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
+     "max": 2
+    },
+    {
      "count": 10,
      "path_id": 117583511,
      "path": "/styles/high-tech",
      "event": false,
      "title": "High-tech architecture: 96 buildings with photos & plans",
      "max": 2
-    },
-    {
-     "count": 10,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
-     "max": 1
     },
     {
      "count": 9,
@@ -311,36 +311,20 @@
      "max": 1
     },
     {
+     "count": 9,
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
+    },
+    {
      "count": 8,
      "path_id": 120832161,
      "path": "/studio/guides",
      "event": false,
      "title": "Guides for Architecture Students \u00b7 Studio FGA",
      "max": 1
-    },
-    {
-     "count": 8,
-     "path_id": 119289915,
-     "path": "studio/click/upload/dropUp",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
-     "max": 1
-    },
-    {
-     "count": 8,
-     "path_id": 118824825,
-     "path": "studio/screen/planning",
-     "event": true,
-     "title": "Studio \u00b7 screen \u00b7 planning",
-     "max": 3
-    },
-    {
-     "count": 8,
-     "path_id": 118194828,
-     "path": "/buildings/barcelona-pavilion",
-     "event": false,
-     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
-     "max": 2
     },
     {
      "count": 8,
@@ -376,19 +360,19 @@
     },
     {
      "count": 7,
-     "path_id": 118824824,
-     "path": "studio/preview",
+     "path_id": 119289915,
+     "path": "studio/click/upload/dropUp",
      "event": true,
-     "title": "Studio: free preview",
-     "max": 2
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
+     "max": 1
     },
     {
      "count": 7,
-     "path_id": 117976867,
-     "path": "studio/click/upload/rmFile",
+     "path_id": 118824825,
+     "path": "studio/screen/planning",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 rmFile",
-     "max": 1
+     "title": "Studio \u00b7 screen \u00b7 planning",
+     "max": 3
     },
     {
      "count": 6,
@@ -440,11 +424,35 @@
     },
     {
      "count": 6,
+     "path_id": 121021380,
+     "path": "/studio/guides/architecture-jury-presentation-slides",
+     "event": false,
+     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
+     "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 120236433,
+     "path": "/buildings/uea-ziggurats",
+     "event": false,
+     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
+     "max": 1
+    },
+    {
+     "count": 6,
      "path_id": 119304638,
      "path": "studio/click/q/qback",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 qback",
      "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 118824824,
+     "path": "studio/preview",
+     "event": true,
+     "title": "Studio: free preview",
+     "max": 2
     },
     {
      "count": 6,
@@ -456,11 +464,27 @@
     },
     {
      "count": 6,
+     "path_id": 117976867,
+     "path": "studio/click/upload/rmFile",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 rmFile",
+     "max": 1
+    },
+    {
+     "count": 6,
      "path_id": 114334495,
      "path": "/buildings/stockholm-court-house",
      "event": false,
      "title": "Stockholm Court House by Carl Westman: photos & key features",
      "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 127985198,
+     "path": "/buildings/jin-mao-tower",
+     "event": false,
+     "title": "Jin Mao Tower by SOM, 1999: photos, plans & key features",
+     "max": 2
     },
     {
      "count": 5,
@@ -512,14 +536,6 @@
     },
     {
      "count": 5,
-     "path_id": 121021380,
-     "path": "/studio/guides/architecture-jury-presentation-slides",
-     "event": false,
-     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
-     "max": 1
-    },
-    {
-     "count": 5,
      "path_id": 120998608,
      "path": "/studio/guides/how-to-present-architectural-plans-and-sections",
      "event": false,
@@ -544,14 +560,6 @@
     },
     {
      "count": 5,
-     "path_id": 120236433,
-     "path": "/buildings/uea-ziggurats",
-     "event": false,
-     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
-     "max": 1
-    },
-    {
-     "count": 5,
      "path_id": 118826267,
      "path": "studio/screen/plan",
      "event": true,
@@ -564,14 +572,6 @@
      "path": "/styles/parametric",
      "event": false,
      "title": "Parametric architecture: 52 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 114386767,
-     "path": "/styles/modernism",
-     "event": false,
-     "title": "Modernist architecture: 934 buildings with photos & plans",
      "max": 1
     },
     {
@@ -612,14 +612,6 @@
      "path": "/buildings/daily-express-building-london",
      "event": false,
      "title": "Daily Express Building by Ellis, 1932: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 127985198,
-     "path": "/buildings/jin-mao-tower",
-     "event": false,
-     "title": "Jin Mao Tower by SOM, 1999: photos, plans & key features",
      "max": 2
     },
     {
@@ -704,6 +696,14 @@
     },
     {
      "count": 4,
+     "path_id": 122669153,
+     "path": "studio/making/site",
+     "event": true,
+     "title": "Studio: making site",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 122583161,
      "path": "/buildings/parkroyal-collection-pickering",
      "event": false,
@@ -768,14 +768,6 @@
     },
     {
      "count": 4,
-     "path_id": 119549257,
-     "path": "/buildings/djamaa-el-djazair",
-     "event": false,
-     "title": "Djamaa el Djaza\u00efr by KSP J\u00fcrgen Engel Architekten: photos",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 116042066,
      "path": "/styles",
      "event": false,
@@ -800,6 +792,14 @@
     },
     {
      "count": 4,
+     "path_id": 114386767,
+     "path": "/styles/modernism",
+     "event": false,
+     "title": "Modernist architecture: 934 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 114317607,
      "path": "/ideas/adaptive-reuse",
      "event": false,
@@ -807,32 +807,32 @@
      "max": 1
     }
    ],
-   "total": 2428,
+   "total": 2405,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2431,
+     "count": 2402,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 250,
+     "count": 246,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 161,
+     "count": 164,
      "ref_scheme": "h"
     },
     {
      "id": "Google",
      "name": "Google",
-     "count": 120,
+     "count": 115,
      "ref_scheme": "g"
     },
     {
@@ -850,19 +850,25 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 31,
+     "count": 32,
      "ref_scheme": "h"
     },
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 18,
+     "count": 19,
      "ref_scheme": "g"
+    },
+    {
+     "id": "chatgpt.com",
+     "name": "chatgpt.com",
+     "count": 16,
+     "ref_scheme": "h"
     },
     {
      "id": "www.perplexity.ai",
      "name": "www.perplexity.ai",
-     "count": 12,
+     "count": 11,
      "ref_scheme": "h"
     },
     {
@@ -916,7 +922,7 @@
     {
      "id": "ig",
      "name": "ig",
-     "count": 5,
+     "count": 4,
      "ref_scheme": "c"
     },
     {
@@ -956,22 +962,10 @@
      "ref_scheme": "c"
     },
     {
-     "id": "chatgpt.com",
-     "name": "chatgpt.com",
-     "count": 3,
-     "ref_scheme": "h"
-    },
-    {
      "id": "Yandex",
      "name": "Yandex",
      "count": 3,
      "ref_scheme": "g"
-    },
-    {
-     "id": "YouTube",
-     "name": "YouTube",
-     "count": 2,
-     "ref_scheme": "c"
     },
     {
      "id": "guide-precedent",
@@ -1041,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3052
+     "count": 3039
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 414
+     "count": 398
     },
     {
      "id": "Firefox",
@@ -1065,27 +1059,27 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2631
-    },
-    {
-     "id": "iOS",
-     "name": "iOS",
-     "count": 292
+     "count": 2623
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 285
+     "count": 284
+    },
+    {
+     "id": "iOS",
+     "name": "iOS",
+     "count": 277
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 229
+     "count": 226
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 99
+     "count": 97
     },
     {
      "name": "",
@@ -1109,17 +1103,17 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 384
+     "count": 376
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 216
+     "count": 217
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 201
+     "count": 202
     },
     {
      "id": "TR",
@@ -1144,12 +1138,17 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 85
+     "count": 84
     },
     {
      "id": "VN",
      "name": "Vietnam",
      "count": 84
+    },
+    {
+     "id": "EG",
+     "name": "Egypt",
+     "count": 79
     },
     {
      "id": "EC",
@@ -1159,17 +1158,12 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 71
+     "count": 73
     },
     {
      "id": "MX",
      "name": "Mexico",
      "count": 69
-    },
-    {
-     "id": "EG",
-     "name": "Egypt",
-     "count": 65
     },
     {
      "id": "PH",
@@ -1189,12 +1183,12 @@
     {
      "id": "FR",
      "name": "France",
-     "count": 49
+     "count": 48
     },
     {
      "id": "ID",
      "name": "Indonesia",
-     "count": 48
+     "count": 47
     },
     {
      "id": "KR",
@@ -1212,24 +1206,24 @@
      "count": 43
     },
     {
-     "id": "JP",
-     "name": "Japan",
-     "count": 42
-    },
-    {
      "id": "BE",
      "name": "Belgium",
      "count": 41
     },
     {
-     "id": "CA",
-     "name": "Canada",
-     "count": 41
+     "id": "JP",
+     "name": "Japan",
+     "count": 40
     },
     {
      "id": "IQ",
      "name": "Iraq",
      "count": 35
+    },
+    {
+     "id": "CA",
+     "name": "Canada",
+     "count": 34
     },
     {
      "id": "VE",
@@ -1250,11 +1244,6 @@
      "id": "BD",
      "name": "Bangladesh",
      "count": 26
-    },
-    {
-     "id": "DZ",
-     "name": "Algeria",
-     "count": 23
     },
     {
      "id": "ES",
@@ -1297,11 +1286,6 @@
      "count": 13
     },
     {
-     "id": "OM",
-     "name": "Oman",
-     "count": 13
-    },
-    {
      "id": "TH",
      "name": "Thailand",
      "count": 13
@@ -1317,13 +1301,18 @@
      "count": 12
     },
     {
-     "id": "NZ",
-     "name": "New Zealand",
-     "count": 12
+     "id": "DZ",
+     "name": "Algeria",
+     "count": 11
     },
     {
      "id": "KH",
      "name": "Cambodia",
+     "count": 11
+    },
+    {
+     "id": "NZ",
+     "name": "New Zealand",
      "count": 11
     },
     {
@@ -1339,7 +1328,7 @@
     {
      "id": "ZA",
      "name": "South Africa",
-     "count": 10
+     "count": 9
     },
     {
      "id": "KG",
@@ -1387,6 +1376,11 @@
      "count": 6
     },
     {
+     "id": "PE",
+     "name": "Peru",
+     "count": 6
+    },
+    {
      "id": "TW",
      "name": "Taiwan",
      "count": 6
@@ -1409,11 +1403,6 @@
     {
      "id": "DO",
      "name": "Dominican Republic",
-     "count": 5
-    },
-    {
-     "id": "PE",
-     "name": "Peru",
      "count": 5
     },
     {
@@ -1587,11 +1576,6 @@
      "count": 1
     },
     {
-     "id": "MN",
-     "name": "Mongolia",
-     "count": 1
-    },
-    {
      "id": "MZ",
      "name": "Mozambique",
      "count": 1
@@ -1599,6 +1583,16 @@
     {
      "id": "NO",
      "name": "Norway",
+     "count": 1
+    },
+    {
+     "id": "PA",
+     "name": "Panama",
+     "count": 1
+    },
+    {
+     "id": "PS",
+     "name": "Palestine",
      "count": 1
     }
    ],
@@ -1609,7 +1603,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 465
+     "count": 447
     },
     {
      "id": "tablet",
@@ -1619,12 +1613,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2824
+     "count": 2812
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 118
+     "count": 119
     },
     {
      "id": "unknown",
@@ -1639,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3538
+     "count": 3509
     }
    ],
    "more": false
