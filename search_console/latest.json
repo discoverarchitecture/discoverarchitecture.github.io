@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-05T13:39:53+00:00",
+ "fetched_at": "2026-12-06T13:52:20+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-08",
- "end": "2026-12-05",
+ "start": "2026-11-09",
+ "end": "2026-12-06",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 112,
-   "ctr": 0.0446,
-   "position": 52.1
+   "impressions": 114,
+   "ctr": 0.0439,
+   "position": 52.3
   },
   "queries": [
    {
@@ -246,6 +246,13 @@
     "position": 31
    },
    {
+    "page": "https://findgreatarchitecture.com/buildings/goldsmith-street/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 70
+   },
+   {
     "page": "https://findgreatarchitecture.com/buildings/guggenheim-bilbao/",
     "clicks": 0,
     "impressions": 2,
@@ -465,9 +472,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/siedlung-halen/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 3.5
+    "position": 21.3
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/suzhou-museum/",
@@ -593,9 +600,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 72.4
+    "position": 72
    },
    {
     "country": "brn",
@@ -705,9 +712,9 @@
    {
     "country": "pak",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 68
+    "position": 64.3
    },
    {
     "country": "phl",
@@ -798,9 +805,9 @@
    {
     "device": "MOBILE",
     "clicks": 0,
-    "impressions": 41,
+    "impressions": 43,
     "ctr": 0,
-    "position": 48.6
+    "position": 49.3
    }
   ],
   "query_pages": [
