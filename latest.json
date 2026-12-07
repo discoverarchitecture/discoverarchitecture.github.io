@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-06T20:19:21+00:00",
+ "fetched_at": "2026-12-07T07:46:28+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 6106,
+ "visits_30d": 6122,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 980,
+     "count": 978,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 142,
+     "count": 138,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 141,
+     "count": 137,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 48,
+     "count": 47,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -71,7 +71,7 @@
      "max": 3
     },
     {
-     "count": 35,
+     "count": 34,
      "path_id": 116837291,
      "path": "studio/scroll/50",
      "event": true,
@@ -135,7 +135,7 @@
      "max": 3
     },
     {
-     "count": 24,
+     "count": 23,
      "path_id": 116837478,
      "path": "studio/scroll/75",
      "event": true,
@@ -175,7 +175,7 @@
      "max": 1
     },
     {
-     "count": 19,
+     "count": 18,
      "path_id": 112020274,
      "path": "/play",
      "event": false,
@@ -199,7 +199,15 @@
      "max": 1
     },
     {
-     "count": 16,
+     "count": 15,
+     "path_id": 121452455,
+     "path": "studio/making/jury",
+     "event": true,
+     "title": "Studio: making jury",
+     "max": 1
+    },
+    {
+     "count": 15,
      "path_id": 117212605,
      "path": "studio/click/home/sec",
      "event": true,
@@ -207,19 +215,11 @@
      "max": 1
     },
     {
-     "count": 16,
+     "count": 15,
      "path_id": 116838001,
      "path": "studio/scroll/100",
      "event": true,
      "title": "Studio \u00b7 scroll \u00b7 100",
-     "max": 1
-    },
-    {
-     "count": 15,
-     "path_id": 121452455,
-     "path": "studio/making/jury",
-     "event": true,
-     "title": "Studio: making jury",
      "max": 1
     },
     {
@@ -320,18 +320,18 @@
     },
     {
      "count": 8,
-     "path_id": 120832161,
-     "path": "/studio/guides",
+     "path_id": 121135577,
+     "path": "/studio/guides/architecture-concept-diagram-ideas",
      "event": false,
-     "title": "Guides for Architecture Students \u00b7 Studio FGA",
+     "title": "Architecture Concept Diagram Ideas: 10 That Work",
      "max": 1
     },
     {
      "count": 8,
-     "path_id": 113976891,
-     "path": "play/endless/over",
-     "event": true,
-     "title": "Endless run over",
+     "path_id": 120832161,
+     "path": "/studio/guides",
+     "event": false,
+     "title": "Guides for Architecture Students \u00b7 Studio FGA",
      "max": 1
     },
     {
@@ -352,10 +352,10 @@
     },
     {
      "count": 7,
-     "path_id": 121135577,
-     "path": "/studio/guides/architecture-concept-diagram-ideas",
+     "path_id": 121021380,
+     "path": "/studio/guides/architecture-jury-presentation-slides",
      "event": false,
-     "title": "Architecture Concept Diagram Ideas: 10 That Work",
+     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
      "max": 1
     },
     {
@@ -381,6 +381,22 @@
      "event": false,
      "title": "Stockholm Court House by Carl Westman: photos & key features",
      "max": 1
+    },
+    {
+     "count": 7,
+     "path_id": 113976891,
+     "path": "play/endless/over",
+     "event": true,
+     "title": "Endless run over",
+     "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 124036941,
+     "path": "/buildings/heritance-kandalama",
+     "event": false,
+     "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
+     "max": 2
     },
     {
      "count": 6,
@@ -428,14 +444,6 @@
      "path": "/studio/guides/architecture-jury-presentation-tips",
      "event": false,
      "title": "Architecture Jury Presentation Tips: What to Show and Say",
-     "max": 1
-    },
-    {
-     "count": 6,
-     "path_id": 121021380,
-     "path": "/studio/guides/architecture-jury-presentation-slides",
-     "event": false,
-     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
      "max": 1
     },
     {
@@ -504,14 +512,6 @@
     },
     {
      "count": 5,
-     "path_id": 124036941,
-     "path": "/buildings/heritance-kandalama",
-     "event": false,
-     "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 5,
      "path_id": 121452674,
      "path": "studio/click/price/tier",
      "event": true,
@@ -575,6 +575,14 @@
      "max": 1
     },
     {
+     "count": 5,
+     "path_id": 114404358,
+     "path": "/ideas/cantilever",
+     "event": false,
+     "title": "Cantilever architecture examples: 178 buildings & photos",
+     "max": 1
+    },
+    {
      "count": 4,
      "path_id": 131521213,
      "path": "/buildings/potala-palace",
@@ -589,6 +597,22 @@
      "event": false,
      "title": "Poliedro de Caracas by Thomas C. Howard: photos",
      "max": 4
+    },
+    {
+     "count": 4,
+     "path_id": 129839773,
+     "path": "/buildings/vanna-venturi-house",
+     "event": false,
+     "title": "Vanna Venturi House by Robert Venturi: photos & plans",
+     "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 129608966,
+     "path": "/buildings/beijing-national-aquatics-center",
+     "event": false,
+     "title": "Beijing National Aquatics Center by PTW Architects",
+     "max": 2
     },
     {
      "count": 4,
@@ -781,52 +805,28 @@
      "event": false,
      "title": "Courtyard architecture examples: 325 buildings & photos",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 116042066,
-     "path": "/styles",
-     "event": false,
-     "title": "Styles in architecture \u00b7 Find Great Architecture",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 114582294,
-     "path": "/buildings/humble-administrator-s-garden",
-     "event": false,
-     "title": "Humble Administrator's Garden by Wang Xianchen: photos",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 114404358,
-     "path": "/ideas/cantilever",
-     "event": false,
-     "title": "Cantilever architecture examples: 178 buildings & photos",
-     "max": 1
     }
    ],
-   "total": 2429,
+   "total": 2416,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2416,
+     "count": 2418,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 253,
+     "count": 251,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 168,
+     "count": 169,
      "ref_scheme": "h"
     },
     {
@@ -836,8 +836,8 @@
      "ref_scheme": "g"
     },
     {
-     "id": "www.linkedin.com",
-     "name": "www.linkedin.com",
+     "id": "duckduckgo.com",
+     "name": "duckduckgo.com",
      "count": 33,
      "ref_scheme": "h"
     },
@@ -848,15 +848,15 @@
      "ref_scheme": "c"
     },
     {
-     "id": "duckduckgo.com",
-     "name": "duckduckgo.com",
-     "count": 32,
-     "ref_scheme": "h"
-    },
-    {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
      "count": 24,
+     "ref_scheme": "h"
+    },
+    {
+     "id": "www.linkedin.com",
+     "name": "www.linkedin.com",
+     "count": 23,
      "ref_scheme": "h"
     },
     {
@@ -1035,17 +1035,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3060
+     "count": 3046
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 414
+     "count": 418
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 71
+     "count": 70
     },
     {
      "name": "",
@@ -1059,12 +1059,12 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2639
+     "count": 2632
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 292
+     "count": 297
     },
     {
      "id": "macOS",
@@ -1074,12 +1074,12 @@
     {
      "id": "Android",
      "name": "Android",
-     "count": 228
+     "count": 225
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 99
+     "count": 93
     },
     {
      "name": "",
@@ -1098,17 +1098,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 814
+     "count": 813
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 378
+     "count": 366
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 219
+     "count": 225
     },
     {
      "id": "BR",
@@ -1118,7 +1118,7 @@
     {
      "id": "TR",
      "name": "Turkey",
-     "count": 109
+     "count": 106
     },
     {
      "id": "UZ",
@@ -1143,7 +1143,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 84
+     "count": 85
     },
     {
      "id": "EG",
@@ -1213,12 +1213,12 @@
     {
      "id": "JP",
      "name": "Japan",
-     "count": 40
+     "count": 41
     },
     {
      "id": "IQ",
      "name": "Iraq",
-     "count": 35
+     "count": 36
     },
     {
      "id": "CA",
@@ -1248,7 +1248,7 @@
     {
      "id": "ES",
      "name": "Spain",
-     "count": 21
+     "count": 20
     },
     {
      "id": "MA",
@@ -1301,13 +1301,13 @@
      "count": 12
     },
     {
-     "id": "JO",
-     "name": "Hashemite Kingdom of Jordan",
-     "count": 12
-    },
-    {
      "id": "DZ",
      "name": "Algeria",
+     "count": 11
+    },
+    {
+     "id": "JO",
+     "name": "Hashemite Kingdom of Jordan",
      "count": 11
     },
     {
@@ -1466,11 +1466,6 @@
      "count": 2
     },
     {
-     "id": "LT",
-     "name": "Republic of Lithuania",
-     "count": 2
-    },
-    {
      "id": "MM",
      "name": "Myanmar",
      "count": 2
@@ -1566,6 +1561,11 @@
      "count": 1
     },
     {
+     "id": "LT",
+     "name": "Republic of Lithuania",
+     "count": 1
+    },
+    {
      "id": "LU",
      "name": "Luxembourg",
      "count": 1
@@ -1603,22 +1603,22 @@
     {
      "id": "phone",
      "name": "",
-     "count": 464
+     "count": 466
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 131
+     "count": 130
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2832
+     "count": 2828
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 119
+     "count": 111
     },
     {
      "id": "unknown",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3546
+     "count": 3535
     }
    ],
    "more": false
