@@ -46,3 +46,6 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Indubhai Parekh School of Architecture | Rajkot | library | no verified address 2026-12-04 (only a general address in directory listings); try again later |
 | Department of Architecture and Planning, IIEST Shibpur | Howrah | department or library | 2026-12-04 (head of department, role address from IIEST's Heads of Department list on iiests.ac.in) |
 | School of Architecture (V-SPARC), VIT | Vellore | department or library | no address found 2026-12-04 (director named on vit.ac.in, no email); try again later |
+| Department of Architecture, Andhra University College of Engineering | Visakhapatnam | department or library | 2026-12-07 (head of department, role address from the department's page on andhrauniversity.edu.in) |
+| Department of Architecture and Planning, NIT Kurukshetra | Kurukshetra | department or library | 2026-12-07 (coordinator, institute address from the department's faculty list on nitkkr.ac.in) |
+| Department of Architecture and Planning, TKM College of Engineering | Kollam | department or library | no verified address 2026-12-07 (head of department named on dap.tkmce.ac.in, no address confirmed); try again later |
