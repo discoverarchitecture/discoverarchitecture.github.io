@@ -358,6 +358,7 @@ day,path,count
 2026-11-14,studio/scroll/25,2
 2026-11-14,studio/scroll/50,2
 2026-11-14,studio/scroll/75,2
+2026-11-14,studio/video/ended,1
 2026-11-14,studio/video/play,1
 2026-11-15,/studio,5
 2026-11-15,/studio/guides/architecture-concept-diagram-ideas,2
@@ -404,6 +405,7 @@ day,path,count
 2026-11-16,studio/scroll/75,3
 2026-11-16,studio/typed/home,1
 2026-11-16,studio/typed/q,1
+2026-11-16,studio/video/ended,1
 2026-11-16,studio/video/play,2
 2026-11-17,/studio,7
 2026-11-17,/studio/guides/architecture-concept-diagram-ideas,1
@@ -730,6 +732,7 @@ day,path,count
 2026-12-03,studio/scroll/25,2
 2026-12-03,studio/scroll/50,1
 2026-12-03,studio/scroll/75,1
+2026-12-03,studio/video/ended,1
 2026-12-03,studio/video/play,1
 2026-12-04,/play,4
 2026-12-04,/studio,3
@@ -785,6 +788,7 @@ day,path,count
 2026-12-06,studio/scroll/50,2
 2026-12-06,studio/scroll/75,2
 2026-12-06,studio/typed/q,1
+2026-12-06,studio/video/ended,1
 2026-12-06,studio/video/play,1
 2026-12-07,/studio,3
 2026-12-07,/studio/guides,1
@@ -795,7 +799,8 @@ day,path,count
 2026-12-07,studio/flow/paywall,3
 2026-12-07,studio/screen/home,4
 2026-12-07,studio/scroll/25,1
-2026-12-08,/studio,1
+2026-12-08,/studio,4
+2026-12-08,/studio/guides/architecture-presentation-board-templates,1
 2026-12-08,/studio/guides/how-to-present-architectural-plans-and-sections,1
 2026-12-08,studio/click/home/start,1
 2026-12-08,studio/click/q/button,1
@@ -803,13 +808,16 @@ day,path,count
 2026-12-08,studio/click/q/qnext,1
 2026-12-08,studio/click/upload/add,1
 2026-12-08,studio/files/upload,1
-2026-12-08,studio/flow/paywall,1
+2026-12-08,studio/flow/paywall,5
 2026-12-08,studio/making/review,1
 2026-12-08,studio/readcard/questions,1
-2026-12-08,studio/screen/home,1
+2026-12-08,studio/screen/home,6
 2026-12-08,studio/screen/price,1
 2026-12-08,studio/screen/q,1
 2026-12-08,studio/screen/upload,1
 2026-12-08,studio/scroll/25,1
 2026-12-08,studio/scroll/50,1
 2026-12-08,studio/scroll/75,1
+2026-12-08,studio/typed/home,1
+2026-12-08,studio/video/ended,1
+2026-12-08,studio/video/play,1
