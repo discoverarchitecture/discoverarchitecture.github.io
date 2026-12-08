@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-07T16:03:49+00:00",
+ "fetched_at": "2026-12-08T15:50:43+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-10",
- "end": "2026-12-07",
+ "start": "2026-11-11",
+ "end": "2026-12-08",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 118,
-   "ctr": 0.0424,
-   "position": 53.4
+   "impressions": 115,
+   "ctr": 0.0435,
+   "position": 53.9
   },
   "queries": [
    {
@@ -64,9 +64,9 @@
    {
     "query": "cocoon building tokyo",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 89
+    "position": 85
    },
    {
     "query": "cocoon tower",
@@ -78,9 +78,9 @@
    {
     "query": "cocoon tower tokyo",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 88
+    "position": 82.5
    },
    {
     "query": "design architecture building",
@@ -106,9 +106,9 @@
    {
     "query": "greatbuildings",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 96
+    "position": 96.3
    },
    {
     "query": "mode gakuen cocoon tower",
@@ -159,7 +159,7 @@
     "clicks": 5,
     "impressions": 35,
     "ctr": 0.1429,
-    "position": 46.1
+    "position": 48.8
    },
    {
     "page": "https://findgreatarchitecture.com/architects/toyo-ito/",
@@ -353,9 +353,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 19,
     "ctr": 0,
-    "position": 81.6
+    "position": 80.1
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/montreal-biosphere/",
@@ -528,7 +528,7 @@
    {
     "page": "https://www.findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
     "position": 1
    }
@@ -628,9 +628,9 @@
    {
     "country": "deu",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 4,
     "ctr": 0,
-    "position": 82.3
+    "position": 75.5
    },
    {
     "country": "dom",
@@ -649,9 +649,9 @@
    {
     "country": "gbr",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 74.6
+    "position": 77.4
    },
    {
     "country": "hkg",
@@ -710,13 +710,6 @@
     "position": 84
    },
    {
-    "country": "nld",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
-   },
-   {
     "country": "pak",
     "clicks": 0,
     "impressions": 3,
@@ -736,13 +729,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
-   },
-   {
-    "country": "prt",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
    },
    {
     "country": "rus",
@@ -805,16 +791,16 @@
    {
     "device": "DESKTOP",
     "clicks": 5,
-    "impressions": 71,
-    "ctr": 0.0704,
-    "position": 54.6
+    "impressions": 68,
+    "ctr": 0.0735,
+    "position": 54.2
    },
    {
     "device": "MOBILE",
     "clicks": 0,
     "impressions": 47,
     "ctr": 0,
-    "position": 51.5
+    "position": 53.5
    }
   ],
   "query_pages": [
@@ -878,9 +864,9 @@
     "query": "cocoon building tokyo",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 89
+    "position": 85
    },
    {
     "query": "cocoon tower",
@@ -894,9 +880,9 @@
     "query": "cocoon tower tokyo",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 88
+    "position": 82.5
    },
    {
     "query": "design architecture building",
@@ -926,9 +912,9 @@
     "query": "greatbuildings",
     "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 96
+    "position": 96.3
    },
    {
     "query": "mode gakuen cocoon tower",
