@@ -5,7 +5,7 @@ seo_title: How to Draw an Exploded Axonometric (Architecture)
 description: Draw a clear exploded axonometric: what it explains, which layers, the angle, gaps, line weights and labels, by hand or in Rhino, Revit and SketchUp.
 kicker: Drawings
 published: 2026-12-01
-related: architecture-concept-diagram-ideas, how-to-present-architectural-plans-and-sections, architecture-presentation-fonts-and-colours, how-to-make-an-architecture-model
+related: architecture-concept-diagram-ideas, how-to-present-architectural-plans-and-sections, architecture-presentation-fonts-and-colours, how-to-make-an-architecture-model, how-to-draw-a-section-perspective
 ---
 An exploded axonometric pulls a building apart vertically, layer by layer, so a reader can see how it is put together: ground, floors, structure, envelope, roof. To draw a good one, decide first what it explains, keep it to four to six layers, draw it from one parallel-projection angle with equal or deliberately chosen gaps, and join the layers with thin dashed lines at the corners and columns. Use heavier lines for outlines and lighter ones inside, one accent colour for the layer you are talking about, and labels set neatly to one side.
 
