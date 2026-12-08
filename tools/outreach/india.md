@@ -34,7 +34,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, Aligarh Muslim University | Aligarh | department or library | no verified official address 2026-11-30 (only personal addresses on profiles); try again later |
 | Goa College of Architecture | Panaji | library | no library address 2026-11-30 (conflicting general addresses); try again later |
 | Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | 2026-11-30 (head of department, address from the department's site on cet.ac.in) |
-| School of Planning and Architecture, JNAFAU | Hyderabad | department or library | |
+| School of Planning and Architecture, JNAFAU | Hyderabad | department or library | 2026-12-08 (principal, role address from the SPA page on jnafau.ac.in) |
 | Department of Architecture and Planning, MNIT Jaipur | Jaipur | department or library | 2026-12-01 (head of department, department address from MNIT's list of institute authorities) |
 | Department of Architecture, NIT Hamirpur | Hamirpur | department or library | 2026-12-02 (head of department, department address from nith.ac.in) |
 | Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | no verified address 2026-12-02 (only a 2023 personal address in a senate list and an unofficial directory); try again later |
@@ -49,3 +49,5 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, Andhra University College of Engineering | Visakhapatnam | department or library | 2026-12-07 (head of department, role address from the department's page on andhrauniversity.edu.in) |
 | Department of Architecture and Planning, NIT Kurukshetra | Kurukshetra | department or library | 2026-12-07 (coordinator, institute address from the department's faculty list on nitkkr.ac.in) |
 | Department of Architecture and Planning, TKM College of Engineering | Kollam | department or library | no verified address 2026-12-07 (head of department named on dap.tkmce.ac.in, no address confirmed); try again later |
+| School of Architecture, Ramaiah Institute of Technology | Bengaluru | department or library | 2026-12-08 (head of department, role address from the School of Architecture page on msrit.edu) |
+| Department of Architecture, Government Engineering College Thrissur | Thrissur | department or library | no verified address 2026-12-08 (no official contact found in search); try again later |
