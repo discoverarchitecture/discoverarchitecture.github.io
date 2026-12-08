@@ -5,7 +5,7 @@ seo_title: How to Write an Architecture Project Statement
 description: What an architecture project statement must say, a five-sentence structure, what to cut, a before and after, and board, portfolio and competition versions.
 kicker: Boards
 published: 2026-11-24
-related: how-to-develop-an-architecture-concept, how-to-lay-out-an-a1-architecture-board, how-to-make-an-architecture-portfolio, what-architecture-jurors-look-for
+related: how-to-develop-an-architecture-concept, how-to-lay-out-an-a1-architecture-board, how-to-make-an-architecture-portfolio, what-architecture-jurors-look-for, how-to-read-an-architecture-design-brief
 ---
 An architecture project statement is a short text, usually 100 to 200 words, that tells a stranger what your project is and why it takes the form it does. It should say four things in order: the problem or condition the project answers, the site and programme in one line, the idea, and two or three moves in the building that carry that idea out. Write it in plain, present-tense sentences, cut anything the drawings can't back up, then shorten it for where it will be read: a jury board, a portfolio page or a competition entry.
 

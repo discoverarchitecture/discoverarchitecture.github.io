@@ -9,17 +9,14 @@ near-duplicates).
 
 ## Next
 
-1. **How to draw a section perspective** (search: section perspective architecture). Cut, vanishing point, people,
-   light; when it beats a plain section.
-2. **How to read and respond to a design brief** (search: architecture design brief). Programme, site, constraints,
-   questions to ask the tutor, turning it into a checklist.
-3. **How to choose an architecture thesis topic** (search: architecture thesis topics). A question, a site, a
+1. **How to choose an architecture thesis topic** (search: architecture thesis topics). A question, a site, a
    programme; testing a topic before committing.
-4. **Hand sketching for architecture students: what to practise** (search: architectural sketching). Lines,
+2. **Hand sketching for architecture students: what to practise** (search: architectural sketching). Lines,
    perspective, people, quick site sketches, keeping a sketchbook.
 
 ## Done
 
+- 2026-12-08: How to draw a section perspective (`how-to-draw-a-section-perspective`); How to read and respond to an architecture design brief (`how-to-read-an-architecture-design-brief`).
 - 2026-12-01: How to make an architecture model (`how-to-make-an-architecture-model`); How to draw an exploded axonometric (`how-to-draw-an-exploded-axonometric`).
 - 2026-11-24: How to write an architecture project statement (`how-to-write-an-architecture-project-statement`); Architectural scales explained (`architectural-scales-explained`).
 - 2026-11-17: How to make an architecture portfolio (`how-to-make-an-architecture-portfolio`); How to develop an architecture concept (`how-to-develop-an-architecture-concept`).
