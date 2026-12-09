@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-08T15:50:43+00:00",
+ "fetched_at": "2026-12-09T18:18:52+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-11",
- "end": "2026-12-08",
+ "start": "2026-11-12",
+ "end": "2026-12-09",
  "web": {
   "total": {
-   "clicks": 5,
-   "impressions": 115,
-   "ctr": 0.0435,
-   "position": 53.9
+   "clicks": 6,
+   "impressions": 118,
+   "ctr": 0.0508,
+   "position": 53.6
   },
   "queries": [
    {
@@ -92,9 +92,9 @@
    {
     "query": "gakuen cocoon tower",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 92
+    "position": 85
    },
    {
     "query": "great building design",
@@ -156,10 +156,10 @@
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
-    "clicks": 5,
-    "impressions": 35,
-    "ctr": 0.1429,
-    "position": 48.8
+    "clicks": 6,
+    "impressions": 36,
+    "ctr": 0.1667,
+    "position": 47.5
    },
    {
     "page": "https://findgreatarchitecture.com/architects/toyo-ito/",
@@ -234,9 +234,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/city-hochhaus-leipzig/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 58.3
+    "position": 46.2
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/generali-tower/",
@@ -251,6 +251,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 70
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/groninger-museum/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/guggenheim-bilbao/",
@@ -288,11 +295,11 @@
     "position": 6
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/king-faisal-mosque-sharjah/",
+    "page": "https://findgreatarchitecture.com/buildings/kleinhans-music-hall/",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 8
+    "position": 55
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/kunstmuseum-moritzburg-extension/",
@@ -353,9 +360,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 19,
+    "impressions": 20,
     "ctr": 0,
-    "position": 80.1
+    "position": 80
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/montreal-biosphere/",
@@ -395,9 +402,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/pacific-design-center/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 28.3
+    "position": 1
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/palace-of-westminster/",
@@ -477,6 +484,13 @@
     "position": 34
    },
    {
+    "page": "https://findgreatarchitecture.com/buildings/thorncrown-chapel/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 56
+   },
+   {
     "page": "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/",
     "clicks": 0,
     "impressions": 2,
@@ -549,6 +563,13 @@
     "position": 32.4
    },
    {
+    "country": "deu",
+    "clicks": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 60.6
+   },
+   {
     "country": "tur",
     "clicks": 1,
     "impressions": 2,
@@ -565,9 +586,9 @@
    {
     "country": "arg",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 74.5
+    "position": 68.3
    },
    {
     "country": "aus",
@@ -593,9 +614,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0,
-    "position": 73.9
+    "position": 72
    },
    {
     "country": "brn",
@@ -624,13 +645,6 @@
     "impressions": 3,
     "ctr": 0,
     "position": 71.3
-   },
-   {
-    "country": "deu",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 75.5
    },
    {
     "country": "dom",
@@ -680,6 +694,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 81
+   },
+   {
+    "country": "kor",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    },
    {
     "country": "kwt",
@@ -768,9 +789,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 32,
     "ctr": 0,
-    "position": 34.8
+    "position": 35.8
    },
    {
     "country": "vnm",
@@ -791,16 +812,16 @@
    {
     "device": "DESKTOP",
     "clicks": 5,
-    "impressions": 68,
-    "ctr": 0.0735,
-    "position": 54.2
+    "impressions": 66,
+    "ctr": 0.0758,
+    "position": 55.7
    },
    {
     "device": "MOBILE",
-    "clicks": 0,
-    "impressions": 47,
-    "ctr": 0,
-    "position": 53.5
+    "clicks": 1,
+    "impressions": 52,
+    "ctr": 0.0192,
+    "position": 50.9
    }
   ],
   "query_pages": [
@@ -896,9 +917,9 @@
     "query": "gakuen cocoon tower",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 92
+    "position": 85
    },
    {
     "query": "great building design",
