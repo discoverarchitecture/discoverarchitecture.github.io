@@ -54,3 +54,5 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture and Planning, Netaji Subhas University of Technology (NSUT West Campus) | New Delhi | department or library | 2026-12-09 (head of department, her address from her NSUT profile page on nsut.ac.in) |
 | School of Architecture, KL University (Koneru Lakshmaiah) | Vaddeswaram, Andhra Pradesh | library | 2026-12-09 (central library address from the library brochure on kluniversity.in; the School of Architecture library is one of its branches) |
 | University School of Architecture and Planning, GGSIPU | New Delhi | department or library | no verified address 2026-12-09 (dean named in a 2025 notice; only unofficial general addresses found); try again later |
+| Institute of Architecture and Planning, Nirma University | Ahmedabad | department or library | 2026-12-10 (director, role address from the institute's leadership page on nirmauni.ac.in) |
+| College of Architecture, Bharati Vidyapeeth (Deemed to be University) | Pune | library | 2026-12-10 (principal, college's general-enquiry address from its Contact Us page; no library address published) |
