@@ -8,8 +8,8 @@ Thousands of quick auto-made pages are what caused it, so each new page here is 
 than what ranks today. Bing, ChatGPT search and Copilot pick each page up within minutes (IndexNow); Google is expected
 to take 6–8 weeks to re-judge the site.
 
-A daily routine (`trig_0117MYFMiYgHRSFUvyyCqmas`, 13:23 UTC) wakes the SEO chat to nudge the owner and, once the owner says
-yes, start the next batch. Delete it when the queue is done or the owner says stop.
+**Superseded on 10 Dec 2026 by `DAILY_PAGES.md`**: one page every weekday, published without asking (owner). The old
+nudging routine (`trig_0117MYFMiYgHRSFUvyyCqmas`) stays off.
 
 How each page is made (one batch = one page, or a small set of closely related ones):
 1. Ask the owner before starting the batch.
