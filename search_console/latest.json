@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-09T18:18:52+00:00",
+ "fetched_at": "2026-12-10T20:04:35+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-12",
- "end": "2026-12-09",
+ "start": "2026-11-13",
+ "end": "2026-12-10",
  "web": {
   "total": {
    "clicks": 6,
-   "impressions": 118,
-   "ctr": 0.0508,
-   "position": 53.6
+   "impressions": 126,
+   "ctr": 0.0476,
+   "position": 56.5
   },
   "queries": [
    {
@@ -157,9 +157,9 @@
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 6,
-    "impressions": 36,
-    "ctr": 0.1667,
-    "position": 47.5
+    "impressions": 34,
+    "ctr": 0.1765,
+    "position": 50.2
    },
    {
     "page": "https://findgreatarchitecture.com/architects/toyo-ito/",
@@ -185,9 +185,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/argo-contemporary-art-museum/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 37
+    "position": 50.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/bank-of-america-tower/",
@@ -197,18 +197,11 @@
     "position": 7
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/belarusian-memorial-chapel/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/biswa-bangla-gate/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 74
+    "position": 71
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/brazilian-museum-of-sculpture-mube/",
@@ -216,13 +209,6 @@
     "impressions": 3,
     "ctr": 0,
     "position": 74
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/british-library/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 4
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/church-of-san-giovanni-battista/",
@@ -241,9 +227,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/generali-tower/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 31
+    "position": 79
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/goldsmith-street/",
@@ -260,13 +246,6 @@
     "position": 9
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/guggenheim-bilbao/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 3
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/hopkins-house/",
     "clicks": 0,
     "impressions": 2,
@@ -276,9 +255,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/hotel-humboldt/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 7.3
+    "position": 6
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/house-with-chimaeras/",
@@ -286,13 +265,6 @@
     "impressions": 2,
     "ctr": 0,
     "position": 75
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/kala-academy/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 6
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/kleinhans-music-hall/",
@@ -332,23 +304,16 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/maison-a-bordeaux/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 55
+    "position": 66.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/maisons-jaoul/",
     "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 85
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/maraya/",
-    "clicks": 0,
     "impressions": 2,
     "ctr": 0,
-    "position": 2
+    "position": 74.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/mercedes-benz-museum/",
@@ -365,18 +330,18 @@
     "position": 80
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/montreal-biosphere/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/musee-de-la-romanite/",
     "clicks": 0,
     "impressions": 3,
     "ctr": 0,
     "position": 39
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/national-kaohsiung-center-for-the-arts/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 76
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/national-palace-museum-taipei/",
@@ -407,13 +372,6 @@
     "position": 1
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/palace-of-westminster/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/pearlman-mountain-cabin/",
     "clicks": 0,
     "impressions": 1,
@@ -421,11 +379,11 @@
     "position": 76
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/rialto-towers/",
+    "page": "https://findgreatarchitecture.com/buildings/plato-ostrava/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 9
+    "position": 64
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/rmit-design-hub/",
@@ -437,9 +395,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/rogers-centre/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 38.7
+    "position": 96
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/sacred-heart-cathedral-yokohama/",
@@ -447,6 +405,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 5.7
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/saint-cyr-house-brussels/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 64
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/sappaya-sapasathan/",
@@ -493,9 +458,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 2
+    "position": 11.3
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/tour-de-la-bourse/",
@@ -503,6 +468,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/town-house-kingston-university/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 91
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/universita-luigi-bocconi-building/",
@@ -526,11 +498,11 @@
     "position": 48.5
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/whitechapel-gallery-london/",
+    "page": "https://findgreatarchitecture.com/buildings/wexner-center-for-the-arts/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 1
+    "position": 65.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/zorlu-center/",
@@ -558,9 +530,9 @@
    {
     "country": "ind",
     "clicks": 2,
-    "impressions": 5,
-    "ctr": 0.4,
-    "position": 32.4
+    "impressions": 8,
+    "ctr": 0.25,
+    "position": 46.9
    },
    {
     "country": "deu",
@@ -614,9 +586,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 10,
+    "impressions": 14,
     "ctr": 0,
-    "position": 72
+    "position": 72.1
    },
    {
     "country": "brn",
@@ -648,6 +620,13 @@
    },
    {
     "country": "dom",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 30
+   },
+   {
+    "country": "esp",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
@@ -719,9 +698,9 @@
    {
     "country": "mex",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 38
+    "position": 74
    },
    {
     "country": "mus",
@@ -754,9 +733,9 @@
    {
     "country": "rus",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 96
+    "position": 80
    },
    {
     "country": "sau",
@@ -789,9 +768,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 32,
+    "impressions": 29,
     "ctr": 0,
-    "position": 35.8
+    "position": 39.4
    },
    {
     "country": "vnm",
@@ -801,27 +780,34 @@
     "position": 36
    },
    {
-    "country": "zaf",
+    "country": "xkk",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 62
+    "position": 64
+   },
+   {
+    "country": "zaf",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 67.7
    }
   ],
   "devices": [
    {
     "device": "DESKTOP",
     "clicks": 5,
-    "impressions": 66,
-    "ctr": 0.0758,
-    "position": 55.7
+    "impressions": 62,
+    "ctr": 0.0806,
+    "position": 59.2
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 52,
-    "ctr": 0.0192,
-    "position": 50.9
+    "impressions": 64,
+    "ctr": 0.0156,
+    "position": 53.9
    }
   ],
   "query_pages": [
