@@ -2705,5 +2705,236 @@
    "sll.texas.gov",
    "tdlr.texas.gov"
   ]
+ },
+ {
+  "school": "Newcastle University",
+  "country": "UK",
+  "guide": "Architecture, Planning and Landscape subject guide",
+  "url": "https://libguides.ncl.ac.uk/apl",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture, Planning and Landscape - LibGuides at Newcastle University",
+  "about_architecture": true,
+  "outside_sites": [
+   "tinyurl.com"
+  ],
+  "n_outside": 1,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Glasgow School of Art",
+  "country": "UK",
+  "guide": "Architecture guide",
+  "url": "https://gsa.libguides.com/architecture-guide",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture Subject Guide - Library Services at Glasgow School of Art",
+  "about_architecture": true,
+  "outside_sites": [
+   "canvas.gsa.ac.uk",
+   "degruyter.com",
+   "discovery.gsa.ac.uk",
+   "dkou0skpxpnwz.cloudfront.net",
+   "doabooks.org",
+   "glasgowschoolofart.padlet.org",
+   "gsa.ac.uk",
+   "gsa.planetestream.com",
+   "gsa.rl.talis.com",
+   "gsaarchives.net",
+   "gsasustainability.org.uk",
+   "gsofa.sharepoint.com",
+   "openresearchlibrary.org",
+   "radar.gsa.ac.uk",
+   "research.ebsco.com",
+   "vlebooks.com"
+  ],
+  "n_outside": 16,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Syracuse University",
+  "country": "US",
+  "guide": "Architecture research guide",
+  "url": "https://researchguides.library.syr.edu/Architecture",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture - Research Guides at Syracuse University Libraries",
+  "about_architecture": true,
+  "outside_sites": [
+   "arch2o.com",
+   "archdaily.com",
+   "architectmagazine.com",
+   "architizer.com",
+   "artdaily.com",
+   "dezeen.com",
+   "myemail.constantcontact.com",
+   "rocagallery.com",
+   "syracuse.summon.serialssolutions.com"
+  ],
+  "n_outside": 9,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Cornell University",
+  "country": "US",
+  "guide": "ARCH 1901 guide",
+  "url": "https://guides.library.cornell.edu/arch-1901",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - ARCH 1901: Critical and Global Histories of Architecture - LibGuides at Cornell University",
+  "about_architecture": true,
+  "outside_sites": [
+   "cornell.libwizard.com",
+   "d2jv02qf7xgjwx.cloudfront.net",
+   "raw.githubusercontent.com"
+  ],
+  "n_outside": 3,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "University at Buffalo",
+  "country": "US",
+  "guide": "Architecture research guide",
+  "url": "https://research.lib.buffalo.edu/architecture",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Architecture Resources Overview - Architecture - Research Guides at University at Buffalo",
+  "about_architecture": true,
+  "outside_sites": [
+   "aiabuffalowny.org",
+   "archdaily.com",
+   "archinect.com",
+   "archinform.net",
+   "architizer.com",
+   "buffaloah.com",
+   "buffaloarchitecture.org",
+   "decorativeceilingtiles.net",
+   "designingbuildings.co.uk",
+   "elcroquis.es",
+   "isbe.net",
+   "loc.gov",
+   "owl.purdue.edu",
+   "planetizen.com",
+   "portal.getty.edu",
+   "suny-buffalo.maps.arcgis.com",
+   "sweets.construction.com",
+   "tiktok.com",
+   "urbandesignlab.in",
+   "usmodernist.org"
+  ],
+  "n_outside": 20,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Ball State University",
+  "country": "US",
+  "guide": "Architecture Library guide",
+  "url": "https://bsu.libguides.com/archlib",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture Library - LibGuides at Ball State University",
+  "about_architecture": true,
+  "outside_sites": [
+   "bsu.edu",
+   "lib.bsu.edu"
+  ],
+  "n_outside": 2,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Morgan State University",
+  "country": "US",
+  "guide": "Architecture guide",
+  "url": "https://library.morgan.edu/architecture",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture - LibGuides at Morgan State University",
+  "about_architecture": true,
+  "outside_sites": [
+   "loc.gov"
+  ],
+  "n_outside": 1,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Johns Hopkins University",
+  "country": "US",
+  "guide": "Baltimore: Architecture guide",
+  "url": "https://guides.library.jhu.edu/baltimore/architecture",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Architecture - Baltimore - Guides at Johns Hopkins University",
+  "about_architecture": true,
+  "outside_sites": [
+   "baltimorearchitecture.org",
+   "baltimorebuildings.org",
+   "chap.baltimorecity.gov",
+   "d2jv02qf7xgjwx.cloudfront.net",
+   "mdhs.org",
+   "memory.loc.gov",
+   "nps.gov",
+   "preservationmaryland.org",
+   "use.typekit.net"
+  ],
+  "n_outside": 9,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "Onondaga Community College",
+  "country": "US",
+  "guide": "Architecture guide",
+  "url": "https://sunyocc.libguides.com/architecture_guide",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Home - Architecture - LibGuides at Onondaga Community College",
+  "about_architecture": true,
+  "outside_sites": [
+   "library.sunyocc.edu"
+  ],
+  "n_outside": 1,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "UNSW Sydney",
+  "country": "Australia",
+  "guide": "Built Environment subject guide",
+  "url": "https://subjectguides.library.unsw.edu.au/built-env",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Getting started - Searching in Built environment - Library guides at UNSW Library",
+  "about_architecture": true,
+  "outside_sites": [
+   "libapps-au.s3-ap-southeast-2.amazonaws.com"
+  ],
+  "n_outside": 1,
+  "links_to_us": false,
+  "profile_found": ""
+ },
+ {
+  "school": "University of Sydney",
+  "country": "Australia",
+  "guide": "Architecture, Design and Planning subject page",
+  "url": "https://www.library.sydney.edu.au/browse/architecture-design-and-planning",
+  "why": "queue top-up 11 Dec (rerun)",
+  "checked": "2026-12-11",
+  "page_title": "Architecture, design and planning - Library - The University of Sydney",
+  "about_architecture": true,
+  "outside_sites": [
+   "ses.library.usyd.edu.au",
+   "sydneyuniversitypress.com.au",
+   "unisyd.sharepoint.com"
+  ],
+  "n_outside": 3,
+  "links_to_us": false,
+  "profile_found": ""
  }
 ]
