@@ -10,7 +10,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Planning and Architecture, Delhi | New Delhi | library, or Department of Architecture | 2026-11-16 (head of department) |
 | School of Planning and Architecture, Bhopal | Bhopal | library | 2026-11-16 (library) |
 | School of Planning and Architecture, Vijayawada | Vijayawada | library | 2026-11-18 (library) |
-| Sir J.J. College of Architecture | Mumbai | library | no verified address found 2026-11-20 (only directory listings); try again later |
+| Sir J.J. College of Architecture | Mumbai | library | no verified address found 2026-11-20 or 2026-12-11 (only directory listings, conflicting); try again later |
 | Faculty of Architecture, Manipal (MSAP) | Manipal | library | 2026-11-18 (school office) |
 | IIT Kharagpur, Department of Architecture and Regional Planning | Kharagpur | department or central library | 2026-11-19 (head of department) |
 | IIT Roorkee, Department of Architecture and Planning | Roorkee | department or central library | 2026-12-01 (head of department, department address from the department's contact page on iitr.ac.in) |
@@ -56,3 +56,9 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | University School of Architecture and Planning, GGSIPU | New Delhi | department or library | no verified address 2026-12-09 (dean named in a 2025 notice; only unofficial general addresses found); try again later |
 | Institute of Architecture and Planning, Nirma University | Ahmedabad | department or library | 2026-12-10 (director, role address from the institute's leadership page on nirmauni.ac.in) |
 | College of Architecture, Bharati Vidyapeeth (Deemed to be University) | Pune | library | 2026-12-10 (principal, college's general-enquiry address from its Contact Us page; no library address published) |
+| School of Architecture and Interior Design, SRM Institute of Science and Technology | Kattankulathur, Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| School of Architecture, Anant National University | Ahmedabad | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| Amity School of Architecture and Planning | Noida | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| School of Architecture and Design, Lovely Professional University | Phagwara | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| School of Building and Environment (Architecture), Sathyabama Institute | Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| Marathwada Mitra Mandal's College of Architecture | Pune | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
