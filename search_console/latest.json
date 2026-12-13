@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-12T19:59:50+00:00",
+ "fetched_at": "2026-12-13T19:26:48+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-15",
- "end": "2026-12-12",
+ "start": "2026-11-16",
+ "end": "2026-12-13",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 127,
-   "ctr": 0.0394,
-   "position": 56.0
+   "impressions": 126,
+   "ctr": 0.0397,
+   "position": 55.3
   },
   "queries": [
    {
@@ -22,9 +22,9 @@
    {
     "query": "architecture buildings",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 75
+    "position": 70.5
    },
    {
     "query": "architecture com",
@@ -36,9 +36,9 @@
    {
     "query": "architecture inspiration",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 77
+    "position": 71
    },
    {
     "query": "architecture site",
@@ -99,9 +99,9 @@
    {
     "query": "great building design",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 77.4
+    "position": 75.7
    },
    {
     "query": "greatbuildings",
@@ -150,9 +150,9 @@
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 5,
-    "impressions": 35,
-    "ctr": 0.1429,
-    "position": 52.9
+    "impressions": 34,
+    "ctr": 0.1471,
+    "position": 51.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/aore-nagaoka/",
@@ -185,9 +185,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/biswa-bangla-gate/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 71
+    "position": 63.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/brazilian-museum-of-sculpture-mube/",
@@ -213,9 +213,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/city-hochhaus-leipzig/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0,
-    "position": 46.2
+    "position": 35.7
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/goldsmith-street/",
@@ -537,9 +537,9 @@
    {
     "country": "aus",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0,
-    "position": 76.1
+    "position": 75.2
    },
    {
     "country": "aze",
@@ -565,9 +565,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0,
-    "position": 70.8
+    "position": 68.6
    },
    {
     "country": "brn",
@@ -682,13 +682,6 @@
     "position": 74
    },
    {
-    "country": "mus",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 84
-   },
-   {
     "country": "pak",
     "clicks": 0,
     "impressions": 3,
@@ -747,9 +740,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 28,
+    "impressions": 26,
     "ctr": 0,
-    "position": 38.6
+    "position": 35.4
    },
    {
     "country": "vnm",
@@ -777,16 +770,16 @@
    {
     "device": "DESKTOP",
     "clicks": 4,
-    "impressions": 61,
-    "ctr": 0.0656,
-    "position": 57.7
+    "impressions": 59,
+    "ctr": 0.0678,
+    "position": 56.6
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 66,
-    "ctr": 0.0152,
-    "position": 54.4
+    "impressions": 67,
+    "ctr": 0.0149,
+    "position": 54.2
    }
   ],
   "query_pages": [
@@ -802,9 +795,9 @@
     "query": "architecture buildings",
     "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 75
+    "position": 70.5
    },
    {
     "query": "architecture com",
@@ -818,9 +811,9 @@
     "query": "architecture inspiration",
     "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 77
+    "position": 71
    },
    {
     "query": "architecture site",
@@ -890,9 +883,9 @@
     "query": "great building design",
     "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 77.4
+    "position": 75.7
    },
    {
     "query": "greatbuildings",
