@@ -1,0 +1,100 @@
+{
+  "slug": "best-architecture-documentaries",
+  "kind": "films",
+  "title": "The best architecture documentaries",
+  "seo_title": "Best Architecture Documentaries for Students: 27 to Watch",
+  "description": "27 architecture documentaries for students, chosen by an architect: architects' lives, single buildings, cities and housing, with where to stream some free.",
+  "kicker": "Watch list · Documentaries",
+  "author": "Akshat",
+  "author_note": "Architect, trained at CEPT University, Ahmedabad",
+  "published": "2026-12-14",
+  "answer": "Start with four: My Architect (2003), Nathaniel Kahn's film about his father, Louis Kahn; Sketches of Frank Gehry (2005) by Sydney Pollack; Eames: The Architect and the Painter (2011); and Urbanized (2011), Gary Hustwit's film on how cities are designed. Three are about how an architect thinks and works, and one is about the city around the buildings. Several on this list are free to stream through library apps in some countries; each film says where.",
+  "how": "Chosen from the documentaries on the site's film shelf for what they show a student: an architect at work, a building from idea to ruin or rescue, or the city around it. Each line on a film is quoted or summarised from its sources on Wikipedia and Wikidata. Posters come from TMDB, and streaming from TMDB and JustWatch on the date shown.",
+  "sections": [
+    {
+      "h": "Start here: four films every student should see",
+      "p": "If you watch only four, watch these. Each one changes how you look at a building or a street.",
+      "books": [
+        "my-architect",
+        "sketches-of-frank-gehry",
+        "eames-the-architect-and-the-painter",
+        "urbanized"
+      ]
+    },
+    {
+      "h": "Architects at work: lives and practices",
+      "p": "For the week you're asked to study an architect: how they drew, argued, built and failed.",
+      "books": [
+        "aalto",
+        "frank-lloyd-wright",
+        "infinite-space-the-architecture-of-john-lautner",
+        "the-proposal",
+        "from-inside-out-the-architecture-of-peter-zumthor",
+        "big-time",
+        "antonio-gaudi",
+        "spaces-the-architecture-of-paul-rudolph",
+        "didi-contractor-marrying-the-earth-to-the-building"
+      ]
+    },
+    {
+      "h": "One building, start to finish",
+      "p": "A single building followed closely. Good companions to a precedent study.",
+      "books": [
+        "louis-kahn-s-tiger-city",
+        "unfinished-spaces",
+        "sagrada-el-misteri-de-la-creacio",
+        "moriyama-san",
+        "house-after-five-years-of-living"
+      ]
+    },
+    {
+      "h": "Cities, housing and public space",
+      "p": "For urban design studios and anyone who wants to know why some places work for people and others don't.",
+      "books": [
+        "the-human-scale",
+        "citizen-jane-battle-for-the-city",
+        "the-social-life-of-small-urban-spaces",
+        "the-pruitt-igoe-myth",
+        "a-city-at-chandigarh",
+        "berlin-babylon"
+      ]
+    },
+    {
+      "h": "Other ways of seeing",
+      "p": "A photographer whose pictures shaped how modern houses were seen, a filmmaker who lets the buildings speak without commentary, and an architect who invented his own way of building.",
+      "books": [
+        "visual-acoustics-the-modernism-of-julius-shulman",
+        "loos-ornamental",
+        "garbage-warrior"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where can I watch architecture documentaries for free?",
+      "a": "Several films on this list are free to stream in some countries through library apps such as Kanopy and Hoopla, or free services with ads such as Tubi and Plex. Each film above says where it was free and on what date that was checked; open the film's page for the current list of services in your country."
+    },
+    {
+      "q": "Which architecture documentary should a first-year student watch first?",
+      "a": "My Architect. Nathaniel Kahn traces the career of his father, Louis Kahn, and the family he left behind, through buildings such as the Salk Institute and the parliament in Dhaka. It is a good first lesson in looking at a building through the lives around it, which is what first-year studio asks of you."
+    },
+    {
+      "q": "Can I use a documentary in a precedent study?",
+      "a": "Yes, as a starting point. A film shows how a building is used, lit and lived in, which drawings can't. Note the scenes that show the plan, structure or light, then check every fact against drawings and written sources before it goes on your board. Our precedent study guide walks through the whole process."
+    }
+  ],
+  "related": [
+    {
+      "text": "How to do a precedent study",
+      "href": "guides/precedent-study/"
+    },
+    {
+      "text": "The best architecture books for students",
+      "href": "books/best-architecture-books-for-students/"
+    },
+    {
+      "text": "All documentaries",
+      "href": "documentaries/"
+    }
+  ]
+}
