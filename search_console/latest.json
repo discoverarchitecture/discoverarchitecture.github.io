@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-13T19:26:48+00:00",
+ "fetched_at": "2026-12-14T21:28:31+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-16",
- "end": "2026-12-13",
+ "start": "2026-11-17",
+ "end": "2026-12-14",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 126,
-   "ctr": 0.0397,
-   "position": 55.3
+   "impressions": 122,
+   "ctr": 0.041,
+   "position": 56.1
   },
   "queries": [
    {
@@ -25,13 +25,6 @@
     "impressions": 2,
     "ctr": 0,
     "position": 70.5
-   },
-   {
-    "query": "architecture com",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 84
    },
    {
     "query": "architecture inspiration",
@@ -150,9 +143,9 @@
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 5,
-    "impressions": 34,
-    "ctr": 0.1471,
-    "position": 51.5
+    "impressions": 33,
+    "ctr": 0.1515,
+    "position": 50.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/aore-nagaoka/",
@@ -416,16 +409,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/siedlung-halen/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 21.3
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/suzhou-museum/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 34
+    "position": 31
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/thorncrown-chapel/",
@@ -482,13 +468,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 63
-   },
-   {
-    "page": "https://www.findgreatarchitecture.com/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
    }
   ],
   "countries": [
@@ -579,9 +558,9 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 6,
     "ctr": 0,
-    "position": 71.9
+    "position": 69.8
    },
    {
     "country": "chn",
@@ -631,13 +610,6 @@
     "impressions": 7,
     "ctr": 0,
     "position": 75.1
-   },
-   {
-    "country": "hkg",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 34
    },
    {
     "country": "idn",
@@ -740,9 +712,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 26,
+    "impressions": 24,
     "ctr": 0,
-    "position": 35.4
+    "position": 38.2
    },
    {
     "country": "vnm",
@@ -770,16 +742,16 @@
    {
     "device": "DESKTOP",
     "clicks": 4,
-    "impressions": 59,
-    "ctr": 0.0678,
-    "position": 56.6
+    "impressions": 56,
+    "ctr": 0.0714,
+    "position": 57.5
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 67,
-    "ctr": 0.0149,
-    "position": 54.2
+    "impressions": 66,
+    "ctr": 0.0152,
+    "position": 55.0
    }
   ],
   "query_pages": [
@@ -798,14 +770,6 @@
     "impressions": 2,
     "ctr": 0,
     "position": 70.5
-   },
-   {
-    "query": "architecture com",
-    "page": "https://findgreatarchitecture.com/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 84
    },
    {
     "query": "architecture inspiration",
