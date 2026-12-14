@@ -40,7 +40,7 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
 | # | Page | Address | Status |
 |---|---|---|---|
 | 1 | The best architecture books for students | /books/best-architecture-books-for-students/ | Done 1 Dec 2026 |
-| 2 | The best architecture documentaries | /documentaries/best-architecture-documentaries/ | |
+| 2 | The best architecture documentaries | /documentaries/best-architecture-documentaries/ | Done 14 Dec 2026 |
 | 3 | Books on Le Corbusier | /books/le-corbusier/ | |
 | 4 | Books on Louis Kahn | /books/louis-kahn/ | |
 | 5 | Books on Zaha Hadid | /books/zaha-hadid/ | |

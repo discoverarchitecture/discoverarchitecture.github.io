@@ -231,6 +231,16 @@ def slugify(s):
     return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', s.lower())).strip('-')
 
 
+def lists_line(bp, up):
+    """Links to the hand-picked documentary lists (tools/lists/*.json with kind films), above the genres."""
+    import list_pages
+    gs = [g for g in list_pages.load() if g.get('kind') == 'films']
+    if not gs:
+        return ''
+    return ('<p class="fp-lede">Where to start: ' + ' · '.join(f'<a href="{up}{FOLDER}/{bp.e(g["slug"])}/">{bp.e(g["title"])}</a>' for g in gs)
+            + '</p>\n')
+
+
 def index_page(bp, all_films):
     e, up = bp.e, '../'
     url = f'{bp.BASE}{FOLDER}/'
@@ -254,6 +264,7 @@ def index_page(bp, all_films):
             '<header class="fp-head"><h1>Architecture documentaries</h1>'
             '<p class="fp-lede">Films about architects, buildings and cities. Each one says what it is about, where to look for it, '
             'and which buildings on the wall it shows.</p></header>\n'
+            + lists_line(bp, up)
             + '\n'.join(out) + '\n'
             + bp.DOCK.replace('{up}', up)
             + f'<footer class="foot" data-nosnippet><p>Facts about each film come from Wikipedia and Wikidata, quoted and linked on its page.</p>'
@@ -281,6 +292,8 @@ def build(bp, items):
         (d / 'index.html').write_text(bp.outward(page(bp, f, all_films, by_id, by_arch)))
         keep.add(f['slug'])
     (out / 'index.html').write_text(bp.outward(index_page(bp, all_films)))
+    import list_pages  # documentary lists (tools/lists/*.json, kind films) live here too and are written by list_pages
+    keep |= list_pages.film_slugs()
     for d in out.iterdir():
         if d.is_dir() and d.name not in keep:
             for x in d.iterdir():

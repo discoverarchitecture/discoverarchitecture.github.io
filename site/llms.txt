@@ -61,6 +61,10 @@ Practical guides for architecture students, written by an architect (CEPT Univer
   forty books chosen by an architect and grouped by when a student needs them (first year, seeing space, precedent and
   case studies, drawing, studio reference, theory, cities, history, construction and climate, free classics), each with
   a one-line reason. Start with Ching's Architecture: Form, Space, and Order.
+- [The best architecture documentaries](https://findgreatarchitecture.com/documentaries/best-architecture-documentaries/):
+  27 documentaries chosen by an architect and grouped by use (four to start with, architects at work, single buildings,
+  cities and housing, other ways of seeing), each with its director, year, a sourced one-line summary and, where checked,
+  the countries where it is free to stream.
 
 ## Browse buildings
 
