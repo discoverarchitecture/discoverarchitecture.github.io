@@ -1,8 +1,9 @@
 # SEO pages, every weekday (owner, 10 Dec 2026)
 
 The owner asked for the SEO pages to be worked on automatically, **one new page every weekday, published without
-asking** (like the weekly Studio guides), with a short note in the SEO strategy chat each time. A routine starts a fresh
-session each weekday and follows this file. The weekly Studio guides (`tools/studio_guides/WEEKLY.md`, Tuesdays) are
+asking** (like the weekly Studio guides), with a short note in the SEO strategy chat each time. A routine (`trig_01LaT6CfdKPBvDwUmPvUcMUT`, 11:13 UTC
+weekdays) wakes the SEO strategy chat each weekday and it follows this file (moved there on 15 Dec 2026: the
+fresh-session runs had no access to the repository). The weekly Studio guides (`tools/studio_guides/WEEKLY.md`, Tuesdays) are
 separate and keep running.
 
 Google cut most of the site on 25 Oct 2026 for thin, auto-made pages, so speed never beats quality: **a day with no page
@@ -28,7 +29,7 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
    loads, no script errors. Read it once as a student would and cut what doesn't help.
 4. **Publish:** a branch `claude/seo-page-<slug>`, a pull request, merge it, wait for the "Deploy site" run to succeed.
    Mark the row Done with the date.
-5. **Tell the owner** in the SEO strategy chat (`send_message` to `session_0131j5kbWDUXPyX4pLtzPq5G`):
+5. **Tell the owner** in the SEO strategy chat:
    "Published: [title](live link): one line on what it gives students." If nothing was published, one line saying why.
 6. **Keep the queue full:** when fewer than three rows are open, add new ones from Search Console queries
    (`search_console/latest.json` on `analytics-data`), the wall's found-nothing searches (`events.csv`, `search/none/…`)
