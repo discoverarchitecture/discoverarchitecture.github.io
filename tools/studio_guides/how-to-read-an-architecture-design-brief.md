@@ -5,7 +5,7 @@ seo_title: How to Read and Respond to an Architecture Design Brief
 description: Read a studio design brief properly: what it asks, what it leaves open, how to turn it into a checklist and areas table, and what to ask your tutor.
 kicker: Drawings
 published: 2026-12-08
-related: how-to-develop-an-architecture-concept, how-to-present-site-analysis, what-architecture-jurors-look-for, how-to-write-an-architecture-project-statement
+related: how-to-develop-an-architecture-concept, how-to-present-site-analysis, what-architecture-jurors-look-for, how-to-write-an-architecture-project-statement, how-to-choose-an-architecture-thesis-topic
 ---
 A design brief tells you what to design, where, for whom and what to hand in. Read it three times: once for the whole picture, once with a pen to mark every requirement, and once for what it leaves open. Then turn it into three working documents: a checklist of deliverables and dates, an areas table for the programme, and a short list of questions for your tutor. A good response meets every requirement, and then answers the question underneath the brief in your own way.
 

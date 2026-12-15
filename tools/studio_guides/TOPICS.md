@@ -9,13 +9,20 @@ near-duplicates).
 
 ## Next
 
-1. **How to choose an architecture thesis topic** (search: architecture thesis topics). A question, a site, a
-   programme; testing a topic before committing.
-2. **Hand sketching for architecture students: what to practise** (search: architectural sketching). Lines,
-   perspective, people, quick site sketches, keeping a sketchbook.
+Added 15 Dec 2026 (Search Console still shows almost no guide searches, so these come from what students ask in studio):
+
+1. **How to make an architecture process book** (search: architecture process book, design process portfolio). What
+   to keep from week one, how to order it, what juries and portfolio readers look for in process.
+2. **How to get the most from a desk crit** (search: architecture desk crit, design tutorial). What to bring, how to
+   ask, taking notes, acting on feedback between crits.
+3. **How to write an architecture CV for an internship** (search: architecture CV, architecture resume). One page,
+   software and skills honestly, linking the portfolio; US resume and UK CV differences.
+4. **How to manage time in architecture school without all-nighters** (search: architecture student all nighter, time
+   management architecture school). Working backwards from a jury, weekly rhythm, what to cut when time runs out.
 
 ## Done
 
+- 2026-12-15: How to choose an architecture thesis topic (`how-to-choose-an-architecture-thesis-topic`); Hand sketching for architecture students (`hand-sketching-for-architecture-students`).
 - 2026-12-08: How to draw a section perspective (`how-to-draw-a-section-perspective`); How to read and respond to an architecture design brief (`how-to-read-an-architecture-design-brief`).
 - 2026-12-01: How to make an architecture model (`how-to-make-an-architecture-model`); How to draw an exploded axonometric (`how-to-draw-an-exploded-axonometric`).
 - 2026-11-24: How to write an architecture project statement (`how-to-write-an-architecture-project-statement`); Architectural scales explained (`architectural-scales-explained`).

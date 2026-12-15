@@ -5,7 +5,7 @@ seo_title: How to Draw a Section Perspective (Architecture)
 description: Draw a section perspective step by step: where to cut, where to put the vanishing point, how to show depth, people and light, by hand or from a 3D model.
 kicker: Drawings
 published: 2026-12-08
-related: how-to-present-architectural-plans-and-sections, how-to-draw-an-exploded-axonometric, architectural-scales-explained, how-to-present-site-analysis
+related: how-to-present-architectural-plans-and-sections, how-to-draw-an-exploded-axonometric, architectural-scales-explained, how-to-present-site-analysis, hand-sketching-for-architecture-students
 ---
 A section perspective is a building section with a one-point perspective behind it: the cut is drawn flat and to scale, and the rooms beyond it recede towards a single vanishing point. To draw one, cut through the most important spaces, place the vanishing point at eye height inside the room you most want to show, draw lines from every corner of the cut to that point, then fill the depth with the walls, openings, people and light that explain how the space is used. It shows the structure and the experience of a building in one drawing, which is why it so often becomes the hero image of a board.
 
