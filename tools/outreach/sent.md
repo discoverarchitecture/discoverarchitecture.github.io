@@ -94,15 +94,15 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 84 | Department of Architecture and Planning, MANIT Bhopal (India) | Head of department (department address from manit.ac.in's contact page) | 2026-11-27 | 2026-11-27 | 28 Nov: head of department replied "Thanks a lot for sharing" (no reply needed; no follow-up) |
 | 85 | Department of Architecture, NIT Raipur (India) | Head of department (department address from an NIT Raipur notice on nitrr.ac.in) | 2026-11-27 | 2026-11-27 | none by 11 Dec; followed up 2026-12-11 |
 | 86 | Department of Architecture and Planning, BIT Mesra (India) | Head of department (department address from bitmesra.ac.in's department page and phone directory) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14 |
-| 87 | Department of Architecture, College of Engineering Trivandrum (India) | Head of department (department address from the department's own site on cet.ac.in) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14 |
+| 87 | Department of Architecture, College of Engineering Trivandrum (India) | Head of department (department address from the department's own site on cet.ac.in) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14; 15 Dec: head of department (Dr Manju G Nair) replied she will forward it to the department's students; short thank-you drafted in Gmail for the owner to send (REPLIES.md) |
 | 88 | Mississippi State University | Interior Design research guide (architecture library address) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14 |
 | 89 | Florida State University | Interior Design Guide for Canvas (guide address) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14 |
-| 90 | Pasadena City College | Architecture Research Guide (general library address) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14 |
-| 91 | Department of Architecture and Planning, IIT Roorkee (India) | Head of department (department address from the department's contact page on iitr.ac.in) | 2026-12-01 | 2026-12-01 | |
-| 92 | Department of Architecture and Planning, MNIT Jaipur (India) | Head of department (department address from MNIT's list of institute authorities on mnit.ac.in) | 2026-12-01 | 2026-12-01 | |
-| 93 | University of Akron | Architectural History Resources in Archives and Special Collections guide (named librarian) | 2026-12-01 | 2026-12-01 | |
-| 94 | Technological University Dublin | Architecture guide (named librarian) | 2026-12-01 | 2026-12-01 | |
-| 95 | University of York | Architecture subject guide · Resources · Websites (general library address) | 2026-12-01 | 2026-12-01 | |
+| 90 | Pasadena City College | Architecture Research Guide (general library address) | 2026-11-30 | 2026-11-30 | none by 14 Dec; followed up 2026-12-14; auto-reply to the follow-up 14 Dec: library closed for winter break until 2027-01-04 |
+| 91 | Department of Architecture and Planning, IIT Roorkee (India) | Head of department (department address from the department's contact page on iitr.ac.in) | 2026-12-01 | 2026-12-01 | none by 15 Dec; followed up 2026-12-15 |
+| 92 | Department of Architecture and Planning, MNIT Jaipur (India) | Head of department (department address from MNIT's list of institute authorities on mnit.ac.in) | 2026-12-01 | 2026-12-01 | none by 15 Dec; followed up 2026-12-15 |
+| 93 | University of Akron | Architectural History Resources in Archives and Special Collections guide (named librarian) | 2026-12-01 | 2026-12-01 | none by 15 Dec; followed up 2026-12-15 |
+| 94 | Technological University Dublin | Architecture guide (named librarian) | 2026-12-01 | 2026-12-01 | none by 15 Dec; followed up 2026-12-15 |
+| 95 | University of York | Architecture subject guide · Resources · Websites (general library address) | 2026-12-01 | 2026-12-01 | none by 15 Dec; followed up 2026-12-15 |
 | 96 | Department of Architecture, NIT Hamirpur (India) | Head of department (department address from nith.ac.in's department and administration pages) | 2026-12-02 | 2026-12-02 | |
 | 97 | Department of Architecture, Planning and Design, IIT (BHU) Varanasi (India) | Head of department (department address from the department's HoD page and IIT BHU's RTI list on iitbhu.ac.in) | 2026-12-02 | 2026-12-02 | |
 | 98 | Staffordshire University | Subject Guide for Architecture (named librarian) | 2026-12-02 | 2026-12-02 | |
@@ -141,11 +141,16 @@ addresses here (the repository is public). Send about five a day; one short foll
 | 131 | Cal Poly Pomona | Architecture guide (named librarian) | 2026-12-11 | 2026-12-11 | |
 | 132 | University of Dundee | Architecture Subject Guide (general library address) | 2026-12-11 | 2026-12-11 | auto-reply (general mailbox, replies within 3 working days) 11 Dec |
 | 133 | Norwich University | Architecture guide · Images (general library address) | 2026-12-11 | 2026-12-11 | |
-| 134 | School of Architecture, CHRIST (Deemed to be University), Bengaluru (India) | Head of the school (school address from the School of Architecture page on christuniversity.in) | 2026-12-14 | 2026-12-14 | |
+| 134 | School of Architecture, CHRIST (Deemed to be University), Bengaluru (India) | Head of the school (school address from the School of Architecture page on christuniversity.in) | 2026-12-14 | 2026-12-14 | bounced 14 Dec: school address does not exist (no follow-up; find another address later) |
 | 135 | Department of Planning and Architecture, Mizoram University, Aizawl (India) | School office of the School of Fine Arts, Architecture and Fashion Technology (office address from the school's page on mzu.edu.in) | 2026-12-14 | 2026-12-14 | |
 | 136 | Syracuse University | Architecture research guide · Online Architecture Resources (named librarian) | 2026-12-14 | 2026-12-14 | |
 | 137 | University at Buffalo | Architecture research guide · Images/plans · Websites/blogs (named librarian) | 2026-12-14 | 2026-12-14 | |
 | 138 | Ball State University | Architecture Library guide (named librarian) | 2026-12-14 | 2026-12-14 | |
+| 139 | Onondaga Community College | Architecture guide (named librarian) | 2026-12-15 | 2026-12-15 | |
+| 140 | Glasgow School of Art | Architecture Subject Guide (staff address on the guide, no name given) | 2026-12-15 | 2026-12-15 | |
+| 141 | Newcastle University | Architecture, Planning and Landscape guide (general library help address) | 2026-12-15 | 2026-12-15 | |
+| 142 | School of Architecture and Landscape Design, Shri Mata Vaishno Devi University, Katra (India) | Head of the school (his address from his employee profile on smvdu.ac.in) | 2026-12-15 | 2026-12-15 | |
+| 143 | Department of Architecture, North-Eastern Hill University, Shillong (India) | Dean, School of Technology (role address from the School of Technology page on nehu.ac.in; asked to pass it on to the department) | 2026-12-15 | 2026-12-15 | |
 
 Follow-ups for 1–5 sent 16 Nov (no more emails to them). Skipped on 16 Nov: UCLA (only the guide software's admin address; no architecture librarian found), MIT (no address found; the architecture librarian has a profile but no public email). Queue positions 0–3 are done. 18 Nov: positions 4–9 read; Boston Architectural College and SCI-Arc have no address (skipped), Academy of Art University (general address) left for a later day; positions 0–9 done. 19 Nov: positions 10–15 read; Cincinnati, Roger Williams, Miami and College of DuPage have no address (skipped); queue positions 0–15 done. Tue 17 Nov's run arrived a day late and was skipped. Manitoba: out of office 9–16 Nov (auto-reply to the 16 Nov reminder).
 
