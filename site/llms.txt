@@ -54,6 +54,8 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [How to draw an exploded axonometric, by hand or in Rhino, Revit and SketchUp](https://findgreatarchitecture.com/studio/guides/how-to-draw-an-exploded-axonometric/): Draw a clear exploded axonometric: what it explains, which layers, the angle, gaps, line weights and labels, by hand or in Rhino, Revit and SketchUp.
 - [How to draw a section perspective: the cut, the vanishing point, people and light](https://findgreatarchitecture.com/studio/guides/how-to-draw-a-section-perspective/): Draw a section perspective step by step: where to cut, where to put the vanishing point, how to show depth, people and light, by hand or from a 3D model.
 - [How to read and respond to an architecture design brief](https://findgreatarchitecture.com/studio/guides/how-to-read-an-architecture-design-brief/): Read a studio design brief properly: what it asks, what it leaves open, how to turn it into a checklist and areas table, and what to ask your tutor.
+- [How to choose an architecture thesis topic: a question, a site and a programme](https://findgreatarchitecture.com/studio/guides/how-to-choose-an-architecture-thesis-topic/): Choose an architecture thesis topic you can design: a question, a real site and a programme, tested before you commit, and a one-page proposal.
+- [Hand sketching for architecture students: what to practise and how](https://findgreatarchitecture.com/studio/guides/hand-sketching-for-architecture-students/): What architecture students should practise in sketching: lines, proportion, perspective, people, light, quick site sketches and a daily sketchbook.
 
 ## Reading lists
 
