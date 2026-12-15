@@ -1,0 +1,110 @@
+{
+  "slug": "le-corbusier",
+  "kind": "books",
+  "title": "Books on Le Corbusier: what to read, and for what",
+  "seo_title": "Le Corbusier Books: 25 to Read, Chosen by an Architect",
+  "description": "25 books on Le Corbusier for architecture students: his own manifestos, the best introductions to his work, and books for a precedent study.",
+  "kicker": "Reading list · Books",
+  "author": "Akshat",
+  "author_note": "Architect, trained at CEPT University, Ahmedabad",
+  "published": "2026-12-15",
+  "answer": "Start with his own Towards a New Architecture (1923): short, mostly pictures, and full of the lines people still quote. Then read one book on the whole career: Jean-Louis Cohen's short Le Corbusier, or William Curtis's Le Corbusier: Ideas and Forms for more depth. For a precedent study, open the Œuvre complète for his own drawings, and Tim Benton's The Villas of Le Corbusier for the Paris houses.",
+  "how": "Chosen by an architect from the Le Corbusier books on the site's shelf, grouped by what you'll need them for: his ideas in his own words, the whole career, or one building studied closely.",
+  "sections": [
+    {
+      "h": "In his own words",
+      "p": "Le Corbusier wrote as much as he built. These are the short books where he argues for the new architecture himself.",
+      "books": [
+        "towards-a-new-architecture",
+        "le-corbusier-talks-with-students",
+        "the-decorative-art-of-today",
+        "the-modulor",
+        "une-petite-maison"
+      ]
+    },
+    {
+      "h": "The whole career in one book",
+      "p": "Pick one. Each follows him from La Chaux-de-Fonds to Chandigarh and explains why the work changed.",
+      "books": [
+        "le-corbusier-cohen",
+        "le-corbusier",
+        "le-corbusier-ideas-and-forms",
+        "le-corbusier-a-life"
+      ]
+    },
+    {
+      "h": "For a precedent study",
+      "p": "For the week you're given one of his buildings: where to find the drawings, and books that take single buildings apart.",
+      "books": [
+        "le-corbusier-uvre-complete",
+        "le-corbusier-an-analysis-of-form",
+        "the-villas-of-le-corbusier-19201930",
+        "the-mathematics-of-the-ideal-villa",
+        "unite-d-habitation-marseilles",
+        "the-chapel-at-ronchamp",
+        "sacred-concrete-the-churches-of-le-corbusier",
+        "chandigarh-s-le-corbusier-the-struggle-for-modernity-in-post",
+        "le-corbusier-in-detail",
+        "the-le-corbusier-guide"
+      ]
+    },
+    {
+      "h": "Sketchbooks and travels",
+      "p": "How he learned to look: drawing what he saw, from his first long journey to the end of his life.",
+      "books": [
+        "journey-to-the-east",
+        "le-corbusier-sketchbooks"
+      ]
+    },
+    {
+      "h": "Cities",
+      "p": "His plans for whole cities, and a book that sets them beside the other great ideal cities of the century.",
+      "books": [
+        "the-radiant-city",
+        "urban-utopias-in-the-twentieth-century-ebenezer-howard-frank"
+      ]
+    },
+    {
+      "h": "Reading him critically",
+      "p": "Two books that look at him from outside: how photographs and magazines made his name, and what happened when people lived in his houses.",
+      "books": [
+        "privacy-and-publicity-modern-architecture-as-mass-media",
+        "lived-in-architecture-le-corbusier-s-pessac-revisited"
+      ]
+    }
+  ],
+  "notes": {
+    "towards-a-new-architecture": "His 1923 manifesto, collected from essays in his magazine L'Esprit Nouveau: ships, aeroplanes and grain silos, and the house as a machine for living in. Read it first.",
+    "the-mathematics-of-the-ideal-villa": "In the title essay Colin Rowe sets Le Corbusier's Villa Stein at Garches beside Palladio's Villa Malcontenta. A model for comparing two plans in a precedent study."
+  },
+  "faq": [
+    {
+      "q": "Which Le Corbusier book should I read first?",
+      "a": "His own Towards a New Architecture. It is short and mostly pictures, and it sets out the ideas his houses of the 1920s put into practice. Read Jean-Louis Cohen's short Le Corbusier beside it to see where those ideas led."
+    },
+    {
+      "q": "Which book has drawings for a case study of a Le Corbusier building?",
+      "a": "The Œuvre complète, eight volumes laid out with Le Corbusier himself, has his own plans, sections and sketches for most of his projects. Geoffrey Baker's Le Corbusier: An Analysis of Form redraws the buildings as analytical diagrams, which is close to what a precedent study asks of you."
+    },
+    {
+      "q": "What are Le Corbusier's five points of architecture?",
+      "a": "Pilotis, the free plan, the free façade, the long horizontal window and the roof garden, set out in 1926–27. The Villa Savoye shows all five. They came after Towards a New Architecture, so see them built in Tim Benton's The Villas of Le Corbusier and the first volume of the Œuvre complète."
+    }
+  ],
+  "related": [
+    {"text": "Le Corbusier's buildings", "href": "architects/le-corbusier/"},
+    {"text": "Villa Savoye", "href": "buildings/villa-savoye/"},
+    {"text": "Modernism", "href": "styles/modernism/"},
+    {"text": "How to do a precedent study", "href": "guides/precedent-study/"},
+    {"text": "The best architecture books for students", "href": "books/best-architecture-books-for-students/"}
+  ],
+  "hide_cover": [
+    "le-corbusier",
+    "the-chapel-at-ronchamp",
+    "unite-d-habitation-marseilles",
+    "le-corbusier-in-detail",
+    "le-corbusier-sketchbooks",
+    "the-radiant-city"
+  ],
+  "hide_cover_why": "Checked by eye on 15 Dec 2026: these shelf covers show a title page, a photo of the book on a table, a plain cloth cover with no title, or a French edition. Shown as plain title cards until the shelf has the right cover."
+}
