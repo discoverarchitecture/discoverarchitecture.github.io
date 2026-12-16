@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-16T05:50:57+00:00",
+ "fetched_at": "2026-12-16T17:00:42+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 6950,
+ "visits_30d": 6994,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 963,
+     "count": 967,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 122,
+     "count": 127,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 3
     },
     {
-     "count": 120,
+     "count": 125,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 110,
+     "count": 115,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -175,6 +175,14 @@
      "max": 1
     },
     {
+     "count": 17,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
+     "max": 2
+    },
+    {
      "count": 16,
      "path_id": 121730660,
      "path": "studio/click/q/chip",
@@ -189,14 +197,6 @@
      "event": true,
      "title": "Studio \u00b7 typed \u00b7 q",
      "max": 1
-    },
-    {
-     "count": 16,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
     },
     {
      "count": 15,
@@ -220,6 +220,14 @@
      "path": "studio/click/q/focus",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 focus",
+     "max": 1
+    },
+    {
+     "count": 13,
+     "path_id": 114334495,
+     "path": "/buildings/stockholm-court-house",
+     "event": false,
+     "title": "Stockholm Court House by Carl Westman: photos & key features",
      "max": 1
     },
     {
@@ -255,14 +263,6 @@
      "max": 1
     },
     {
-     "count": 12,
-     "path_id": 114334495,
-     "path": "/buildings/stockholm-court-house",
-     "event": false,
-     "title": "Stockholm Court House by Carl Westman: photos & key features",
-     "max": 1
-    },
-    {
      "count": 11,
      "path_id": 117583511,
      "path": "/styles/high-tech",
@@ -277,6 +277,22 @@
      "event": false,
      "title": "Brutalist architecture: 249 buildings with photos & plans",
      "max": 1
+    },
+    {
+     "count": 10,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
+     "count": 10,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
     },
     {
      "count": 9,
@@ -311,14 +327,6 @@
      "max": 1
     },
     {
-     "count": 9,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
-    },
-    {
      "count": 8,
      "path_id": 123726865,
      "path": "/types/pavilions",
@@ -348,14 +356,6 @@
      "path": "/studio/guides",
      "event": false,
      "title": "Guides for Architecture Students \u00b7 Studio FGA",
-     "max": 1
-    },
-    {
-     "count": 8,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -807,32 +807,32 @@
      "max": 1
     }
    ],
-   "total": 2278,
+   "total": 2302,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2272,
+     "count": 2289,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 255,
+     "count": 258,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 241,
+     "count": 244,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 117,
+     "count": 119,
      "ref_scheme": "h"
     },
     {
@@ -844,13 +844,13 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 56,
+     "count": 58,
      "ref_scheme": "h"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 38,
+     "count": 39,
      "ref_scheme": "c"
     },
     {
@@ -884,21 +884,27 @@
      "ref_scheme": "h"
     },
     {
+     "id": "library-guides.ucl.ac.uk",
+     "name": "library-guides.ucl.ac.uk",
+     "count": 10,
+     "ref_scheme": "h"
+    },
+    {
      "id": "guides-top",
      "name": "guides-top",
      "count": 8,
      "ref_scheme": "c"
     },
     {
-     "id": "perplexity",
-     "name": "perplexity",
+     "id": "tab",
+     "name": "tab",
      "count": 7,
      "ref_scheme": "c"
     },
     {
-     "id": "tab",
-     "name": "tab",
-     "count": 6,
+     "id": "perplexity",
+     "name": "perplexity",
+     "count": 7,
      "ref_scheme": "c"
     },
     {
@@ -911,12 +917,6 @@
      "id": "www.facebook.com",
      "name": "www.facebook.com",
      "count": 6,
-     "ref_scheme": "h"
-    },
-    {
-     "id": "library-guides.ucl.ac.uk",
-     "name": "library-guides.ucl.ac.uk",
-     "count": 5,
      "ref_scheme": "h"
     },
     {
@@ -954,6 +954,12 @@
      "name": "www.linkedin.com",
      "count": 3,
      "ref_scheme": "h"
+    },
+    {
+     "id": "wall",
+     "name": "wall",
+     "count": 3,
+     "ref_scheme": "c"
     },
     {
      "id": "wall-bar",
@@ -998,12 +1004,6 @@
      "ref_scheme": "c"
     },
     {
-     "id": "wall",
-     "name": "wall",
-     "count": 1,
-     "ref_scheme": "c"
-    },
-    {
      "id": "guide-precedent",
      "name": "guide-precedent",
      "count": 1,
@@ -1035,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3091
+     "count": 3109
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 402
+     "count": 428
     },
     {
      "id": "Firefox",
@@ -1059,12 +1059,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2658
+     "count": 2675
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 301
+     "count": 314
+    },
+    {
+     "id": "macOS",
+     "name": "macOS",
+     "count": 248
     },
     {
      "id": "Android",
@@ -1072,14 +1077,9 @@
      "count": 246
     },
     {
-     "id": "macOS",
-     "name": "macOS",
-     "count": 235
-    },
-    {
      "id": "Linux",
      "name": "Linux",
-     "count": 102
+     "count": 103
     },
     {
      "id": "Chrome OS",
@@ -1098,27 +1098,27 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 855
+     "count": 856
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 290
+     "count": 293
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 249
+     "count": 273
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 209
+     "count": 212
     },
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 107
+     "count": 113
     },
     {
      "id": "UZ",
@@ -1188,7 +1188,7 @@
     {
      "id": "ES",
      "name": "Spain",
-     "count": 47
+     "count": 48
     },
     {
      "id": "ID",
@@ -1198,7 +1198,7 @@
     {
      "id": "IT",
      "name": "Italy",
-     "count": 44
+     "count": 45
     },
     {
      "id": "JP",
@@ -1208,7 +1208,7 @@
     {
      "id": "IQ",
      "name": "Iraq",
-     "count": 38
+     "count": 39
     },
     {
      "id": "AR",
@@ -1253,7 +1253,7 @@
     {
      "id": "IR",
      "name": "Iran",
-     "count": 25
+     "count": 26
     },
     {
      "id": "BD",
@@ -1416,6 +1416,11 @@
      "count": 4
     },
     {
+     "id": "LT",
+     "name": "Republic of Lithuania",
+     "count": 4
+    },
+    {
      "id": "NG",
      "name": "Nigeria",
      "count": 4
@@ -1561,11 +1566,6 @@
      "count": 1
     },
     {
-     "id": "LT",
-     "name": "Republic of Lithuania",
-     "count": 1
-    },
-    {
      "id": "LU",
      "name": "Luxembourg",
      "count": 1
@@ -1603,7 +1603,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 540
+     "count": 553
     },
     {
      "id": "tablet",
@@ -1613,12 +1613,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2839
+     "count": 2868
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 118
+     "count": 120
     },
     {
      "id": "unknown",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3544
+     "count": 3588
     }
    ],
    "more": false
