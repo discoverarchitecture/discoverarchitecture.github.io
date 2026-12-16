@@ -70,6 +70,9 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [Books on Le Corbusier](https://findgreatarchitecture.com/books/le-corbusier/): 25 books chosen by an architect and
   grouped by use (his own writings, one book on the whole career, books for a precedent study of one building,
   sketchbooks and travels, cities, critical readings). Start with his Towards a New Architecture.
+- [Books on Louis Kahn](https://findgreatarchitecture.com/books/louis-kahn/): 12 books chosen by an architect and grouped
+  by use (his own words, his whole body of work, books for a precedent study of one building, closer readings).
+  Start with Robert McCarter's Louis I. Kahn.
 
 ## Browse buildings
 
