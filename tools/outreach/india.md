@@ -73,3 +73,9 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | L.S. Raheja School of Architecture | Mumbai | department or library | no verified address 2026-12-15 (only directory listings that disagree); try again later |
 | College of Architecture Trivandrum | Thiruvananthapuram | department or library | no verified address 2026-12-15 (only third-party listings); try again later |
 | GNDEC School of Architecture | Ludhiana | department or library | no verified address 2026-12-15 (no architecture head or address found); try again later |
+| GITAM School of Architecture | Visakhapatnam | department or library | 2026-12-16 (director, role address from the school's contact listing on gsa.gitam.edu) |
+| School of Architecture and Design, Manipal University Jaipur | Jaipur | department or library | 2026-12-16 (Head (In-charge), Architecture, his address from his page on jaipur.manipal.edu) |
+| School of Planning, Architecture and Design, Hindustan Institute of Technology and Science | Chennai | department or library | no verified address 2026-12-16 (only the university's general address); try again later |
+| Aayojan School of Architecture | Jaipur | library | no verified address 2026-12-16 (only directory listings that disagree); try again later |
+| Architecture, Dayalbagh Educational Institute | Agra | department or library | no verified address 2026-12-16 (staff named on dei.ac.in, addresses hidden); try again later |
+| Department of Architecture, NERIST | Nirjuli, Arunachal Pradesh | department or library | no verified address 2026-12-16 (no architecture page found in search); try again later |
