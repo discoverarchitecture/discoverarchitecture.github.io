@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-17T05:36:18+00:00",
+ "fetched_at": "2026-12-17T12:49:08+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7070,
+ "visits_30d": 7084,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 968,
+     "count": 970,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -231,6 +231,14 @@
      "max": 1
     },
     {
+     "count": 13,
+     "path_id": 113703681,
+     "path": "/styles/brutalism",
+     "event": false,
+     "title": "Brutalist architecture: 249 buildings with photos & plans",
+     "max": 1
+    },
+    {
      "count": 12,
      "path_id": 121452455,
      "path": "studio/making/jury",
@@ -252,14 +260,6 @@
      "path": "studio/click/home/sec",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
-     "max": 1
-    },
-    {
-     "count": 12,
-     "path_id": 113703681,
-     "path": "/styles/brutalism",
-     "event": false,
-     "title": "Brutalist architecture: 249 buildings with photos & plans",
      "max": 1
     },
     {
@@ -807,26 +807,26 @@
      "max": 2
     }
    ],
-   "total": 2254,
+   "total": 2257,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2220,
+     "count": 2225,
      "ref_scheme": "o"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 248,
+     "count": 249,
      "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 245,
+     "count": 246,
      "ref_scheme": "h"
     },
     {
@@ -838,19 +838,19 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 98,
+     "count": 99,
      "ref_scheme": "g"
     },
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 60,
+     "count": 62,
      "ref_scheme": "h"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 45,
+     "count": 48,
      "ref_scheme": "c"
     },
     {
@@ -868,7 +868,7 @@
     {
      "id": "Yandex",
      "name": "Yandex",
-     "count": 15,
+     "count": 16,
      "ref_scheme": "g"
     },
     {
@@ -1035,7 +1035,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3085
+     "count": 3098
     },
     {
      "id": "Safari",
@@ -1045,7 +1045,7 @@
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 50
+     "count": 51
     },
     {
      "name": "",
@@ -1059,7 +1059,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2657
+     "count": 2668
     },
     {
      "id": "iOS",
@@ -1069,7 +1069,7 @@
     {
      "id": "Android",
      "name": "Android",
-     "count": 253
+     "count": 255
     },
     {
      "id": "macOS",
@@ -1079,7 +1079,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 105
+     "count": 106
     },
     {
      "id": "Chrome OS",
@@ -1098,17 +1098,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 839
+     "count": 841
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 289
+     "count": 290
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 261
+     "count": 266
     },
     {
      "id": "BR",
@@ -1123,7 +1123,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 115
+     "count": 116
     },
     {
      "id": "UZ",
@@ -1133,7 +1133,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 98
+     "count": 99
     },
     {
      "id": "VN",
@@ -1253,7 +1253,7 @@
     {
      "id": "IR",
      "name": "Iran",
-     "count": 25
+     "count": 26
     },
     {
      "id": "BD",
@@ -1263,7 +1263,7 @@
     {
      "id": "RU",
      "name": "Russia",
-     "count": 21
+     "count": 22
     },
     {
      "id": "IL",
@@ -1296,6 +1296,11 @@
      "count": 12
     },
     {
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 12
+    },
+    {
      "id": "KH",
      "name": "Cambodia",
      "count": 12
@@ -1314,11 +1319,6 @@
      "id": "EE",
      "name": "Estonia",
      "count": 11
-    },
-    {
-     "id": "HK",
-     "name": "Hong Kong",
-     "count": 10
     },
     {
      "id": "LK",
@@ -1603,7 +1603,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 547
+     "count": 549
     },
     {
      "id": "tablet",
@@ -1613,12 +1613,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2839
+     "count": 2849
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 119
+     "count": 121
     },
     {
      "id": "unknown",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3547
+     "count": 3561
     }
    ],
    "more": false
