@@ -14,7 +14,7 @@ pages in `site/`. Read this before the next SEO decision.
 ## What happened
 
 1. **25 Oct, overnight:** impressions fell from 2,581 to 189, then to single digits. Clicks went to zero and stayed
-   there. A whole site falling in one day is what a **manual action** or a site-wide spam judgement looks like
+   there. (No manual action: checked by the owner, 17 Dec 2026.) A whole site falling in one day is what a site-wide judgement looks like
    ("scaled content" from a new domain that put up ~2,400 generated pages in two weeks). It is not what thin
    pages look like: those fade gradually. Nothing deployed on 24–25 Oct changed `robots.txt`, canonicals or noindex.
 2. **Since then Google has not come back.** The write-ups (Nov), sitemap `<lastmod>` dates, hub introductions
@@ -31,7 +31,7 @@ pages in `site/`. Read this before the next SEO decision.
 
 | # | Fix | Who | Effort | Expected effect |
 |---|---|---|---|---|
-| 1 | **Search Console → Security & Manual actions → Manual actions.** If anything is listed, everything else waits: clean up what it names, then file a reconsideration request (Claude drafts it). | Owner | 1 min | Decides the whole plan |
+| 1 | ~~Search Console → Manual actions~~ **Checked 17 Dec 2026: no manual action.** So the drop is Google's own algorithm (a new domain's early ranking ending, plus ~2,400 generated pages judged at once). There is no appeal; recovery comes from fixes 3, 5 and 6, which now matter most. Next owner check: Settings → **Crawl stats** (how many pages Googlebot asks for a day). | Owner | Done | No penalty to lift |
 | 2 | Search Console → Sitemaps: submit `sitemap.xml` again. | Owner | 1 min | Prompts Google to re-read the dated sitemap |
 | 3 | Request indexing, 10 a day, from the list below (guides, Studio, hubs, reading lists first). Tick each one off here. | Owner | 5 min a day, 8 days | Only direct way to make Google re-read a page |
 | 4 | Save Google's sitemap record daily (`sitemaps.json`: when Google last read the sitemap). This pull request. | Claude | Done | Shows whether Google is reading the sitemap at all |
