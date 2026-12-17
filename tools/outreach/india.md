@@ -79,3 +79,9 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Aayojan School of Architecture | Jaipur | library | no verified address 2026-12-16 (only directory listings that disagree); try again later |
 | Architecture, Dayalbagh Educational Institute | Agra | department or library | no verified address 2026-12-16 (staff named on dei.ac.in, addresses hidden); try again later |
 | Department of Architecture, NERIST | Nirjuli, Arunachal Pradesh | department or library | no verified address 2026-12-16 (no architecture page found in search); try again later |
+| Sharda School of Design, Architecture and Planning, Sharda University | Greater Noida | department or library | 2026-12-17 (Associate Dean, Architecture, her address from her faculty profile on sharda.ac.in) |
+| Rajalakshmi School of Architecture | Chennai | department or library | 2026-12-17 (principal, role address from the school's 2024-25 mandatory disclosure on rajalakshmi.org) |
+| Department of Architecture and Planning, MITS Gwalior | Gwalior | department or library | no verified address 2026-12-17 (head named on web.mitsgwalior.in, addresses hidden); try again later |
+| School of Architecture, IPS Academy | Indore | department or library | no verified address 2026-12-17 (only directory listings that disagree); try again later |
+| School of Architecture, Periyar Maniammai Institute | Thanjavur | department or library | no verified address 2026-12-17 (faculty addresses on pmu.edu, no head of school named); try again later |
+| Kalasalingam School of Architecture | Krishnankoil | department or library | no verified address 2026-12-17 (only aggregator listings); try again later |
