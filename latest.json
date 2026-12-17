@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-17T12:49:08+00:00",
+ "fetched_at": "2026-12-17T21:57:58+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7084,
+ "visits_30d": 7118,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 970,
+     "count": 972,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,15 +15,15 @@
      "max": 29
     },
     {
-     "count": 120,
+     "count": 126,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 home",
-     "max": 3
+     "max": 4
     },
     {
-     "count": 119,
+     "count": 120,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,12 +31,12 @@
      "max": 3
     },
     {
-     "count": 109,
+     "count": 115,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
      "title": "Studio: flow paywall",
-     "max": 3
+     "max": 4
     },
     {
      "count": 38,
@@ -207,7 +207,7 @@
      "max": 1
     },
     {
-     "count": 13,
+     "count": 14,
      "path_id": 119572539,
      "path": "studio/video/play",
      "event": true,
@@ -263,11 +263,27 @@
      "max": 1
     },
     {
-     "count": 10,
+     "count": 11,
      "path_id": 117583511,
      "path": "/styles/high-tech",
      "event": false,
      "title": "High-tech architecture: 96 buildings with photos & plans",
+     "max": 2
+    },
+    {
+     "count": 11,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
+     "count": 11,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
      "max": 2
     },
     {
@@ -277,22 +293,6 @@
      "event": true,
      "title": "Studio \u00b7 scroll \u00b7 75",
      "max": 1
-    },
-    {
-     "count": 10,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
-     "max": 1
-    },
-    {
-     "count": 10,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
     },
     {
      "count": 9,
@@ -384,6 +384,14 @@
     },
     {
      "count": 7,
+     "path_id": 122247973,
+     "path": "studio/video/ended",
+     "event": true,
+     "title": "Studio \u00b7 video \u00b7 ended",
+     "max": 1
+    },
+    {
+     "count": 7,
      "path_id": 121021380,
      "path": "/studio/guides/architecture-jury-presentation-slides",
      "event": false,
@@ -415,6 +423,14 @@
      "max": 1
     },
     {
+     "count": 7,
+     "path_id": 114317607,
+     "path": "/ideas/adaptive-reuse",
+     "event": false,
+     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
+     "max": 1
+    },
+    {
      "count": 6,
      "path_id": 132363405,
      "path": "/buildings/al-faisaliah-tower",
@@ -437,14 +453,6 @@
      "event": false,
      "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
      "max": 2
-    },
-    {
-     "count": 6,
-     "path_id": 122247973,
-     "path": "studio/video/ended",
-     "event": true,
-     "title": "Studio \u00b7 video \u00b7 ended",
-     "max": 1
     },
     {
      "count": 6,
@@ -472,14 +480,6 @@
     },
     {
      "count": 6,
-     "path_id": 114317607,
-     "path": "/ideas/adaptive-reuse",
-     "event": false,
-     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
-     "max": 1
-    },
-    {
-     "count": 6,
      "path_id": 113992483,
      "path": "/buildings/farnsworth-house",
      "event": false,
@@ -493,6 +493,14 @@
      "event": false,
      "title": "Housing architecture: 248 buildings with photos & plans",
      "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 137194677,
+     "path": "/archistudioai.com",
+     "event": false,
+     "title": "AI Architecture Presentation Generator \u00b7 Archi Studio",
+     "max": 4
     },
     {
      "count": 5,
@@ -797,37 +805,29 @@
      "event": false,
      "title": "National Museum of Saudi Arabia by Raymond Moriyama: photos",
      "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 123450593,
-     "path": "/buildings/yamanashi-press-and-broadcasting-centre",
-     "event": false,
-     "title": "Yamanashi Press and Broadcasting Centre by Kenz\u014d Tange",
-     "max": 2
     }
    ],
-   "total": 2257,
+   "total": 2279,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2225,
+     "count": 2241,
      "ref_scheme": "o"
-    },
-    {
-     "id": "chatgpt.com",
-     "name": "chatgpt.com",
-     "count": 249,
-     "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 246,
+     "count": 251,
      "ref_scheme": "h"
+    },
+    {
+     "id": "chatgpt.com",
+     "name": "chatgpt.com",
+     "count": 250,
+     "ref_scheme": "c"
     },
     {
      "id": "chatgpt.com",
@@ -838,7 +838,7 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 99,
+     "count": 101,
      "ref_scheme": "g"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 32,
+     "count": 34,
      "ref_scheme": "g"
     },
     {
@@ -872,16 +872,16 @@
      "ref_scheme": "g"
     },
     {
+     "id": "www.perplexity.ai",
+     "name": "www.perplexity.ai",
+     "count": 15,
+     "ref_scheme": "h"
+    },
+    {
      "id": "share",
      "name": "share",
      "count": 14,
      "ref_scheme": "c"
-    },
-    {
-     "id": "www.perplexity.ai",
-     "name": "www.perplexity.ai",
-     "count": 14,
-     "ref_scheme": "h"
     },
     {
      "id": "library-guides.ucl.ac.uk",
@@ -920,6 +920,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "wall",
+     "name": "wall",
+     "count": 5,
+     "ref_scheme": "c"
+    },
+    {
      "id": "ig",
      "name": "ig",
      "count": 4,
@@ -930,12 +936,6 @@
      "name": "www.qwant.com",
      "count": 4,
      "ref_scheme": "h"
-    },
-    {
-     "id": "wall",
-     "name": "wall",
-     "count": 4,
-     "ref_scheme": "c"
     },
     {
      "id": "gmail",
@@ -1035,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3098
+     "count": 3126
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 411
+     "count": 417
     },
     {
      "id": "Firefox",
@@ -1059,12 +1059,12 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2668
+     "count": 2689
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 301
+     "count": 307
     },
     {
      "id": "Android",
@@ -1074,12 +1074,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 229
+     "count": 230
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 106
+     "count": 112
     },
     {
      "id": "Chrome OS",
@@ -1098,7 +1098,7 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 841
+     "count": 842
     },
     {
      "id": "SG",
@@ -1108,12 +1108,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 266
+     "count": 274
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 210
+     "count": 212
     },
     {
      "id": "KR",
@@ -1123,7 +1123,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 116
+     "count": 118
     },
     {
      "id": "UZ",
@@ -1133,7 +1133,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 99
+     "count": 102
     },
     {
      "id": "VN",
@@ -1166,14 +1166,14 @@
      "count": 57
     },
     {
-     "id": "EG",
-     "name": "Egypt",
+     "id": "BE",
+     "name": "Belgium",
      "count": 52
     },
     {
-     "id": "BE",
-     "name": "Belgium",
-     "count": 51
+     "id": "EG",
+     "name": "Egypt",
+     "count": 52
     },
     {
      "id": "TN",
@@ -1186,6 +1186,11 @@
      "count": 48
     },
     {
+     "id": "IT",
+     "name": "Italy",
+     "count": 47
+    },
+    {
      "id": "KZ",
      "name": "Kazakhstan",
      "count": 47
@@ -1193,11 +1198,6 @@
     {
      "id": "ID",
      "name": "Indonesia",
-     "count": 46
-    },
-    {
-     "id": "IT",
-     "name": "Italy",
      "count": 46
     },
     {
@@ -1211,6 +1211,11 @@
      "count": 40
     },
     {
+     "id": "CA",
+     "name": "Canada",
+     "count": 39
+    },
+    {
      "id": "AR",
      "name": "Argentina",
      "count": 35
@@ -1221,9 +1226,14 @@
      "count": 34
     },
     {
-     "id": "CA",
-     "name": "Canada",
+     "id": "MY",
+     "name": "Malaysia",
      "count": 33
+    },
+    {
+     "id": "NL",
+     "name": "Netherlands",
+     "count": 32
     },
     {
      "id": "DZ",
@@ -1231,24 +1241,14 @@
      "count": 31
     },
     {
-     "id": "SA",
-     "name": "Saudi Arabia",
+     "id": "FR",
+     "name": "France",
      "count": 31
     },
     {
-     "id": "FR",
-     "name": "France",
-     "count": 30
-    },
-    {
-     "id": "MY",
-     "name": "Malaysia",
-     "count": 30
-    },
-    {
-     "id": "NL",
-     "name": "Netherlands",
-     "count": 29
+     "id": "SA",
+     "name": "Saudi Arabia",
+     "count": 31
     },
     {
      "id": "IR",
@@ -1341,6 +1341,11 @@
      "count": 8
     },
     {
+     "id": "AT",
+     "name": "Austria",
+     "count": 7
+    },
+    {
      "id": "KG",
      "name": "Kyrgyzstan",
      "count": 7
@@ -1409,11 +1414,6 @@
      "id": "UA",
      "name": "Ukraine",
      "count": 5
-    },
-    {
-     "id": "AT",
-     "name": "Austria",
-     "count": 4
     },
     {
      "id": "LT",
@@ -1603,17 +1603,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 549
+     "count": 555
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 42
+     "count": 45
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2849
+     "count": 2874
     },
     {
      "id": "desktophd",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3561
+     "count": 3595
     }
    ],
    "more": false
