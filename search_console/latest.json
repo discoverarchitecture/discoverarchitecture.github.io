@@ -1,24 +1,17 @@
 {
- "fetched_at": "2026-12-16T15:35:39+00:00",
+ "fetched_at": "2026-12-17T11:12:18+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-19",
- "end": "2026-12-16",
+ "start": "2026-11-20",
+ "end": "2026-12-17",
  "web": {
   "total": {
-   "clicks": 4,
-   "impressions": 117,
-   "ctr": 0.0342,
-   "position": 55.3
+   "clicks": 5,
+   "impressions": 112,
+   "ctr": 0.0446,
+   "position": 53.2
   },
   "queries": [
-   {
-    "query": "architecture building website",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 69
-   },
    {
     "query": "architecture buildings",
     "clicks": 0,
@@ -32,13 +25,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 71
-   },
-   {
-    "query": "architecture site",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 69.5
    },
    {
     "query": "bengali gate design",
@@ -106,9 +92,9 @@
    {
     "query": "mode gakuen cocoon tower",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 84.7
+    "position": 82.8
    },
    {
     "query": "tokyo mode gakuen cocoon tower",
@@ -142,10 +128,10 @@
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
-    "clicks": 4,
-    "impressions": 29,
-    "ctr": 0.1379,
-    "position": 47.7
+    "clicks": 5,
+    "impressions": 25,
+    "ctr": 0.2,
+    "position": 42.4
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/aore-nagaoka/",
@@ -304,9 +290,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 20,
+    "impressions": 18,
     "ctr": 0,
-    "position": 79.5
+    "position": 77.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/musee-de-la-romanite/",
@@ -356,6 +342,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 64
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/plaza-cubierta-ucv/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/rmit-design-hub/",
@@ -479,6 +472,13 @@
     "position": 60.6
    },
    {
+    "country": "ind",
+    "clicks": 1,
+    "impressions": 7,
+    "ctr": 0.1429,
+    "position": 59.4
+   },
+   {
     "country": "tur",
     "clicks": 1,
     "impressions": 1,
@@ -502,9 +502,9 @@
    {
     "country": "aus",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
-    "position": 75.5
+    "position": 76.4
    },
    {
     "country": "aze",
@@ -516,9 +516,9 @@
    {
     "country": "bgd",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 92
+    "position": 96
    },
    {
     "country": "blr",
@@ -544,9 +544,9 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 4,
     "ctr": 0,
-    "position": 69.8
+    "position": 70
    },
    {
     "country": "chn",
@@ -603,13 +603,6 @@
     "impressions": 3,
     "ctr": 0,
     "position": 29
-   },
-   {
-    "country": "ind",
-    "clicks": 0,
-    "impressions": 7,
-    "ctr": 0,
-    "position": 63.3
    },
    {
     "country": "isr",
@@ -689,13 +682,6 @@
     "position": 37
    },
    {
-    "country": "ukr",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 94
-   },
-   {
     "country": "ury",
     "clicks": 0,
     "impressions": 1,
@@ -707,7 +693,7 @@
     "clicks": 0,
     "impressions": 25,
     "ctr": 0,
-    "position": 37.0
+    "position": 33.4
    },
    {
     "country": "vnm",
@@ -734,10 +720,10 @@
   "devices": [
    {
     "device": "DESKTOP",
-    "clicks": 3,
-    "impressions": 51,
-    "ctr": 0.0588,
-    "position": 55.7
+    "clicks": 4,
+    "impressions": 46,
+    "ctr": 0.087,
+    "position": 50.8
    },
    {
     "device": "MOBILE",
@@ -748,14 +734,6 @@
    }
   ],
   "query_pages": [
-   {
-    "query": "architecture building website",
-    "page": "https://findgreatarchitecture.com/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 69
-   },
    {
     "query": "architecture buildings",
     "page": "https://findgreatarchitecture.com/",
@@ -771,14 +749,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 71
-   },
-   {
-    "query": "architecture site",
-    "page": "https://findgreatarchitecture.com/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 69.5
    },
    {
     "query": "bengali gate design",
@@ -856,9 +826,9 @@
     "query": "mode gakuen cocoon tower",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 84.7
+    "position": 82.8
    },
    {
     "query": "tokyo mode gakuen cocoon tower",
