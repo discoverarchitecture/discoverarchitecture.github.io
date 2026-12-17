@@ -1,72 +1,100 @@
 [
 {
-"school": "University of Washington",
+"school": "Iowa State University",
 "country": "US",
-"guide": "Images research guide · Architecture",
-"url": "https://guides.lib.uw.edu/research/images",
-"why": "queue top-up 15 Dec"
+"guide": "Images Research Guide",
+"url": "https://instr.iastate.libguides.com/c.php?g=49410",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Oakland Community College",
+"school": "Texas A&M University",
 "country": "US",
-"guide": "Architecture guide · Websites",
-"url": "https://libguides.oaklandcc.edu/Architecture/Websites",
-"why": "queue top-up 15 Dec"
+"guide": "Architecture research guide",
+"url": "https://tamu.libguides.com/c.php?g=607940",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Spokane Community College",
+"school": "University of Houston",
+"country": "US",
+"guide": "Architecture Resources guide",
+"url": "https://guides.lib.uh.edu/c.php?g=432595&p=4420543",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "Lawrence Technological University",
+"country": "US",
+"guide": "Architecture and Design guide",
+"url": "https://libguides.ltu.edu/architecture",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "University of California San Diego",
+"country": "US",
+"guide": "Visual Arts guide · Open Access Art & Architecture Image Resources",
+"url": "https://ucsd.libguides.com/c.php?g=90812&p=584160",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "Belmont University",
+"country": "US",
+"guide": "Architecture guide · Images",
+"url": "https://belmont.libguides.com/architecture/images",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "Columbia College Chicago",
+"country": "US",
+"guide": "Design History: Spaces & Objects · Architectural History",
+"url": "https://libguides.colum.edu/spacesobjects/archhistory",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "Cape Fear Community College",
 "country": "US",
 "guide": "Architectural Technology guide",
-"url": "https://libguides.scc.spokane.edu/archtech",
-"why": "queue top-up 15 Dec"
+"url": "https://libguides.cfcc.edu/c.php?g=321724&p=2150768",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Durham Technical Community College",
-"country": "US",
-"guide": "Architectural Technology guide",
-"url": "https://durhamtech.libguides.com/ARC",
-"why": "queue top-up 15 Dec"
+"school": "Bath Spa University",
+"country": "UK",
+"guide": "Architecture library resources",
+"url": "https://www.bathspa.ac.uk/library/subject-resources-a-z/architecture-library-resources/",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Pitt Community College",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://pct.libguides.com/architecture",
-"why": "queue top-up 15 Dec"
+"school": "Sheridan College",
+"country": "Canada",
+"guide": "Architecture guide · Web Resources",
+"url": "https://sheridancollege.libguides.com/c.php?g=55332&p=354586",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Coastal Carolina Community College",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://coastalcarolina.libguides.com/architecture/home",
-"why": "queue top-up 15 Dec"
-},
-{
-"school": "Rutgers University",
-"country": "US",
-"guide": "Landscape Architecture guide",
-"url": "https://libguides.rutgers.edu/landscapearchitecture",
-"why": "queue top-up 15 Dec"
-},
-{
-"school": "Penn State University",
-"country": "US",
-"guide": "Landscape Architecture guide",
-"url": "https://guides.libraries.psu.edu/landscapearchitecture",
-"why": "queue top-up 15 Dec"
-},
-{
-"school": "SAIT",
+"school": "St. Clair College",
 "country": "Canada",
 "guide": "Architectural Technology guide",
-"url": "https://libguides.sait.ca/architecturaltechnology",
-"why": "queue top-up 15 Dec"
+"url": "https://stclaircollege.libguides.com/c.php?g=718165&p=5209562",
+"why": "queue top-up 17 Dec"
 },
 {
-"school": "Queensland University of Technology",
+"school": "Thompson Rivers University",
+"country": "Canada",
+"guide": "Architectural & Engineering Technology guide",
+"url": "https://libguides.tru.ca/c.php?g=193866&p=1276418",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "University of Canberra",
 "country": "Australia",
-"guide": "Architecture web resources",
-"url": "https://libguides.library.qut.edu.au/getstarted/studyarea/architecture-builtenvironment/architecture/web",
-"why": "queue top-up 15 Dec"
+"guide": "Architecture guide",
+"url": "https://canberra.libguides.com/fad/architecture",
+"why": "queue top-up 17 Dec"
+},
+{
+"school": "Wellington Institute of Technology (WelTec/Whitireia)",
+"country": "New Zealand",
+"guide": "Built Environment guide · Architectural Technology",
+"url": "https://whitireia.libguides.com/Built_Environment/Architectural_Technology",
+"why": "queue top-up 17 Dec"
 }
 ]
