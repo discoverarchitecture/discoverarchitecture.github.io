@@ -1,0 +1,121 @@
+{
+  "slug": "architecture-theory-books",
+  "kind": "books",
+  "title": "Architecture theory books: the key texts, in the order the arguments happened",
+  "seo_title": "Architecture Theory Books: 29 Key Texts, in Order",
+  "description": "29 architecture theory books for students, from Vitruvius to parametricism, grouped by the argument each one joined, with two anthologies to start with.",
+  "kicker": "Reading list · Books",
+  "author": "Akshat",
+  "author_note": "Architect, trained at CEPT University, Ahmedabad",
+  "published": "2026-12-17",
+  "answer": "If you read only a few, read them as a conversation: Vitruvius for where it starts, Le Corbusier's Towards a New Architecture for modernism's case, and Robert Venturi's Complexity and Contradiction and Aldo Rossi's The Architecture of the City for the 1960s break with it. Then Juhani Pallasmaa's The Eyes of the Skin for the senses. For essays, two anthologies save you hunting for sources: Mallgrave's Architectural Theory and Hays's Architecture Theory since 1968.",
+  "how": "Chosen by an architect from the theory books on the site's shelf. Theory is an argument about what architecture should be, so the books are grouped by the argument each one joined, roughly in the order those arguments happened.",
+  "sections": [
+    {
+      "h": "Start here: the source texts in one place",
+      "p": "For a theory course or an essay, these collect the original texts, so you can quote the source rather than a summary of it.",
+      "books": [
+        "architectural-theory-volume-i-an-anthology-from-vitruvius-to",
+        "programs-and-manifestoes-on-20th-century-architecture",
+        "architecture-theory-since-1968",
+        "words-and-buildings"
+      ]
+    },
+    {
+      "h": "Where it starts: the classical rules",
+      "p": "Two thousand years of arguing about the same three things: how a building stands, what it is for, and what makes it beautiful.",
+      "books": [
+        "the-ten-books-on-architecture",
+        "on-the-art-of-building-in-ten-books",
+        "the-four-books-of-architecture",
+        "an-essay-on-architecture",
+        "the-seven-lamps-of-architecture"
+      ]
+    },
+    {
+      "h": "Modernism makes its case",
+      "p": "Short, loud texts against ornament and for the machine age, and two books that later explained where those ideas came from.",
+      "books": [
+        "ornament-and-crime",
+        "towards-a-new-architecture",
+        "theory-and-design-in-the-first-machine-age",
+        "the-mathematics-of-the-ideal-villa"
+      ]
+    },
+    {
+      "h": "The break with modernism",
+      "p": "From the 1960s, architects argued for history, memory, mess and the real city. Much postmodern and urban design teaching starts here.",
+      "books": [
+        "complexity-and-contradiction",
+        "the-architecture-of-the-city",
+        "learning-from-las-vegas",
+        "collage-city",
+        "delirious-new-york"
+      ]
+    },
+    {
+      "h": "Place, experience and the senses",
+      "p": "Architecture as something you feel with the body and remember: the books behind most writing on atmosphere and place.",
+      "books": [
+        "the-poetics-of-space",
+        "genius-loci",
+        "the-eyes-of-the-skin",
+        "thinking-architecture"
+      ]
+    },
+    {
+      "h": "Design as a system",
+      "p": "Christopher Alexander's attempt to make design a method anyone can follow, which also shaped software and urban design.",
+      "books": [
+        "notes-on-the-synthesis-of-form",
+        "a-pattern-language"
+      ]
+    },
+    {
+      "h": "Since the 1980s",
+      "p": "Deconstruction, events in space, how buildings are put together, the role of photographs and media, and the theory behind parametric design.",
+      "books": [
+        "deconstructivist-architecture",
+        "architecture-and-disjunction",
+        "studies-in-tectonic-culture",
+        "privacy-and-publicity-modern-architecture-as-mass-media",
+        "the-autopoiesis-of-architecture"
+      ]
+    }
+  ],
+  "notes": {
+    "towards-a-new-architecture": "Le Corbusier's 1923 manifesto: ships, aeroplanes and grain silos, and the house as a machine for living in. The case for modern architecture in its own loudest words.",
+    "architectural-theory-volume-i-an-anthology-from-vitruvius-to": "Harry Francis Mallgrave collects the key texts from Vitruvius to 1870, with short introductions. The fastest way to read the classical arguments in the original.",
+    "architecture-theory-since-1968": "K. Michael Hays collects the essays architects argued over from 1968 to the 1990s, each with an introduction. Use it for the postmodern and later debates."
+  },
+  "faq": [
+    {
+      "q": "What is the difference between architecture theory and architecture history?",
+      "a": "History describes what was built, when and why. Theory argues about what architecture should be. Most of the books on this list were written to change how architects work, so read them as positions you can agree or disagree with, and ask what each one was arguing against."
+    },
+    {
+      "q": "Which architecture theory book should I read first?",
+      "a": "Read two that argue opposite sides: Le Corbusier's Towards a New Architecture and Robert Venturi's Complexity and Contradiction in Architecture. Reading both shows you what the twentieth-century argument was about. Then use an anthology such as Mallgrave's or Hays's to find the other texts your course sets."
+    },
+    {
+      "q": "Can I read any of these free?",
+      "a": "Yes. Vitruvius's Ten Books on Architecture, Palladio's Four Books of Architecture and Ruskin's Seven Lamps of Architecture are in the public domain and free to read online. They are in the site's Free to read shelf."
+    }
+  ],
+  "related": [
+    {"text": "The best architecture books for students", "href": "books/best-architecture-books-for-students/"},
+    {"text": "Postmodernism", "href": "styles/postmodernism/"},
+    {"text": "Deconstructivism", "href": "styles/deconstructivism/"},
+    {"text": "How to choose an architecture thesis topic", "href": "studio/guides/how-to-choose-an-architecture-thesis-topic/"},
+    {"text": "Books on Le Corbusier", "href": "books/le-corbusier/"}
+  ],
+  "hide_cover": [
+    "the-ten-books-on-architecture",
+    "the-four-books-of-architecture",
+    "the-architecture-of-the-city",
+    "learning-from-las-vegas",
+    "architecture-and-disjunction",
+    "the-autopoiesis-of-architecture"
+  ],
+  "hide_cover_why": "Checked by eye on 17 Dec 2026: these shelf covers show another book (Alberti's for Vitruvius, Index Architecture for Tschumi), a generic reprint cover, a 'not the actual cover' placeholder, a Spanish edition, or a scan of an inside page. Shown as plain title cards until the shelf has the right cover."
+}
