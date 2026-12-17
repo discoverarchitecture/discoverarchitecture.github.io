@@ -44,12 +44,15 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
 | 2 | The best architecture documentaries | /documentaries/best-architecture-documentaries/ | Done 14 Dec 2026 |
 | 3 | Books on Le Corbusier | /books/le-corbusier/ | Done 15 Dec 2026 |
 | 4 | Books on Louis Kahn | /books/louis-kahn/ | Done 16 Dec 2026 |
-| 5 | Books on Zaha Hadid | /books/zaha-hadid/ | |
-| 6 | Books on Tadao Ando | /books/tadao-ando/ | |
-| 7 | Architecture theory books | /books/architecture-theory-books/ | |
+| 5 | Books on Zaha Hadid | /books/zaha-hadid/ | Skipped 17 Dec 2026: only 6 books on the shelf (needs 8); retry when the books chat adds more |
+| 6 | Books on Tadao Ando | /books/tadao-ando/ | Skipped 17 Dec 2026: only 4 books on the shelf (needs 8); retry when the books chat adds more |
+| 7 | Architecture theory books | /books/architecture-theory-books/ | Done 17 Dec 2026 |
 | 8 | Books on brutalism | /books/brutalism/ | |
 | 9 | Documentaries about famous architects | /documentaries/about-architects/ | |
 | 10 | Architecture documentaries you can watch free | /documentaries/free-architecture-documentaries/ | Only with at least 6 free films with checked dates |
+| 11 | Books on Frank Lloyd Wright | /books/frank-lloyd-wright/ | |
+| 12 | Books on Mies van der Rohe | /books/mies-van-der-rohe/ | |
+| 13 | Books on Alvar Aalto | /books/alvar-aalto/ | |
 
 Not now: documentaries on Netflix and Prime (needs the TMDB key for checked streaming data); more building write-ups
 (Wikipedia has no more articles for the indexable pages; `tools/writeups/BRIEF.md`).

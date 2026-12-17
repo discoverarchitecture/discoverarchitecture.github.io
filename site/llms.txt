@@ -73,6 +73,10 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [Books on Louis Kahn](https://findgreatarchitecture.com/books/louis-kahn/): 12 books chosen by an architect and grouped
   by use (his own words, his whole body of work, books for a precedent study of one building, closer readings).
   Start with Robert McCarter's Louis I. Kahn.
+- [Architecture theory books](https://findgreatarchitecture.com/books/architecture-theory-books/): 29 key texts chosen by
+  an architect and grouped by the argument each joined (anthologies, the classical rules, modernism, the break with
+  modernism, place and the senses, design as a system, since the 1980s). Start with two anthologies: Mallgrave's
+  Architectural Theory and Hays's Architecture Theory since 1968.
 
 ## Browse buildings
 
