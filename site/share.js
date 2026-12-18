@@ -1,6 +1,6 @@
 /* Find Great Architecture: the Share button (top right of every page) and the footer's Instagram / YouTube links
    (owner, 13 Nov 2026). One file for every page type: the wall, building, architect, topic and guide pages, the game and
-   Studio FGA. The button and the footer row are written into each page by its template (so nothing jumps when this loads);
+   Archi Studio. The button and the footer row are written into each page by its template (so nothing jumps when this loads);
    this file only wires them up (by event delegation, so Studio's redrawn header works too) and writes the popover the
    first time it is opened. Styles: share.css.
    Counted as GoatCounter events (numbers only, through fgaEvent): share/open, share/copy, share/native, share/whatsapp,

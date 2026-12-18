@@ -69,4 +69,5 @@ def main():
 
 
 if __name__ == '__main__':
+    raise SystemExit("Archi Studio moved to archistudioai.com (18 Dec 2026). site/studio/ now holds forwarding pages; build the pages in the archistudio-site repo instead.")
     main()
