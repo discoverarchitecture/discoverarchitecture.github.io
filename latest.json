@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-18T04:59:39+00:00",
+ "fetched_at": "2026-12-18T12:27:52+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7168,
+ "visits_30d": 7204,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 962,
+     "count": 969,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 123,
+     "count": 126,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 117,
+     "count": 119,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 113,
+     "count": 116,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,19 +39,19 @@
      "max": 4
     },
     {
+     "count": 38,
+     "path_id": 116802573,
+     "path": "studio/scroll/25",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 25",
+     "max": 2
+    },
+    {
      "count": 37,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 upload",
-     "max": 2
-    },
-    {
-     "count": 36,
-     "path_id": 116802573,
-     "path": "studio/scroll/25",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 25",
      "max": 2
     },
     {
@@ -119,6 +119,14 @@
      "max": 1
     },
     {
+     "count": 20,
+     "path_id": 116837291,
+     "path": "studio/scroll/50",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 50",
+     "max": 1
+    },
+    {
      "count": 19,
      "path_id": 119289191,
      "path": "studio/files/home",
@@ -135,6 +143,14 @@
      "max": 1
     },
     {
+     "count": 19,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
+     "max": 2
+    },
+    {
      "count": 18,
      "path_id": 121016913,
      "path": "/studio/guides/how-to-present-site-analysis",
@@ -149,22 +165,6 @@
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 add",
      "max": 1
-    },
-    {
-     "count": 18,
-     "path_id": 116837291,
-     "path": "studio/scroll/50",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 50",
-     "max": 1
-    },
-    {
-     "count": 18,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
     },
     {
      "count": 16,
@@ -231,6 +231,14 @@
      "max": 1
     },
     {
+     "count": 13,
+     "path_id": 113703681,
+     "path": "/styles/brutalism",
+     "event": false,
+     "title": "Brutalist architecture: 249 buildings with photos & plans",
+     "max": 1
+    },
+    {
      "count": 12,
      "path_id": 121452455,
      "path": "studio/making/jury",
@@ -248,14 +256,6 @@
     },
     {
      "count": 12,
-     "path_id": 113703681,
-     "path": "/styles/brutalism",
-     "event": false,
-     "title": "Brutalist architecture: 249 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 12,
      "path_id": 113298212,
      "path": "map/open",
      "event": true,
@@ -268,6 +268,22 @@
      "path": "studio/click/home/sec",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
+     "max": 1
+    },
+    {
+     "count": 11,
+     "path_id": 116837478,
+     "path": "studio/scroll/75",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 75",
+     "max": 1
+    },
+    {
+     "count": 11,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -287,27 +303,11 @@
      "max": 2
     },
     {
-     "count": 10,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
-     "max": 1
-    },
-    {
      "count": 9,
      "path_id": 117204370,
      "path": "/buildings/copan-building",
      "event": false,
      "title": "Copan Building by Oscar Niemeyer: photos & plans",
-     "max": 1
-    },
-    {
-     "count": 9,
-     "path_id": 116837478,
-     "path": "studio/scroll/75",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 75",
      "max": 1
     },
     {
@@ -373,6 +373,14 @@
      "event": true,
      "title": "Endless run over",
      "max": 1
+    },
+    {
+     "count": 7,
+     "path_id": 137194677,
+     "path": "/archistudioai.com",
+     "event": false,
+     "title": "AI Architecture Presentation Generator \u00b7 Archi Studio",
+     "max": 4
     },
     {
      "count": 7,
@@ -488,14 +496,6 @@
     },
     {
      "count": 5,
-     "path_id": 137194677,
-     "path": "/archistudioai.com",
-     "event": false,
-     "title": "AI Architecture Presentation Generator \u00b7 Archi Studio",
-     "max": 4
-    },
-    {
-     "count": 5,
      "path_id": 133044186,
      "path": "/buildings/kennedy-center",
      "event": false,
@@ -568,6 +568,14 @@
     },
     {
      "count": 5,
+     "path_id": 120777597,
+     "path": "/studio/guides/a1-sheet-layout-ideas",
+     "event": false,
+     "title": "A1 Sheet Layout Ideas for Architecture Students \u00b7 Studio FGA",
+     "max": 2
+    },
+    {
+     "count": 5,
      "path_id": 120263319,
      "path": "studio/click/upload/retryUp",
      "event": true,
@@ -588,6 +596,14 @@
      "path": "studio/click/upload/dropUp",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
+     "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 116838001,
+     "path": "studio/scroll/100",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 100",
      "max": 1
     },
     {
@@ -789,38 +805,22 @@
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 studentBoard",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 124194093,
-     "path": "/styles/regionalism",
-     "event": false,
-     "title": "Critical regionalism in architecture: 255 buildings & photos",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 124168970,
-     "path": "/buildings/nelum-pokuna-mahinda-rajapaksa-theatre",
-     "event": false,
-     "title": "Nelum Pokuna Mahinda Rajapaksa Theatre by Kahawita De Silva",
-     "max": 1
     }
    ],
-   "total": 2252,
+   "total": 2280,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2204,
+     "count": 2230,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 245,
+     "count": 247,
      "ref_scheme": "h"
     },
     {
@@ -850,13 +850,13 @@
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 39,
+     "count": 42,
      "ref_scheme": "c"
     },
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 35,
+     "count": 36,
      "ref_scheme": "g"
     },
     {
@@ -898,8 +898,14 @@
     {
      "id": "tab",
      "name": "tab",
-     "count": 6,
+     "count": 7,
      "ref_scheme": "c"
+    },
+    {
+     "id": "www.facebook.com",
+     "name": "www.facebook.com",
+     "count": 7,
+     "ref_scheme": "h"
     },
     {
      "id": "www.ecosia.org",
@@ -912,12 +918,6 @@
      "name": "perplexity",
      "count": 6,
      "ref_scheme": "c"
-    },
-    {
-     "id": "www.facebook.com",
-     "name": "www.facebook.com",
-     "count": 5,
-     "ref_scheme": "h"
     },
     {
      "id": "wall",
@@ -980,6 +980,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "page",
+     "name": "page",
+     "count": 1,
+     "ref_scheme": "c"
+    },
+    {
      "id": "search.brave.com",
      "name": "search.brave.com",
      "count": 1,
@@ -1029,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3090
+     "count": 3124
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 415
+     "count": 417
     },
     {
      "id": "Firefox",
@@ -1053,17 +1059,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2683
+     "count": 2697
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 307
+     "count": 308
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 228
+     "count": 236
     },
     {
      "id": "Android",
@@ -1073,7 +1079,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 112
+     "count": 125
     },
     {
      "id": "Chrome OS",
@@ -1092,17 +1098,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 830
+     "count": 839
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 289
+     "count": 291
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 260
+     "count": 283
     },
     {
      "id": "BR",
@@ -1157,7 +1163,7 @@
     {
      "id": "ES",
      "name": "Spain",
-     "count": 64
+     "count": 65
     },
     {
      "id": "EC",
@@ -1280,6 +1286,11 @@
      "count": 14
     },
     {
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 13
+    },
+    {
      "id": "MT",
      "name": "Malta",
      "count": 13
@@ -1287,11 +1298,6 @@
     {
      "id": "AE",
      "name": "United Arab Emirates",
-     "count": 12
-    },
-    {
-     "id": "HK",
-     "name": "Hong Kong",
      "count": 12
     },
     {
@@ -1597,7 +1603,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 525
+     "count": 526
     },
     {
      "id": "tablet",
@@ -1607,12 +1613,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2868
+     "count": 2901
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 121
+     "count": 123
     },
     {
      "id": "unknown",
@@ -1627,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3557
+     "count": 3593
     }
    ],
    "more": false
