@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-18T12:27:52+00:00",
+ "fetched_at": "2026-12-18T21:50:34+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7204,
+ "visits_30d": 7214,
  "sections": {
   "pages": {
    "hits": [
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 126,
+     "count": 127,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 119,
+     "count": 120,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 116,
+     "count": 117,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -311,6 +311,14 @@
      "max": 1
     },
     {
+     "count": 9,
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
+    },
+    {
      "count": 8,
      "path_id": 123726865,
      "path": "/types/pavilions",
@@ -356,14 +364,6 @@
      "path": "studio/click/upload/addBrief",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
-     "max": 1
-    },
-    {
-     "count": 8,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
      "max": 1
     },
     {
@@ -440,6 +440,14 @@
     },
     {
      "count": 7,
+     "path_id": 115515870,
+     "path": "/styles/parametric",
+     "event": false,
+     "title": "Parametric architecture: 52 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 7,
      "path_id": 114317607,
      "path": "/ideas/adaptive-reuse",
      "event": false,
@@ -469,14 +477,6 @@
      "event": false,
      "title": "Heritance Kandalama by Geoffrey Bawa: photos & key features",
      "max": 2
-    },
-    {
-     "count": 6,
-     "path_id": 115515870,
-     "path": "/styles/parametric",
-     "event": false,
-     "title": "Parametric architecture: 52 buildings with photos & plans",
-     "max": 1
     },
     {
      "count": 6,
@@ -560,6 +560,14 @@
     },
     {
      "count": 5,
+     "path_id": 121135577,
+     "path": "/studio/guides/architecture-concept-diagram-ideas",
+     "event": false,
+     "title": "Architecture Concept Diagram Ideas: 10 That Work",
+     "max": 1
+    },
+    {
+     "count": 5,
      "path_id": 121047372,
      "path": "/studio/guides/architecture-jury-presentation-tips",
      "event": false,
@@ -604,6 +612,14 @@
      "path": "studio/scroll/100",
      "event": true,
      "title": "Studio \u00b7 scroll \u00b7 100",
+     "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 114347812,
+     "path": "/buildings/cept-university",
+     "event": false,
+     "title": "CEPT University by B. V. Doshi, 1966: photos & key features",
      "max": 1
     },
     {
@@ -776,57 +792,41 @@
     },
     {
      "count": 4,
+     "path_id": 124507342,
+     "path": "building/pantheon",
+     "event": true,
+     "title": "Pantheon",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 124390558,
      "path": "/buildings/looshaus",
      "event": false,
      "title": "Looshaus by Adolf Loos, 1911: photos & key features",
      "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 124369709,
-     "path": "/buildings/commerzbank-tower",
-     "event": false,
-     "title": "Commerzbank Tower by Foster, 1997: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 124357440,
-     "path": "/buildings/copenhill",
-     "event": false,
-     "title": "CopenHill by BIG, 2019: photos, plans & key features",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 124251271,
-     "path": "studio/click/home/studentBoard",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 studentBoard",
-     "max": 1
     }
    ],
-   "total": 2280,
+   "total": 2287,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2230,
+     "count": 2234,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 247,
+     "count": 248,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 242,
+     "count": 244,
      "ref_scheme": "c"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 100,
+     "count": 101,
      "ref_scheme": "g"
     },
     {
@@ -902,15 +902,15 @@
      "ref_scheme": "c"
     },
     {
-     "id": "www.facebook.com",
-     "name": "www.facebook.com",
+     "id": "www.ecosia.org",
+     "name": "www.ecosia.org",
      "count": 7,
      "ref_scheme": "h"
     },
     {
-     "id": "www.ecosia.org",
-     "name": "www.ecosia.org",
-     "count": 6,
+     "id": "www.facebook.com",
+     "name": "www.facebook.com",
+     "count": 7,
      "ref_scheme": "h"
     },
     {
@@ -1035,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3124
+     "count": 3132
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 417
+     "count": 419
     },
     {
      "id": "Firefox",
@@ -1059,22 +1059,22 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2697
+     "count": 2702
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 308
+     "count": 310
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 236
+     "count": 237
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 225
+     "count": 227
     },
     {
      "id": "Linux",
@@ -1098,7 +1098,7 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 839
+     "count": 840
     },
     {
      "id": "SG",
@@ -1108,12 +1108,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 283
+     "count": 284
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 211
+     "count": 212
     },
     {
      "id": "KR",
@@ -1133,12 +1133,12 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 93
+     "count": 94
     },
     {
      "id": "VN",
      "name": "Vietnam",
-     "count": 86
+     "count": 89
     },
     {
      "id": "CO",
@@ -1148,7 +1148,7 @@
     {
      "id": "TR",
      "name": "Turkey",
-     "count": 75
+     "count": 76
     },
     {
      "id": "MX",
@@ -1306,6 +1306,11 @@
      "count": 12
     },
     {
+     "id": "LK",
+     "name": "Sri Lanka",
+     "count": 12
+    },
+    {
      "id": "NP",
      "name": "Nepal",
      "count": 12
@@ -1319,11 +1324,6 @@
      "id": "EE",
      "name": "Estonia",
      "count": 11
-    },
-    {
-     "id": "LK",
-     "name": "Sri Lanka",
-     "count": 10
     },
     {
      "id": "AU",
@@ -1603,7 +1603,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 526
+     "count": 530
     },
     {
      "id": "tablet",
@@ -1613,12 +1613,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2901
+     "count": 2906
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 123
+     "count": 124
     },
     {
      "id": "unknown",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3593
+     "count": 3603
     }
    ],
    "more": false
