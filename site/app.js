@@ -1660,7 +1660,7 @@
   state.booting = false;
 })();
 
-// The AI jury presentation generator: on a computer the button goes straight to Studio FGA (/studio/); on a phone it opens a
+// The AI jury presentation generator: on a computer the button goes straight to Archi Studio (/studio/); on a phone it opens a
 // sheet that leads there. There are two on the wall: one in the name panel, and one in the slim bar that takes over from it
 // (and shows over the map), so it is always in sight (owner, 24 Oct 2026). Pressing either is counted as the event
 // studio/ai-button, and following the sheet's link as studio/ai-link. The address says where it was pressed:
@@ -1670,7 +1670,7 @@
   if (!btns.length || !pop) return;
   const go = pop.querySelector('.ai-go'), phone = () => matchMedia('(max-width: 820px)').matches;
   let from = btns[0];
-  const where = b => 'studio/?ref=' + (b.id === 'aiBtn' ? 'wall' : document.body.classList.contains('mapped') ? 'map' : 'wall-bar');
+  const where = b => 'https://archistudioai.com/?ref=' + (b.id === 'aiBtn' ? 'wall' : document.body.classList.contains('mapped') ? 'map' : 'wall-bar');
   function show(open) {
     pop.hidden = !open; veil.hidden = !open || !phone();
     btns.forEach(b => b.setAttribute('aria-expanded', open && b === from ? 'true' : 'false'));
@@ -1682,7 +1682,7 @@
     go.setAttribute('href', where(b));
     if (phone()) { const again = from === b && !pop.hidden; from = b; return show(!again); }
     if (window.fgaEvent) fgaEvent('studio/ai-button', 'AI Jury Presentation Generator');
-    // Studio FGA opens in a tab of its own, so the wall keeps its place (owner, 13 Nov 2026); a blocked pop-up falls back to this tab
+    // Archi Studio opens in a tab of its own, so the wall keeps its place (owner, 13 Nov 2026); a blocked pop-up falls back to this tab
     const w = window.open(go.href, '_blank'); // not the 'noopener' feature: it makes open() return null, which can't be told from a blocked pop-up
     if (w) { try { w.opener = null; } catch (err) { /* already cross-origin */ } } else setTimeout(() => { location.href = go.href; }, 150);
   }));

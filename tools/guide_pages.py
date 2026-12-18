@@ -30,7 +30,7 @@ def studio_guides():
 def more_guides(up, n=None):
     """A list of Studio FGA's guides; `up` leads from the page to the site root."""
     gs = studio_guides()[:n] if n else studio_guides()
-    return ''.join(f'<li><a href="{up}studio/guides/{g["slug"]}/"><b>{bp.e(g["title"])}</b><span>{bp.e(g["description"])}</span></a></li>'
+    return ''.join(f'<li><a href="https://archistudioai.com/guides/{g["slug"]}/"><b>{bp.e(g["title"])}</b><span>{bp.e(g["description"])}</span></a></li>'
                    for g in gs)
 
 
@@ -66,7 +66,7 @@ def page(g):
                 f'</div><p class="credit">{e(ba["credit"])}</p></section>')
     c = g['cta']
     cta = (f'<aside class="cta-card"><h2>{e(c["h"])}</h2><p>{e(c["p"])}</p>'
-           f'<a class="cta-go" href="{up}{c["href"]}" target="_blank" rel="noopener">{e(c["link"])} →</a></aside>')
+           f'<a class="cta-go" href="{c["href"] if c["href"].startswith("https://") else up + c["href"]}" target="_blank" rel="noopener">{e(c["link"])} →</a></aside>')
     faq = ('<section class="faq"><h2>Questions students ask</h2>' +
            ''.join(f'<details><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in g['faq']) + '</section>')
     ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'], 'description': g['description'], 'url': url,
@@ -91,7 +91,7 @@ def page(g):
             f'<div class="answer"><p class="label">The short answer</p><p>{e(g["answer"])}</p></div>'
             f'{steps}{pics}{cta}{faq}'
             f'<section class="more"><h2>More guides</h2><ul class="guide-list">{more_guides(up, 4)}</ul>'
-            f'<p><a href="{up}studio/guides/">All guides for architecture students →</a></p></section></article></main>\n')
+            f'<p><a href="https://archistudioai.com/guides/">All guides for architecture students →</a></p></section></article></main>\n')
     return head + body + bp.FOOT.format(up=up)
 
 
@@ -109,7 +109,7 @@ def moved(g):
     """A guide folded into another page (owner, 8 Nov 2026: one page per search question). Its address stays alive as a
     redirect: GitHub Pages has no server redirects, so a meta refresh plus a canonical, which Google treats as a move."""
     to, e = g['moved_to'], bp.e
-    url = 'https://findgreatarchitecture.com' + to
+    url = to if to.startswith('https://') else 'https://findgreatarchitecture.com' + to   # Archi Studio's guides moved to archistudioai.com (18 Dec 2026)
     return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'<title>{e(g["title"])} · moved</title>\n<link rel="canonical" href="{e(url)}">\n'

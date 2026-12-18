@@ -173,7 +173,7 @@ def page(g, books):
             f'<div class="answer"><p class="label">The short answer</p><p>{e(g["answer"])}</p></div>'
             f'<nav class="jump" aria-label="Sections">{nav}</nav>'
             f'{secs}<p class="how">{e(g["how"])}</p>'
-            + (('<p class="how">Related: ' + ' · '.join(f'<a href="{up}{e(r["href"])}">{e(r["text"])}</a>' for r in g['related']) + '</p>') if g.get('related') else '')
+            + (('<p class="how">Related: ' + ' · '.join(f'<a href="{e(r["href"] if r["href"].startswith("https://") else up + r["href"])}">{e(r["text"])}</a>' for r in g['related']) + '</p>') if g.get('related') else '')
             + f''
             + (f'<aside class="cta-card"><h2>The whole shelf</h2><p>Every documentary on the site, sorted by kind, each linked to the architects and buildings it shows.</p>'
                f'<a class="cta-go" href="{up}documentaries/">Browse the documentaries →</a></aside>' if films else
