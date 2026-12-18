@@ -85,3 +85,5 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Architecture, IPS Academy | Indore | department or library | no verified address 2026-12-17 (only directory listings that disagree); try again later |
 | School of Architecture, Periyar Maniammai Institute | Thanjavur | department or library | no verified address 2026-12-17 (faculty addresses on pmu.edu, no head of school named); try again later |
 | Kalasalingam School of Architecture | Krishnankoil | department or library | no verified address 2026-12-17 (only aggregator listings); try again later |
+| Faculty of Architecture, Dr. M.G.R. Educational and Research Institute | Chennai | department or library | 2026-12-18 (Dean, Architecture, role address from the university's Academic Research page on drmgrdu.ac.in) |
+| MEASI Academy of Architecture | Chennai | department or library | 2026-12-18 (principal, college address from its Anna University affiliation sheet on annauniv.edu) |
