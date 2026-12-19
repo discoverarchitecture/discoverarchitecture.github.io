@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-19T04:53:33+00:00",
+ "fetched_at": "2026-12-19T11:50:23+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7227,
+ "visits_30d": 7256,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 962,
+     "count": 963,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 123,
+     "count": 125,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 117,
+     "count": 119,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 115,
+     "count": 117,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 4
     },
     {
-     "count": 36,
+     "count": 37,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -135,6 +135,14 @@
      "max": 2
     },
     {
+     "count": 19,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "max": 1
+    },
+    {
      "count": 18,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
@@ -148,14 +156,6 @@
      "path": "studio/scroll/50",
      "event": true,
      "title": "Studio \u00b7 scroll \u00b7 50",
-     "max": 1
-    },
-    {
-     "count": 18,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
      "max": 1
     },
     {
@@ -231,6 +231,14 @@
      "max": 1
     },
     {
+     "count": 13,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
+    },
+    {
      "count": 12,
      "path_id": 118194828,
      "path": "/buildings/barcelona-pavilion",
@@ -245,14 +253,6 @@
      "event": false,
      "title": "Postmodern architecture: 150 buildings with photos & plans",
      "max": 1
-    },
-    {
-     "count": 12,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
     },
     {
      "count": 11,
@@ -807,27 +807,27 @@
      "max": 2
     }
    ],
-   "total": 2248,
+   "total": 2258,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 2195,
+     "count": 2218,
      "ref_scheme": "o"
-    },
-    {
-     "id": "chatgpt.com",
-     "name": "chatgpt.com",
-     "count": 239,
-     "ref_scheme": "c"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 238,
+     "count": 241,
      "ref_scheme": "h"
+    },
+    {
+     "id": "chatgpt.com",
+     "name": "chatgpt.com",
+     "count": 241,
+     "ref_scheme": "c"
     },
     {
      "id": "chatgpt.com",
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 36,
+     "count": 37,
      "ref_scheme": "g"
     },
     {
@@ -1035,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 3060
+     "count": 3080
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 417
+     "count": 426
     },
     {
      "id": "Firefox",
@@ -1059,17 +1059,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2627
+     "count": 2644
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 311
+     "count": 320
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 235
+     "count": 236
     },
     {
      "id": "Android",
@@ -1079,7 +1079,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 132
+     "count": 134
     },
     {
      "name": "",
@@ -1098,17 +1098,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 838
+     "count": 842
+    },
+    {
+     "id": "IN",
+     "name": "India",
+     "count": 293
     },
     {
      "id": "SG",
      "name": "Singapore",
      "count": 279
-    },
-    {
-     "id": "IN",
-     "name": "India",
-     "count": 273
     },
     {
      "id": "BR",
@@ -1191,13 +1191,13 @@
      "count": 46
     },
     {
-     "id": "IT",
-     "name": "Italy",
-     "count": 44
-    },
-    {
      "id": "JP",
      "name": "Japan",
+     "count": 45
+    },
+    {
+     "id": "IT",
+     "name": "Italy",
      "count": 44
     },
     {
@@ -1211,14 +1211,14 @@
      "count": 36
     },
     {
-     "id": "VE",
-     "name": "Venezuela",
+     "id": "MY",
+     "name": "Malaysia",
      "count": 34
     },
     {
-     "id": "MY",
-     "name": "Malaysia",
-     "count": 33
+     "id": "VE",
+     "name": "Venezuela",
+     "count": 34
     },
     {
      "id": "NL",
@@ -1271,6 +1271,11 @@
      "count": 14
     },
     {
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 14
+    },
+    {
      "id": "MD",
      "name": "Republic of Moldova",
      "count": 14
@@ -1281,11 +1286,6 @@
      "count": 14
     },
     {
-     "id": "HK",
-     "name": "Hong Kong",
-     "count": 13
-    },
-    {
      "id": "MT",
      "name": "Malta",
      "count": 13
@@ -1293,6 +1293,11 @@
     {
      "id": "AE",
      "name": "United Arab Emirates",
+     "count": 12
+    },
+    {
+     "id": "KH",
+     "name": "Cambodia",
      "count": 12
     },
     {
@@ -1308,11 +1313,6 @@
     {
      "id": "EE",
      "name": "Estonia",
-     "count": 11
-    },
-    {
-     "id": "KH",
-     "name": "Cambodia",
      "count": 11
     },
     {
@@ -1436,6 +1436,11 @@
      "count": 3
     },
     {
+     "id": "BH",
+     "name": "Bahrain",
+     "count": 3
+    },
+    {
      "id": "CL",
      "name": "Chile",
      "count": 3
@@ -1469,11 +1474,6 @@
      "id": "SK",
      "name": "Slovakia",
      "count": 3
-    },
-    {
-     "id": "BH",
-     "name": "Bahrain",
-     "count": 2
     },
     {
      "id": "LB",
@@ -1603,17 +1603,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 526
+     "count": 535
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 42
+     "count": 43
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 2838
+     "count": 2857
     },
     {
      "id": "desktophd",
@@ -1633,7 +1633,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3529
+     "count": 3558
     }
    ],
    "more": false

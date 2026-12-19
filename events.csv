@@ -1075,7 +1075,12 @@ day,path,count
 2026-12-18,studio/video/ended,1
 2026-12-18,studio/video/play,1
 2026-12-19,/play,1
-2026-12-19,/studio,1
+2026-12-19,/studio,3
 2026-12-19,/studio/guides/architecture-presentation-board-templates,1
-2026-12-19,studio/flow/paywall,1
-2026-12-19,studio/screen/home,1
+2026-12-19,/studio/guides/hand-sketching-for-architecture-students,1
+2026-12-19,map/open,1
+2026-12-19,search/none/iimb,1
+2026-12-19,studio/click/home/start,1
+2026-12-19,studio/flow/paywall,3
+2026-12-19,studio/screen/home,3
+2026-12-19,studio/screen/upload,1
