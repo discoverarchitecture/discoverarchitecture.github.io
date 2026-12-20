@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-20T04:42:49+00:00",
+ "fetched_at": "2026-12-20T11:56:45+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7303,
+ "visits_30d": 7330,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 629,
+     "count": 631,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 123,
+     "count": 126,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 118,
+     "count": 121,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 117,
+     "count": 120,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 4
     },
     {
-     "count": 37,
+     "count": 38,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 34,
+     "count": 35,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 28,
+     "count": 29,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -63,7 +63,7 @@
      "max": 2
     },
     {
-     "count": 26,
+     "count": 27,
      "path_id": 117976633,
      "path": "studio/screen/q",
      "event": true,
@@ -87,7 +87,7 @@
      "max": 2
     },
     {
-     "count": 22,
+     "count": 23,
      "path_id": 118826722,
      "path": "studio/screen/price",
      "event": true,
@@ -95,7 +95,7 @@
      "max": 1
     },
     {
-     "count": 22,
+     "count": 23,
      "path_id": 117976689,
      "path": "studio/click/q/qnext",
      "event": true,
@@ -119,20 +119,20 @@
      "max": 1
     },
     {
+     "count": 20,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "max": 1
+    },
+    {
      "count": 19,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
      "title": "Studio \u00b7 files \u00b7 home",
      "max": 2
-    },
-    {
-     "count": 19,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
-     "max": 1
     },
     {
      "count": 18,
@@ -167,6 +167,14 @@
      "max": 1
     },
     {
+     "count": 16,
+     "path_id": 116837291,
+     "path": "studio/scroll/50",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 50",
+     "max": 1
+    },
+    {
      "count": 15,
      "path_id": 121730660,
      "path": "studio/click/q/chip",
@@ -188,14 +196,6 @@
      "path": "studio/typed/q",
      "event": true,
      "title": "Studio \u00b7 typed \u00b7 q",
-     "max": 1
-    },
-    {
-     "count": 15,
-     "path_id": 116837291,
-     "path": "studio/scroll/50",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 50",
      "max": 1
     },
     {
@@ -231,19 +231,19 @@
      "max": 1
     },
     {
+     "count": 12,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
      "count": 11,
      "path_id": 113751701,
      "path": "/styles/postmodernism",
      "event": false,
      "title": "Postmodern architecture: 150 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 11,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -287,19 +287,19 @@
      "max": 1
     },
     {
+     "count": 10,
+     "path_id": 116837478,
+     "path": "studio/scroll/75",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 75",
+     "max": 1
+    },
+    {
      "count": 9,
      "path_id": 116902096,
      "path": "/buildings/baron-empain-palace",
      "event": false,
      "title": "Baron Empain Palace by Alexandre Marcel: photos",
-     "max": 1
-    },
-    {
-     "count": 9,
-     "path_id": 116837478,
-     "path": "studio/scroll/75",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 75",
      "max": 1
     },
     {
@@ -807,14 +807,14 @@
      "max": 1
     }
    ],
-   "total": 1891,
+   "total": 1912,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1769,
+     "count": 1780,
      "ref_scheme": "o"
     },
     {
@@ -832,7 +832,7 @@
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 164,
+     "count": 165,
      "ref_scheme": "h"
     },
     {
@@ -868,7 +868,7 @@
     {
      "id": "Yandex",
      "name": "Yandex",
-     "count": 17,
+     "count": 18,
      "ref_scheme": "g"
     },
     {
@@ -892,7 +892,7 @@
     {
      "id": "tab",
      "name": "tab",
-     "count": 7,
+     "count": 8,
      "ref_scheme": "c"
     },
     {
@@ -924,6 +924,12 @@
      "name": "guides-top",
      "count": 5,
      "ref_scheme": "c"
+    },
+    {
+     "id": "com.linkedin.android",
+     "name": "com.linkedin.android",
+     "count": 4,
+     "ref_scheme": "o"
     },
     {
      "id": "ig",
@@ -1029,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2596
+     "count": 2621
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 420
+     "count": 422
     },
     {
      "id": "Firefox",
@@ -1053,17 +1059,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2166
+     "count": 2181
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 332
+     "count": 334
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 227
+     "count": 235
     },
     {
      "id": "macOS",
@@ -1073,7 +1079,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 134
+     "count": 136
     },
     {
      "name": "",
@@ -1087,12 +1093,12 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 635
+     "count": 637
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 277
+     "count": 285
     },
     {
      "id": "SG",
@@ -1245,6 +1251,11 @@
      "count": 21
     },
     {
+     "id": "AT",
+     "name": "Austria",
+     "count": 20
+    },
+    {
      "id": "BD",
      "name": "Bangladesh",
      "count": 19
@@ -1270,14 +1281,14 @@
      "count": 13
     },
     {
-     "id": "MT",
-     "name": "Malta",
+     "id": "KE",
+     "name": "Kenya",
      "count": 13
     },
     {
-     "id": "KE",
-     "name": "Kenya",
-     "count": 12
+     "id": "MT",
+     "name": "Malta",
+     "count": 13
     },
     {
      "id": "KH",
@@ -1305,6 +1316,11 @@
      "count": 10
     },
     {
+     "id": "TH",
+     "name": "Thailand",
+     "count": 9
+    },
+    {
      "id": "AU",
      "name": "Australia",
      "count": 8
@@ -1318,16 +1334,6 @@
      "id": "TN",
      "name": "Tunisia",
      "count": 8
-    },
-    {
-     "id": "TH",
-     "name": "Thailand",
-     "count": 7
-    },
-    {
-     "id": "AT",
-     "name": "Austria",
-     "count": 6
     },
     {
      "id": "IE",
@@ -1592,7 +1598,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 552
+     "count": 560
     },
     {
      "id": "tablet",
@@ -1602,12 +1608,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2353
+     "count": 2358
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 122
+     "count": 136
     },
     {
      "id": "unknown",
@@ -1622,7 +1628,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3068
+     "count": 3095
     }
    ],
    "more": false
