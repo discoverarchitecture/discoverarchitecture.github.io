@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T11:56:45+00:00",
+ "fetched_at": "2026-12-20T17:08:51+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7330,
+ "visits_30d": 7335,
  "sections": {
   "pages": {
    "hits": [
@@ -814,13 +814,13 @@
    "stats": [
     {
      "name": "",
-     "count": 1780,
+     "count": 1782,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 240,
+     "count": 243,
      "ref_scheme": "h"
     },
     {
@@ -1035,7 +1035,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2621
+     "count": 2626
     },
     {
      "id": "Safari",
@@ -1059,7 +1059,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2181
+     "count": 2184
     },
     {
      "id": "iOS",
@@ -1074,12 +1074,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 208
+     "count": 209
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 136
+     "count": 137
     },
     {
      "name": "",
@@ -1093,7 +1093,7 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 637
+     "count": 638
     },
     {
      "id": "IN",
@@ -1111,14 +1111,14 @@
      "count": 164
     },
     {
-     "id": "KR",
-     "name": "South Korea",
+     "id": "GB",
+     "name": "United Kingdom",
      "count": 121
     },
     {
-     "id": "GB",
-     "name": "United Kingdom",
-     "count": 120
+     "id": "KR",
+     "name": "South Korea",
+     "count": 121
     },
     {
      "id": "UZ",
@@ -1148,7 +1148,7 @@
     {
      "id": "CO",
      "name": "Colombia",
-     "count": 55
+     "count": 56
     },
     {
      "id": "ES",
@@ -1218,7 +1218,7 @@
     {
      "id": "FR",
      "name": "France",
-     "count": 29
+     "count": 30
     },
     {
      "id": "SA",
@@ -1608,7 +1608,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2358
+     "count": 2363
     },
     {
      "id": "desktophd",
@@ -1628,7 +1628,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3095
+     "count": 3100
     }
    ],
    "more": false
