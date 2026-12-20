@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-20T17:08:51+00:00",
+ "fetched_at": "2026-12-20T21:25:03+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7335,
+ "visits_30d": 7379,
  "sections": {
   "pages": {
    "hits": [
@@ -15,7 +15,7 @@
      "max": 29
     },
     {
-     "count": 126,
+     "count": 128,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 121,
+     "count": 123,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 120,
+     "count": 122,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 4
     },
     {
-     "count": 38,
+     "count": 40,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 29,
+     "count": 31,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -63,7 +63,7 @@
      "max": 2
     },
     {
-     "count": 27,
+     "count": 29,
      "path_id": 117976633,
      "path": "studio/screen/q",
      "event": true,
@@ -71,12 +71,28 @@
      "max": 3
     },
     {
-     "count": 24,
+     "count": 26,
      "path_id": 117976651,
      "path": "studio/click/q/pick",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 pick",
      "max": 2
+    },
+    {
+     "count": 25,
+     "path_id": 118826722,
+     "path": "studio/screen/price",
+     "event": true,
+     "title": "Studio \u00b7 screen \u00b7 price",
+     "max": 1
+    },
+    {
+     "count": 25,
+     "path_id": 117976689,
+     "path": "studio/click/q/qnext",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
+     "max": 1
     },
     {
      "count": 23,
@@ -88,18 +104,18 @@
     },
     {
      "count": 23,
-     "path_id": 118826722,
-     "path": "studio/screen/price",
+     "path_id": 117976607,
+     "path": "studio/files/upload",
      "event": true,
-     "title": "Studio \u00b7 screen \u00b7 price",
+     "title": "Studio \u00b7 files \u00b7 upload",
      "max": 1
     },
     {
-     "count": 23,
-     "path_id": 117976689,
-     "path": "studio/click/q/qnext",
+     "count": 22,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
      "max": 1
     },
     {
@@ -111,19 +127,11 @@
      "max": 2
     },
     {
-     "count": 21,
-     "path_id": 117976607,
-     "path": "studio/files/upload",
-     "event": true,
-     "title": "Studio \u00b7 files \u00b7 upload",
-     "max": 1
-    },
-    {
      "count": 20,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
+     "path_id": 117976564,
+     "path": "studio/click/upload/add",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 add",
      "max": 1
     },
     {
@@ -133,14 +141,6 @@
      "event": true,
      "title": "Studio \u00b7 files \u00b7 home",
      "max": 2
-    },
-    {
-     "count": 18,
-     "path_id": 117976564,
-     "path": "studio/click/upload/add",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 add",
-     "max": 1
     },
     {
      "count": 18,
@@ -156,6 +156,22 @@
      "path": "/studio/guides/architecture-presentation-board-templates",
      "event": false,
      "title": "Architecture Presentation Board Templates, Explained",
+     "max": 1
+    },
+    {
+     "count": 17,
+     "path_id": 117976646,
+     "path": "studio/typed/q",
+     "event": true,
+     "title": "Studio \u00b7 typed \u00b7 q",
+     "max": 1
+    },
+    {
+     "count": 16,
+     "path_id": 121730660,
+     "path": "studio/click/q/chip",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 chip",
      "max": 1
     },
     {
@@ -176,10 +192,18 @@
     },
     {
      "count": 15,
-     "path_id": 121730660,
-     "path": "studio/click/q/chip",
+     "path_id": 123822273,
+     "path": "studio/click/q/focus",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 chip",
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 focus",
+     "max": 1
+    },
+    {
+     "count": 15,
+     "path_id": 121730585,
+     "path": "studio/readcard/questions",
+     "event": true,
+     "title": "Studio: title block asked",
      "max": 1
     },
     {
@@ -188,30 +212,6 @@
      "path": "studio/video/play",
      "event": true,
      "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
-     "count": 15,
-     "path_id": 117976646,
-     "path": "studio/typed/q",
-     "event": true,
-     "title": "Studio \u00b7 typed \u00b7 q",
-     "max": 1
-    },
-    {
-     "count": 14,
-     "path_id": 123822273,
-     "path": "studio/click/q/focus",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 focus",
-     "max": 1
-    },
-    {
-     "count": 14,
-     "path_id": 121730585,
-     "path": "studio/readcard/questions",
-     "event": true,
-     "title": "Studio: title block asked",
      "max": 1
     },
     {
@@ -232,11 +232,27 @@
     },
     {
      "count": 12,
+     "path_id": 121452455,
+     "path": "studio/making/jury",
+     "event": true,
+     "title": "Studio: making jury",
+     "max": 1
+    },
+    {
+     "count": 12,
      "path_id": 113702981,
      "path": "studio/ai-button",
      "event": true,
      "title": "AI jury presentation generator",
      "max": 1
+    },
+    {
+     "count": 11,
+     "path_id": 121837676,
+     "path": "studio/readcard/card",
+     "event": true,
+     "title": "Studio: title block read from the sheets",
+     "max": 2
     },
     {
      "count": 11,
@@ -253,22 +269,6 @@
      "event": true,
      "title": "Map opened",
      "max": 2
-    },
-    {
-     "count": 10,
-     "path_id": 121837676,
-     "path": "studio/readcard/card",
-     "event": true,
-     "title": "Studio: title block read from the sheets",
-     "max": 2
-    },
-    {
-     "count": 10,
-     "path_id": 121452455,
-     "path": "studio/making/jury",
-     "event": true,
-     "title": "Studio: making jury",
-     "max": 1
     },
     {
      "count": 10,
@@ -292,6 +292,22 @@
      "path": "studio/scroll/75",
      "event": true,
      "title": "Studio \u00b7 scroll \u00b7 75",
+     "max": 1
+    },
+    {
+     "count": 9,
+     "path_id": 121452674,
+     "path": "studio/click/price/tier",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 price \u00b7 tier",
+     "max": 1
+    },
+    {
+     "count": 9,
+     "path_id": 117976873,
+     "path": "studio/click/upload/addBrief",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
      "max": 1
     },
     {
@@ -320,10 +336,10 @@
     },
     {
      "count": 8,
-     "path_id": 121452674,
-     "path": "studio/click/price/tier",
+     "path_id": 121837949,
+     "path": "studio/click/q/rcYes",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 price \u00b7 tier",
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 rcYes",
      "max": 1
     },
     {
@@ -336,10 +352,10 @@
     },
     {
      "count": 8,
-     "path_id": 117976873,
-     "path": "studio/click/upload/addBrief",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
+     "path_id": 120236433,
+     "path": "/buildings/uea-ziggurats",
+     "event": false,
+     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
      "max": 1
     },
     {
@@ -392,22 +408,6 @@
     },
     {
      "count": 7,
-     "path_id": 121837949,
-     "path": "studio/click/q/rcYes",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 rcYes",
-     "max": 1
-    },
-    {
-     "count": 7,
-     "path_id": 120236433,
-     "path": "/buildings/uea-ziggurats",
-     "event": false,
-     "title": "University of East Anglia Ziggurats by Denys Lasdun: photos",
-     "max": 1
-    },
-    {
-     "count": 7,
      "path_id": 115515870,
      "path": "/styles/parametric",
      "event": false,
@@ -432,10 +432,34 @@
     },
     {
      "count": 6,
+     "path_id": 125308087,
+     "path": "studio/screen/making",
+     "event": true,
+     "title": "Studio \u00b7 screen \u00b7 making",
+     "max": 1
+    },
+    {
+     "count": 6,
      "path_id": 125307296,
      "path": "studio/click/q/cmode",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 cmode",
+     "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 123813595,
+     "path": "studio/click/q/button",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 button",
+     "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 121452684,
+     "path": "studio/click/price/pay",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 price \u00b7 pay",
      "max": 1
     },
     {
@@ -520,26 +544,10 @@
     },
     {
      "count": 5,
-     "path_id": 125308087,
-     "path": "studio/screen/making",
+     "path_id": 121452711,
+     "path": "studio/checkout",
      "event": true,
-     "title": "Studio \u00b7 screen \u00b7 making",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 123813595,
-     "path": "studio/click/q/button",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 button",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 121452684,
-     "path": "studio/click/price/pay",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 price \u00b7 pay",
+     "title": "Studio: Pay pressed",
      "max": 1
     },
     {
@@ -768,18 +776,18 @@
     },
     {
      "count": 4,
-     "path_id": 121593407,
-     "path": "studio/making/review",
+     "path_id": 121744375,
+     "path": "studio/checkout/overlay-open",
      "event": true,
-     "title": "Studio: making review",
+     "title": "Studio: checkout overlay opened",
      "max": 1
     },
     {
      "count": 4,
-     "path_id": 121452711,
-     "path": "studio/checkout",
+     "path_id": 121593407,
+     "path": "studio/making/review",
      "event": true,
-     "title": "Studio: Pay pressed",
+     "title": "Studio: making review",
      "max": 1
     },
     {
@@ -797,17 +805,9 @@
      "event": false,
      "title": "Sendai Mediatheque by Toyo Ito: photos, plans & key features",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 120261319,
-     "path": "studio/typed/home",
-     "event": true,
-     "title": "Studio \u00b7 typed \u00b7 home",
-     "max": 1
     }
    ],
-   "total": 1912,
+   "total": 1952,
    "more": true
   },
   "referrers": {
@@ -820,19 +820,19 @@
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 243,
+     "count": 267,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 232,
+     "count": 233,
      "ref_scheme": "c"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 165,
+     "count": 180,
      "ref_scheme": "h"
     },
     {
@@ -844,7 +844,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 65,
+     "count": 66,
      "ref_scheme": "h"
     },
     {
@@ -856,19 +856,19 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 37,
+     "count": 38,
      "ref_scheme": "g"
     },
     {
      "id": "checkout.dodopayments.com",
      "name": "checkout.dodopayments.com",
-     "count": 20,
+     "count": 21,
      "ref_scheme": "h"
     },
     {
      "id": "Yandex",
      "name": "Yandex",
-     "count": 18,
+     "count": 19,
      "ref_scheme": "g"
     },
     {
@@ -1035,12 +1035,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2626
+     "count": 2669
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 422
+     "count": 423
     },
     {
      "id": "Firefox",
@@ -1059,12 +1059,12 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 2184
+     "count": 2227
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 334
+     "count": 335
     },
     {
      "id": "Android",
@@ -1113,7 +1113,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 121
+     "count": 123
     },
     {
      "id": "KR",
@@ -1231,6 +1231,11 @@
      "count": 28
     },
     {
+     "id": "BG",
+     "name": "Bulgaria",
+     "count": 27
+    },
+    {
      "id": "IR",
      "name": "Iran",
      "count": 25
@@ -1238,7 +1243,7 @@
     {
      "id": "RU",
      "name": "Russia",
-     "count": 22
+     "count": 23
     },
     {
      "id": "VE",
@@ -1259,6 +1264,11 @@
      "id": "BD",
      "name": "Bangladesh",
      "count": 19
+    },
+    {
+     "id": "AZ",
+     "name": "Azerbaijan",
+     "count": 16
     },
     {
      "id": "CN",
@@ -1416,11 +1426,6 @@
      "count": 4
     },
     {
-     "id": "BG",
-     "name": "Bulgaria",
-     "count": 3
-    },
-    {
      "id": "BH",
      "name": "Bahrain",
      "count": 3
@@ -1463,6 +1468,11 @@
     {
      "id": "CL",
      "name": "Chile",
+     "count": 2
+    },
+    {
+     "id": "DK",
+     "name": "Denmark",
      "count": 2
     },
     {
@@ -1513,11 +1523,6 @@
     {
      "id": "CI",
      "name": "Ivory Coast",
-     "count": 1
-    },
-    {
-     "id": "DK",
-     "name": "Denmark",
      "count": 1
     },
     {
@@ -1584,11 +1589,6 @@
      "id": "PA",
      "name": "Panama",
      "count": 1
-    },
-    {
-     "id": "PS",
-     "name": "Palestine",
-     "count": 1
     }
    ],
    "more": true
@@ -1598,7 +1598,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 560
+     "count": 561
     },
     {
      "id": "tablet",
@@ -1608,7 +1608,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 2363
+     "count": 2406
     },
     {
      "id": "desktophd",
@@ -1628,7 +1628,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 3100
+     "count": 3144
     }
    ],
    "more": false
