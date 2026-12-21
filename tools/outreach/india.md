@@ -87,3 +87,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Kalasalingam School of Architecture | Krishnankoil | department or library | no verified address 2026-12-17 (only aggregator listings); try again later |
 | Faculty of Architecture, Dr. M.G.R. Educational and Research Institute | Chennai | department or library | 2026-12-18 (Dean, Architecture, role address from the university's Academic Research page on drmgrdu.ac.in) |
 | MEASI Academy of Architecture | Chennai | department or library | 2026-12-18 (principal, college address from its Anna University affiliation sheet on annauniv.edu) |
+| Department of Architecture and Planning, Indira Gandhi Delhi Technical University for Women | New Delhi | department or library | 2026-12-21 (head of department, role address from the Council of Architecture approved-institutions list on education.gov.in; head named on igdtuw.ac.in) |
+| Brick School of Architecture (SMEF) | Pune | department or library | 2026-12-21 (principal, college address from Savitribai Phule Pune University's college directory on unipune.ac.in) |
+| Department of Architecture and Town Planning, MBM University | Jodhpur | department or library | no verified address 2026-12-21 (only an old JNVU-domain address in a 2021 brochure); try again later |
+| Pillai College of Architecture | New Panvel, Navi Mumbai | department or library | no verified address 2026-12-21 (only a third-party address); try again later |
