@@ -1112,7 +1112,10 @@ day,path,count
 2026-12-20,studio/typed/home,1
 2026-12-20,studio/typed/q,1
 2026-12-20,studio/video/play,1
-2026-12-21,/studio,1
+2026-12-21,/play,1
+2026-12-21,/studio,2
+2026-12-21,map/open,1
+2026-12-21,studio/ai-button,1
 2026-12-21,studio/checkout,1
 2026-12-21,studio/click/home/start,1
 2026-12-21,studio/click/price/pay,1
@@ -1123,12 +1126,13 @@ day,path,count
 2026-12-21,studio/click/q/qnext,1
 2026-12-21,studio/click/upload/add,1
 2026-12-21,studio/files/upload,1
-2026-12-21,studio/flow/paywall,1
+2026-12-21,studio/flow/paywall,2
 2026-12-21,studio/making/jury,1
 2026-12-21,studio/readcard/card,1
-2026-12-21,studio/screen/home,1
+2026-12-21,studio/screen/home,2
 2026-12-21,studio/screen/making,1
 2026-12-21,studio/screen/price,1
 2026-12-21,studio/screen/q,1
 2026-12-21,studio/screen/upload,1
+2026-12-21,studio/scroll/25,1
 2026-12-21,studio/typed/q,1
