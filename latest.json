@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-22T13:50:56+00:00",
+ "fetched_at": "2026-12-22T22:55:35+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7503,
+ "visits_30d": 7527,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 198,
+     "count": 199,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 131,
+     "count": 132,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 126,
+     "count": 127,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 125,
+     "count": 126,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 4
     },
     {
-     "count": 41,
+     "count": 42,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 32,
+     "count": 33,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -63,7 +63,7 @@
      "max": 2
     },
     {
-     "count": 30,
+     "count": 31,
      "path_id": 117976633,
      "path": "studio/screen/q",
      "event": true,
@@ -96,19 +96,19 @@
     },
     {
      "count": 24,
-     "path_id": 117976607,
-     "path": "studio/files/upload",
-     "event": true,
-     "title": "Studio \u00b7 files \u00b7 upload",
-     "max": 1
-    },
-    {
-     "count": 23,
      "path_id": 119289179,
      "path": "studio/click/home/hpick",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
      "max": 2
+    },
+    {
+     "count": 24,
+     "path_id": 117976607,
+     "path": "studio/files/upload",
+     "event": true,
+     "title": "Studio \u00b7 files \u00b7 upload",
+     "max": 1
     },
     {
      "count": 23,
@@ -128,18 +128,18 @@
     },
     {
      "count": 20,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
-    },
-    {
-     "count": 19,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
      "title": "Studio \u00b7 files \u00b7 home",
+     "max": 2
+    },
+    {
+     "count": 20,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
      "max": 2
     },
     {
@@ -247,12 +247,28 @@
      "max": 1
     },
     {
+     "count": 12,
+     "path_id": 118194828,
+     "path": "/buildings/barcelona-pavilion",
+     "event": false,
+     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
+     "max": 2
+    },
+    {
      "count": 11,
      "path_id": 121837676,
      "path": "studio/readcard/card",
      "event": true,
      "title": "Studio: title block read from the sheets",
      "max": 2
+    },
+    {
+     "count": 11,
+     "path_id": 117976873,
+     "path": "studio/click/upload/addBrief",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
+     "max": 1
     },
     {
      "count": 11,
@@ -269,22 +285,6 @@
      "event": true,
      "title": "Map opened",
      "max": 2
-    },
-    {
-     "count": 10,
-     "path_id": 118194828,
-     "path": "/buildings/barcelona-pavilion",
-     "event": false,
-     "title": "Barcelona Pavilion by Mies van der Rohe: photos & plans",
-     "max": 2
-    },
-    {
-     "count": 10,
-     "path_id": 117976873,
-     "path": "studio/click/upload/addBrief",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
-     "max": 1
     },
     {
      "count": 10,
@@ -807,26 +807,26 @@
      "max": 1
     }
    ],
-   "total": 1545,
+   "total": 1557,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1236,
+     "count": 1252,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 271,
+     "count": 274,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 222,
+     "count": 223,
      "ref_scheme": "c"
     },
     {
@@ -838,19 +838,19 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 74,
+     "count": 75,
      "ref_scheme": "g"
     },
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 70,
+     "count": 71,
      "ref_scheme": "h"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 41,
+     "count": 42,
      "ref_scheme": "c"
     },
     {
@@ -896,16 +896,16 @@
      "ref_scheme": "c"
     },
     {
+     "id": "www.ecosia.org",
+     "name": "www.ecosia.org",
+     "count": 9,
+     "ref_scheme": "h"
+    },
+    {
      "id": "ig",
      "name": "ig",
      "count": 8,
      "ref_scheme": "c"
-    },
-    {
-     "id": "www.ecosia.org",
-     "name": "www.ecosia.org",
-     "count": 8,
-     "ref_scheme": "h"
     },
     {
      "id": "l.instagram.com",
@@ -1047,7 +1047,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2104
+     "count": 2127
     },
     {
      "id": "Safari",
@@ -1057,7 +1057,7 @@
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 68
+     "count": 69
     },
     {
      "name": "",
@@ -1071,7 +1071,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1664
+     "count": 1671
     },
     {
      "id": "iOS",
@@ -1081,17 +1081,17 @@
     {
      "id": "Android",
      "name": "Android",
-     "count": 245
+     "count": 257
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 223
+     "count": 224
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 140
+     "count": 144
     }
    ],
    "more": false
@@ -1101,17 +1101,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 392
+     "count": 396
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 321
+     "count": 323
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 255
+     "count": 257
     },
     {
      "id": "KR",
@@ -1126,7 +1126,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 108
+     "count": 109
     },
     {
      "id": "UZ",
@@ -1151,7 +1151,7 @@
     {
      "id": "EG",
      "name": "Egypt",
-     "count": 52
+     "count": 53
     },
     {
      "id": "MX",
@@ -1174,6 +1174,11 @@
      "count": 43
     },
     {
+     "id": "NL",
+     "name": "Netherlands",
+     "count": 42
+    },
+    {
      "id": "IT",
      "name": "Italy",
      "count": 41
@@ -1187,11 +1192,6 @@
      "id": "IQ",
      "name": "Iraq",
      "count": 34
-    },
-    {
-     "id": "NL",
-     "name": "Netherlands",
-     "count": 32
     },
     {
      "id": "CA",
@@ -1244,13 +1244,13 @@
      "count": 22
     },
     {
-     "id": "AT",
-     "name": "Austria",
-     "count": 20
-    },
-    {
      "id": "MY",
      "name": "Malaysia",
+     "count": 21
+    },
+    {
+     "id": "AT",
+     "name": "Austria",
      "count": 20
     },
     {
@@ -1279,6 +1279,11 @@
      "count": 13
     },
     {
+     "id": "AE",
+     "name": "United Arab Emirates",
+     "count": 12
+    },
+    {
      "id": "HK",
      "name": "Hong Kong",
      "count": 12
@@ -1297,11 +1302,6 @@
      "id": "KH",
      "name": "Cambodia",
      "count": 11
-    },
-    {
-     "id": "AE",
-     "name": "United Arab Emirates",
-     "count": 10
     },
     {
      "id": "IL",
@@ -1409,6 +1409,11 @@
      "count": 4
     },
     {
+     "id": "TW",
+     "name": "Taiwan",
+     "count": 4
+    },
+    {
      "id": "VE",
      "name": "Venezuela",
      "count": 4
@@ -1441,11 +1446,6 @@
     {
      "id": "SD",
      "name": "Sudan",
-     "count": 3
-    },
-    {
-     "id": "TW",
-     "name": "Taiwan",
      "count": 3
     },
     {
@@ -1571,7 +1571,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 573
+     "count": 585
     },
     {
      "id": "tablet",
@@ -1581,7 +1581,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1850
+     "count": 1861
     },
     {
      "id": "desktophd",
@@ -1591,7 +1591,7 @@
     {
      "id": "unknown",
      "name": "",
-     "count": 0
+     "count": 1
     }
    ],
    "more": false
@@ -1601,7 +1601,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2610
+     "count": 2634
     }
    ],
    "more": false
