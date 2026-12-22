@@ -54,6 +54,11 @@ when more than 30% of the sitemap is indexed.
 Paste each address into the search bar at the top of Search Console, wait, press **Request indexing**. Ten a
 day (Google's limit). Architect pages and the write-up buildings in `request_indexing.md` come after these.
 
+New pages (the daily SEO page goes on top of this list the day it is published; request these first):
+- [ ] https://findgreatarchitecture.com/books/architecture-theory-books/ (reading list, 17 Dec)
+- [ ] https://findgreatarchitecture.com/books/louis-kahn/ (reading list, 16 Dec)
+- [ ] https://findgreatarchitecture.com/books/le-corbusier/ (reading list, 15 Dec)
+
 Day 1:
 - [ ] https://findgreatarchitecture.com/guides/a1-presentation-board/ (guide, never seen by Google)
 - [ ] https://findgreatarchitecture.com/guides/precedent-study/ (guide, never seen by Google)
