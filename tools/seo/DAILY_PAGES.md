@@ -48,7 +48,7 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
 | 5 | Books on Zaha Hadid | /books/zaha-hadid/ | Skipped 17 Dec 2026: only 6 books on the shelf (needs 8); retry when the books chat adds more |
 | 6 | Books on Tadao Ando | /books/tadao-ando/ | Skipped 17 Dec 2026: only 4 books on the shelf (needs 8); retry when the books chat adds more |
 | 7 | Architecture theory books | /books/architecture-theory-books/ | Done 17 Dec 2026 |
-| 8 | Books on brutalism | /books/brutalism/ | |
+| 8 | Books on brutalism | /books/brutalism/ | Done 22 Dec 2026 |
 | 9 | Documentaries about famous architects | /documentaries/about-architects/ | |
 | 10 | Architecture documentaries you can watch free | /documentaries/free-architecture-documentaries/ | Only with at least 6 free films with checked dates |
 | 11 | Books on Frank Lloyd Wright | /books/frank-lloyd-wright/ | |

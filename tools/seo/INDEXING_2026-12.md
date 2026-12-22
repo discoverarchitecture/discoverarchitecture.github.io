@@ -55,6 +55,7 @@ Paste each address into the search bar at the top of Search Console, wait, press
 day (Google's limit). Architect pages and the write-up buildings in `request_indexing.md` come after these.
 
 New pages (the daily SEO page goes on top of this list the day it is published; request these first):
+- [ ] https://findgreatarchitecture.com/books/brutalism/ (reading list, 22 Dec)
 - [ ] https://findgreatarchitecture.com/books/architecture-theory-books/ (reading list, 17 Dec)
 - [ ] https://findgreatarchitecture.com/books/louis-kahn/ (reading list, 16 Dec)
 - [ ] https://findgreatarchitecture.com/books/le-corbusier/ (reading list, 15 Dec)

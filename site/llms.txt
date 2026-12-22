@@ -77,6 +77,9 @@ Practical guides for architecture students, written by an architect (CEPT Univer
   an architect and grouped by the argument each joined (anthologies, the classical rules, modernism, the break with
   modernism, place and the senses, design as a system, since the 1980s). Start with two anthologies: Mallgrave's
   Architectural Theory and Hays's Architecture Theory since 1968.
+- [Books on brutalism](https://findgreatarchitecture.com/books/brutalism/): 30 books chosen by an architect and grouped
+  by use (what brutalism is, the ideas of Banham and the Smithsons, world surveys and photographs, Britain, the United
+  States, Le Corbusier and béton brut, Latin America and New Zealand). Start with Barnabas Calder's Raw Concrete.
 
 ## Browse buildings
 
