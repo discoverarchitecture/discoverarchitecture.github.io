@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-21T12:14:35+00:00",
+ "fetched_at": "2026-12-22T11:59:52+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-24",
- "end": "2026-12-21",
+ "start": "2026-11-25",
+ "end": "2026-12-22",
  "web": {
   "total": {
-   "clicks": 5,
-   "impressions": 101,
-   "ctr": 0.0495,
-   "position": 50.8
+   "clicks": 3,
+   "impressions": 96,
+   "ctr": 0.0312,
+   "position": 52.3
   },
   "queries": [
    {
@@ -57,9 +57,9 @@
    {
     "query": "greatbuildings",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 96.3
+    "position": 97
    },
    {
     "query": "mode gakuen cocoon tower",
@@ -93,10 +93,17 @@
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
-    "clicks": 5,
-    "impressions": 19,
-    "ctr": 0.2632,
-    "position": 33.9
+    "clicks": 3,
+    "impressions": 14,
+    "ctr": 0.2143,
+    "position": 32.1
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/acros-fukuoka/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 86
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/aore-nagaoka/",
@@ -150,9 +157,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/city-hochhaus-leipzig/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 35.7
+    "position": 51
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/corpus-christi-church-aachen/",
@@ -274,13 +281,6 @@
     "position": 76
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/national-palace-museum-taipei/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/national-taichung-theater/",
     "clicks": 0,
     "impressions": 2,
@@ -342,6 +342,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/scheepvaarthuis-amsterdam/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/shaanxi-history-museum/",
@@ -423,13 +430,6 @@
   ],
   "countries": [
    {
-    "country": "egy",
-    "clicks": 2,
-    "impressions": 3,
-    "ctr": 0.6667,
-    "position": 1
-   },
-   {
     "country": "ind",
     "clicks": 2,
     "impressions": 8,
@@ -507,13 +507,6 @@
     "position": 70
    },
    {
-    "country": "chn",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 5
-   },
-   {
     "country": "col",
     "clicks": 0,
     "impressions": 2,
@@ -537,9 +530,9 @@
    {
     "country": "esp",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 30
+    "position": 17
    },
    {
     "country": "fra",
@@ -551,9 +544,9 @@
    {
     "country": "gbr",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 80.4
+    "position": 74
    },
    {
     "country": "idn",
@@ -635,9 +628,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 20,
+    "impressions": 19,
     "ctr": 0,
-    "position": 18.3
+    "position": 19.2
    },
    {
     "country": "vnm",
@@ -664,17 +657,17 @@
   "devices": [
    {
     "device": "DESKTOP",
-    "clicks": 4,
-    "impressions": 35,
-    "ctr": 0.1143,
-    "position": 43.0
+    "clicks": 2,
+    "impressions": 34,
+    "ctr": 0.0588,
+    "position": 46.9
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 66,
-    "ctr": 0.0152,
-    "position": 55.0
+    "impressions": 62,
+    "ctr": 0.0161,
+    "position": 55.3
    }
   ],
   "query_pages": [
@@ -730,9 +723,9 @@
     "query": "greatbuildings",
     "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 96.3
+    "position": 97
    },
    {
     "query": "mode gakuen cocoon tower",
