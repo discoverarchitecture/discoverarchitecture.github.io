@@ -1,0 +1,80 @@
+{
+  "slug": "brutalism",
+  "kind": "books",
+  "title": "Books on brutalism: what to read, and where to start",
+  "seo_title": "Brutalism Books: 30 to Read, Chosen by an Architect",
+  "description": "30 books on brutalism for architecture students: the history, Banham and the Smithsons, photo surveys worldwide, and books on key architects and buildings.",
+  "kicker": "Reading list · Books",
+  "author": "Akshat",
+  "author_note": "Architect, trained at CEPT University, Ahmedabad",
+  "published": "2026-12-22",
+  "answer": "Start with Barnabas Calder's Raw Concrete, eight British brutalist buildings explained by someone who loves them, or Alexander Clement's short Brutalism for the history. Reyner Banham's The New Brutalism (1966) gives the ideas behind the movement, written while the buildings were new. For brutalism worldwide, the Atlas of Brutalist Architecture and SOS Brutalism cover buildings across the globe; for a precedent study, there are books on the Barbican, Denys Lasdun, Paul Rudolph and Le Corbusier's Unité d'Habitation.",
+  "how": "Chosen by an architect from the brutalism books on the site's shelf, grouped by what you'll want them for: the history, the ideas, photographs from around the world, and books on single architects and buildings.",
+  "sections": [
+    {
+      "h": "Start here: what brutalism is",
+      "p": "Brutalism is the name for the raw, heavy concrete architecture that spread after the Second World War. These three explain what it is, why it looks the way it does and why people still argue about it.",
+      "books": ["raw-concrete", "brutalism", "concrete-and-culture"]
+    },
+    {
+      "h": "The ideas: Banham and the Smithsons",
+      "p": "In Britain the word came out of the circle of Alison and Peter Smithson and the critic Reyner Banham. Read these for the thinking behind the concrete: honesty about materials and structure, and the 'as found'.",
+      "books": ["the-new-brutalism", "as-found-the-discovery-of-the-ordinary", "alison-and-peter-smithson", "the-charged-void-architecture", "alison-and-peter-smithson-from-the-house-of-the-future-to-a", "peter-smithson-conversations-with-students"]
+    },
+    {
+      "h": "Around the world: surveys and photographs",
+      "p": "Brutalism was built on every continent. These big surveys are the quickest way to find buildings you didn't know, and to see how the same material took different forms in different places.",
+      "books": ["atlas-of-brutalist-architecture", "sos-brutalism", "this-brutal-world", "concrete-concept-brutalist-buildings-around-the-world"]
+    },
+    {
+      "h": "Britain: estates, theatres and towers",
+      "p": "Post-war Britain built more brutalism than most countries, from council estates to universities and arts centres. Many of the best-known buildings have books of their own.",
+      "books": ["brutal-london", "concretopia-a-journey-around-the-rebuilding-of-postwar-brita", "barbican-penthouse-over-the-city", "denys-lasdun", "erno-goldfinger-the-life-of-an-architect", "stirling-and-gowan-architecture-from-austerity-to-affluence"]
+    },
+    {
+      "h": "The United States",
+      "p": "American brutalism is mostly public: city halls, universities and museums. Paul Rudolph and Marcel Breuer are the two architects students study most.",
+      "books": ["heroic-concrete-architecture-and-the-new-boston", "the-architecture-of-paul-rudolph", "reassessing-rudolph", "breuer"]
+    },
+    {
+      "h": "Le Corbusier and béton brut",
+      "p": "Béton brut is French for raw concrete, the term Le Corbusier used for his late concrete work, and the word brutalism is often traced back to it. His Unité d'Habitation in Marseille is the building most often named as a starting point.",
+      "books": ["le-corbusier-beton-brut-and-ineffable-space-19401965", "the-marseilles-block", "unite-d-habitation-marseilles"]
+    },
+    {
+      "h": "Beyond Europe and North America",
+      "p": "Some of the strongest concrete architecture was built in Latin America and the Pacific. Start here if you want precedents outside the usual British and American examples.",
+      "books": ["lina-bo-bardi", "paulo-mendes-da-rocha", "clorindo-testa", "brutalism-resurgent-concrete-architecture-in-new-zealand"]
+    }
+  ],
+  "notes": {
+    "brutalism": "A short history of brutalism in post-war Britain: where it came from, the main buildings and the architects behind them.",
+    "stirling-and-gowan-architecture-from-austerity-to-affluence": "Mark Crinson on the partnership of James Stirling and James Gowan, whose Leicester Engineering Building is a landmark of post-war British architecture.",
+    "breuer": "Robert McCarter's monograph on Marcel Breuer, including the concrete work of his later career such as the Whitney Museum in New York.",
+    "paulo-mendes-da-rocha": "A monograph on the concrete buildings of the São Paulo architect Paulo Mendes da Rocha, who won the Pritzker Prize in 2006.",
+    "clorindo-testa": "A monograph on the Argentine architect and painter Clorindo Testa, co-designer of the Bank of London and South America and the National Library in Buenos Aires."
+  },
+  "faq": [
+    {
+      "q": "What is the best book on brutalism?",
+      "a": "For a first read, Barnabas Calder's Raw Concrete: readable, and it explains eight buildings properly. For the ideas, Reyner Banham's The New Brutalism, written while the buildings were new. For photographs from around the world, the Atlas of Brutalist Architecture."
+    },
+    {
+      "q": "Where does the word brutalism come from?",
+      "a": "It is usually traced to béton brut, French for raw concrete, the term Le Corbusier used for his concrete, and to the New Brutalism, a name used in 1950s Britain for the work of Alison and Peter Smithson. Reyner Banham wrote about it in a 1955 essay and in his 1966 book."
+    },
+    {
+      "q": "Which brutalist buildings are good for a precedent study?",
+      "a": "Pick one that a book on this list covers in depth, so you have drawings and history to work from: the Barbican in London, Denys Lasdun's National Theatre, Le Corbusier's Unité d'Habitation in Marseille, or Paul Rudolph's Yale Art and Architecture Building. The site's brutalism page shows many more with free photos."
+    }
+  ],
+  "related": [
+    {"text": "Brutalist buildings", "href": "styles/brutalism/"},
+    {"text": "Barbican Estate", "href": "buildings/barbican-estate/"},
+    {"text": "National Theatre", "href": "buildings/royal-national-theatre/"},
+    {"text": "How to do a precedent study", "href": "guides/precedent-study/"},
+    {"text": "Books on Le Corbusier", "href": "books/le-corbusier/"}
+  ],
+  "hide_cover": ["unite-d-habitation-marseilles", "clorindo-testa"],
+  "hide_cover_why": "Checked by eye on 22 Dec 2026: the Unité cover is a photo of a copy lying on a table, and the Clorindo Testa cover looks like a different, later book from the one on the shelf, so both show as plain title cards until the shelf has the right covers."
+}
