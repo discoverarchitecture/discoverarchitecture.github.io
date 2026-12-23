@@ -22,9 +22,9 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Kamla Raheja Vidyanidhi Institute for Architecture | Mumbai | library | 2026-11-20 (institute office, from krvia.ac.in and its RTI page; no library address published) |
 | Faculty of Technology and Engineering (Architecture), M.S. University of Baroda | Vadodara | department | 2026-11-25 (head of department, from the department's page on msubaroda.ac.in) |
 | Sushant School of Art and Architecture | Gurugram | library | 2026-11-25 (Chief Librarian, from the university's Library & Resource Centre page) |
-| R.V. College of Architecture | Bengaluru | library | no verified address 2026-11-26 (only directory listings; official site not reachable); try again later |
+| R.V. College of Architecture | Bengaluru | library | 2026-12-23 (principal, role address from the contact page on rvca.edu.in) |
 | BMS College of Architecture | Bengaluru | library | 2026-12-22 (library, address from the library pages on bmsca.org) |
-| Department of Architecture, Jadavpur University | Kolkata | department or library | no address found 2026-11-26 or 2026-12-04; try again later |
+| Department of Architecture, Jadavpur University | Kolkata | department or library | not yet sent; two different head-of-department addresses on jaduniv.edu.in (department page and contact page), current one unclear 2026-12-23; try again later |
 | Department of Architecture, Anna University (School of Architecture and Planning) | Chennai | department or library | 2026-11-26 (head of department, from the department page and university directory) |
 | Department of Architecture, Jamia Millia Islamia | New Delhi | department or library | 2026-11-26 (head of department, address from a JMI notice) |
 | Department of Architecture and Planning, MANIT (NIT Bhopal) | Bhopal | department or library | 2026-11-27 (head of department, department address from manit.ac.in's contact page) |
@@ -32,7 +32,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, NIT Raipur | Raipur | department or library | 2026-11-27 (head of department, department address from an NIT Raipur notice on nitrr.ac.in) |
 | Department of Architecture, BIT Mesra | Ranchi | department or library | 2026-11-30 (head of department, department address from bitmesra.ac.in) |
 | Department of Architecture, Aligarh Muslim University | Aligarh | department or library | no verified official address 2026-11-30 (only personal addresses on profiles); try again later |
-| Goa College of Architecture | Panaji | library | no library address 2026-11-30 (conflicting general addresses); try again later |
+| Goa College of Architecture | Panaji | library | 2026-12-23 (principal, role address from the contact and committees pages on gcarch.goa.gov.in) |
 | Department of Architecture, College of Engineering Trivandrum | Thiruvananthapuram | department or library | 2026-11-30 (head of department, address from the department's site on cet.ac.in) |
 | School of Planning and Architecture, JNAFAU | Hyderabad | department or library | 2026-12-08 (principal, role address from the SPA page on jnafau.ac.in) |
 | Department of Architecture and Planning, MNIT Jaipur | Jaipur | department or library | 2026-12-01 (head of department, department address from MNIT's list of institute authorities) |
