@@ -80,6 +80,10 @@ Practical guides for architecture students, written by an architect (CEPT Univer
 - [Books on brutalism](https://findgreatarchitecture.com/books/brutalism/): 30 books chosen by an architect and grouped
   by use (what brutalism is, the ideas of Banham and the Smithsons, world surveys and photographs, Britain, the United
   States, Le Corbusier and béton brut, Latin America and New Zealand). Start with Barnabas Calder's Raw Concrete.
+- [Documentaries about famous architects](https://findgreatarchitecture.com/documentaries/about-architects/): 24 films
+  chosen by an architect and grouped by use (four to start with, twentieth-century masters, architects of our time,
+  films made by an architect's child, less-known names and other ways of building), each with its director, year and
+  a sourced one-line summary. Start with My Architect and Sketches of Frank Gehry.
 
 ## Browse buildings
 
