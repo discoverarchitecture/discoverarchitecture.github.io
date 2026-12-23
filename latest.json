@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-23T13:32:44+00:00",
+ "fetched_at": "2026-12-23T22:47:44+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7616,
+ "visits_30d": 7656,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 173,
+     "count": 174,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 131,
+     "count": 135,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 125,
+     "count": 130,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -31,7 +31,7 @@
      "max": 3
     },
     {
-     "count": 124,
+     "count": 129,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -39,7 +39,7 @@
      "max": 4
     },
     {
-     "count": 43,
+     "count": 46,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 37,
+     "count": 38,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 34,
+     "count": 35,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -80,10 +80,26 @@
     },
     {
      "count": 26,
+     "path_id": 119289179,
+     "path": "studio/click/home/hpick",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
+     "max": 2
+    },
+    {
+     "count": 26,
      "path_id": 117976607,
      "path": "studio/files/upload",
      "event": true,
      "title": "Studio \u00b7 files \u00b7 upload",
+     "max": 1
+    },
+    {
+     "count": 26,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
      "max": 1
     },
     {
@@ -103,23 +119,7 @@
      "max": 1
     },
     {
-     "count": 25,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
-     "max": 1
-    },
-    {
      "count": 24,
-     "path_id": 119289179,
-     "path": "studio/click/home/hpick",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 hpick",
-     "max": 2
-    },
-    {
-     "count": 23,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
      "event": true,
@@ -128,18 +128,18 @@
     },
     {
      "count": 20,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
-    },
-    {
-     "count": 19,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
      "title": "Studio \u00b7 files \u00b7 home",
+     "max": 2
+    },
+    {
+     "count": 20,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
      "max": 2
     },
     {
@@ -159,7 +159,7 @@
      "max": 1
     },
     {
-     "count": 17,
+     "count": 18,
      "path_id": 116837291,
      "path": "studio/scroll/50",
      "event": true,
@@ -183,6 +183,14 @@
      "max": 1
     },
     {
+     "count": 16,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
      "count": 15,
      "path_id": 123822273,
      "path": "studio/click/q/focus",
@@ -196,14 +204,6 @@
      "path": "studio/video/play",
      "event": true,
      "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
-     "count": 15,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -263,7 +263,7 @@
      "max": 1
     },
     {
-     "count": 11,
+     "count": 12,
      "path_id": 116837478,
      "path": "studio/scroll/75",
      "event": true,
@@ -271,7 +271,7 @@
      "max": 1
     },
     {
-     "count": 11,
+     "count": 12,
      "path_id": 113298212,
      "path": "map/open",
      "event": true,
@@ -464,6 +464,14 @@
     },
     {
      "count": 6,
+     "path_id": 116838001,
+     "path": "studio/scroll/100",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 100",
+     "max": 1
+    },
+    {
+     "count": 6,
      "path_id": 115515870,
      "path": "/styles/parametric",
      "event": false,
@@ -584,18 +592,18 @@
     },
     {
      "count": 5,
-     "path_id": 117583511,
-     "path": "/styles/high-tech",
-     "event": false,
-     "title": "High-tech architecture: 96 buildings with photos & plans",
+     "path_id": 117976867,
+     "path": "studio/click/upload/rmFile",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 rmFile",
      "max": 1
     },
     {
      "count": 5,
-     "path_id": 116838001,
-     "path": "studio/scroll/100",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 100",
+     "path_id": 117583511,
+     "path": "/styles/high-tech",
+     "event": false,
+     "title": "High-tech architecture: 96 buildings with photos & plans",
      "max": 1
     },
     {
@@ -797,48 +805,40 @@
      "event": true,
      "title": "Studio: making review",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 121021779,
-     "path": "/studio/guides/how-to-lay-out-an-a1-architecture-board",
-     "event": false,
-     "title": "How to Lay Out an A1 Architecture Presentation Board",
-     "max": 1
     }
    ],
-   "total": 1522,
+   "total": 1553,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1186,
+     "count": 1201,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 274,
+     "count": 277,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 220,
+     "count": 222,
      "ref_scheme": "c"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 211,
+     "count": 221,
      "ref_scheme": "h"
     },
     {
      "id": "Google",
      "name": "Google",
-     "count": 75,
+     "count": 78,
      "ref_scheme": "g"
     },
     {
@@ -920,16 +920,16 @@
      "ref_scheme": "c"
     },
     {
+     "id": "wall",
+     "name": "wall",
+     "count": 6,
+     "ref_scheme": "c"
+    },
+    {
      "id": "www.linkedin.com",
      "name": "www.linkedin.com",
      "count": 5,
      "ref_scheme": "h"
-    },
-    {
-     "id": "wall",
-     "name": "wall",
-     "count": 5,
-     "ref_scheme": "c"
     },
     {
      "id": "com.linkedin.android",
@@ -1047,12 +1047,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2074
+     "count": 2087
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 430
+     "count": 457
     },
     {
      "id": "Firefox",
@@ -1071,17 +1071,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1621
+     "count": 1628
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 331
+     "count": 358
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 255
+     "count": 259
     },
     {
      "id": "macOS",
@@ -1091,7 +1091,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 146
+     "count": 148
     }
    ],
    "more": false
@@ -1101,17 +1101,17 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 345
+     "count": 349
     },
     {
      "id": "IN",
      "name": "India",
-     "count": 331
+     "count": 341
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 248
+     "count": 249
     },
     {
      "id": "KR",
@@ -1149,13 +1149,13 @@
      "count": 63
     },
     {
-     "id": "EG",
-     "name": "Egypt",
-     "count": 53
-    },
-    {
      "id": "ES",
      "name": "Spain",
+     "count": 54
+    },
+    {
+     "id": "EG",
+     "name": "Egypt",
      "count": 53
     },
     {
@@ -1249,13 +1249,18 @@
      "count": 19
     },
     {
-     "id": "ID",
-     "name": "Indonesia",
+     "id": "VN",
+     "name": "Vietnam",
+     "count": 18
+    },
+    {
+     "id": "GE",
+     "name": "Georgia",
      "count": 17
     },
     {
-     "id": "VN",
-     "name": "Vietnam",
+     "id": "ID",
+     "name": "Indonesia",
      "count": 17
     },
     {
@@ -1364,6 +1369,11 @@
      "count": 6
     },
     {
+     "id": "PS",
+     "name": "Palestine",
+     "count": 5
+    },
+    {
      "id": "PT",
      "name": "Portugal",
      "count": 5
@@ -1371,6 +1381,11 @@
     {
      "id": "SE",
      "name": "Sweden",
+     "count": 5
+    },
+    {
+     "id": "TW",
+     "name": "Taiwan",
      "count": 5
     },
     {
@@ -1404,8 +1419,8 @@
      "count": 4
     },
     {
-     "id": "TW",
-     "name": "Taiwan",
+     "id": "VE",
+     "name": "Venezuela",
      "count": 4
     },
     {
@@ -1436,11 +1451,6 @@
     {
      "id": "SD",
      "name": "Sudan",
-     "count": 3
-    },
-    {
-     "id": "VE",
-     "name": "Venezuela",
      "count": 3
     },
     {
@@ -1519,11 +1529,6 @@
      "count": 1
     },
     {
-     "id": "PS",
-     "name": "Palestine",
-     "count": 1
-    },
-    {
      "id": "RE",
      "name": "R\u00e9union",
      "count": 1
@@ -1556,17 +1561,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 576
+     "count": 597
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 53
+     "count": 63
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 1814
+     "count": 1823
     },
     {
      "id": "desktophd",
@@ -1586,7 +1591,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2576
+     "count": 2616
     }
    ],
    "more": false
