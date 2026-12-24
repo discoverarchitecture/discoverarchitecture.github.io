@@ -33,7 +33,7 @@ def newtab(html):
     not to its guides or legal pages. Links already marked are left alone."""
     def tag(m):
         a = m.group(0)
-        if 'target=' in a or not re.search(r'href="(?:\.\./|\./|/)*(?:[a-z.]*/)*?studio/(?:\?[^"]*)?"', a) or re.search(r'href="[^"]*studio/(?:guides|terms|privacy|refund)', a):
+        if 'target=' in a or not re.search(r'href="(?:https://archistudioai\.com/|(?:\.\./|\./|/)*(?:[a-z.]*/)*?studio/)(?:\?[^"]*)?"', a) or re.search(r'href="[^"]*studio/(?:guides|terms|privacy|refund)', a):
             return a
         return a[:-1] + ' target="_blank" rel="noopener">'
     return re.sub(r'<a\b[^>]*>', tag, html)

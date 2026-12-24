@@ -27,13 +27,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700..900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700..900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="theme.css?v=de3ef980">
-<script src="theme.js?v=16e680f2"></script>
+<script src="theme.js?v=9f5e6b26"></script>
 <link rel="stylesheet" href="styles.css?v=6900682d">
 <link rel="stylesheet" href="search.css?v=8b159c0c">
 <link rel="stylesheet" href="ai.css?v=ffebab35">
 <script src="analytics.js"></script>
 <link rel="stylesheet" href="share.css?v=d406cb6c">
-<script src="share.js?v=9011c05a" defer></script>
+<script src="share.js?v=e492cf25" defer></script>
 </head>
 <body>
 <header class="bar" id="bar" data-nosnippet>
@@ -51,7 +51,7 @@
     </label>
     <button type="button" class="btn ghost" id="filterBtn" aria-expanded="false" aria-controls="filters" aria-label="Filter"><svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span class="flabel">Filter</span> <span id="filterCount"></span></button>
     <button type="button" class="theme-btn" data-theme-toggle aria-label="Night view" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-    <a class="ai-btn ai-bar" href="studio/?ref=wall-bar" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false" aria-controls="aiPop"><svg class="ai-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5z"/><path d="M19 14.5c.3 2 1.3 3 3.3 3.3-2 .3-3 1.3-3.3 3.3-.3-2-1.3-3-3.3-3.3 2-.3 3-1.3 3.3-3.3z"/></svg><span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
+    <a class="ai-btn ai-bar" href="https://archistudioai.com/?ref=wall-bar" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false" aria-controls="aiPop"><svg class="ai-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5z"/><path d="M19 14.5c.3 2 1.3 3 3.3 3.3-2 .3-3 1.3-3.3 3.3-.3-2-1.3-3-3.3-3.3 2-.3 3-1.3 3.3-3.3z"/></svg><span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
     <div class="play" id="play">
       <button type="button" class="btn play-btn" id="playBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="playMenu"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Guess the building?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
       <div class="play-menu" id="playMenu" role="menu" hidden>
@@ -64,7 +64,7 @@
   </div>
   <nav class="ideas" id="ideas" aria-label="Browse by idea">
     <div class="mode" role="group" aria-label="Buildings, books, documentaries or the AI presentation generator">
-      <button type="button" id="modeBuildings" aria-pressed="true"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg><span class="ml">Buildings</span></button><span class="mode-line" aria-hidden="true"></span><button type="button" id="modeBooks" aria-pressed="false"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg><span class="ml">Books</span></button><span class="mode-line" aria-hidden="true"></span><button type="button" id="modeFilms" aria-pressed="false"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14M3 10h5M3 14h5M16 10h5M16 14h5"/></svg><span class="ml"><span class="ml-long">Documentaries</span><span class="ml-short">Films</span></span></button><span class="mode-line" aria-hidden="true"></span><a class="mode-ai" id="modeStudio" href="studio/?ref=tab" target="_blank" rel="noopener"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.5 3.8 2.4 5.7 6.2 6.2-3.8.5-5.7 2.4-6.2 6.2-.5-3.8-2.4-5.7-6.2-6.2C9.6 8.7 11.5 6.8 12 3z"/><path d="M18.5 15.4c.2 1.6 1 2.4 2.6 2.6-1.6.2-2.4 1-2.6 2.6-.2-1.6-1-2.4-2.6-2.6 1.6-.2 2.4-1 2.6-2.6z"/></svg><span class="ml"><span class="ml-long">AI Presentation Generator</span><span class="ml-short">AI</span></span></a>
+      <button type="button" id="modeBuildings" aria-pressed="true"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg><span class="ml">Buildings</span></button><span class="mode-line" aria-hidden="true"></span><button type="button" id="modeBooks" aria-pressed="false"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg><span class="ml">Books</span></button><span class="mode-line" aria-hidden="true"></span><button type="button" id="modeFilms" aria-pressed="false"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14M3 10h5M3 14h5M16 10h5M16 14h5"/></svg><span class="ml"><span class="ml-long">Documentaries</span><span class="ml-short">Films</span></span></button><span class="mode-line" aria-hidden="true"></span><a class="mode-ai" id="modeStudio" href="https://archistudioai.com/?ref=tab" target="_blank" rel="noopener"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.5 3.8 2.4 5.7 6.2 6.2-3.8.5-5.7 2.4-6.2 6.2-.5-3.8-2.4-5.7-6.2-6.2C9.6 8.7 11.5 6.8 12 3z"/><path d="M18.5 15.4c.2 1.6 1 2.4 2.6 2.6-1.6.2-2.4 1-2.6 2.6-.2-1.6-1-2.4-2.6-2.6 1.6-.2 2.4-1 2.6-2.6z"/></svg><span class="ml"><span class="ml-long">AI Presentation Generator</span><span class="ml-short">AI</span></span></a>
     </div>
     <div class="ideas-list" id="ideasList"></div>
   </nav>
@@ -74,11 +74,11 @@
 <section class="ai-pop" id="aiPop" role="dialog" aria-modal="false" aria-labelledby="aiTitle" hidden>
   <button type="button" class="ai-close" id="aiClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <div class="ai-head"><svg class="ai-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5z"/><path d="M19 14.5c.3 2 1.3 3 3.3 3.3-2 .3-3 1.3-3.3 3.3-.3-2-1.3-3-3.3-3.3 2-.3 3-1.3 3.3-3.3z"/></svg><h2 id="aiTitle">AI Jury Presentation Generator</h2></div>
-  <p class="ai-soon">Studio FGA · Live now</p>
+  <p class="ai-soon">Archi Studio · Live now</p>
   <img class="ai-board" src="studio/board.webp" alt="A sample A1 jury board of the Salk Institute, made for this preview" width="600" height="849" loading="lazy">
   <p class="ai-text">You design; it presents. Upload your drawings, name the ideas your board must explain, and get a professional-grade jury board and editable deck.</p>
   <ul class="ai-list"><li>Concept diagrams you guide</li><li>A1, A0 and 24 × 36 in boards</li><li>Editable PowerPoint and PDF</li></ul>
-  <a class="ai-go" href="studio/?ref=wall" target="_blank" rel="noopener">See Studio FGA <span aria-hidden="true">→</span></a>
+  <a class="ai-go" href="https://archistudioai.com/?ref=wall" target="_blank" rel="noopener">See Archi Studio <span aria-hidden="true">→</span></a>
   <p class="ai-fine">Pay once from $6.49 · free redo or money back</p>
   <p class="ai-fine ai-legal"><a href="pricing/">Pricing</a> · <a href="terms/">Terms</a> · <a href="refunds/">Refunds</a> · <a href="privacy/">Privacy</a> · <a href="contact/">Contact</a></p>
 </section>
@@ -110,7 +110,7 @@
   <h3><a href="ideas/">Ideas</a></h3>
   <p><a href="ideas/adaptive-reuse/">Adaptive reuse</a> · <a href="ideas/cantilever/">Cantilever</a> · <a href="ideas/courtyard/">Courtyard</a> · <a href="ideas/brise-soleil/">Brise-soleil</a> · <a href="ideas/timber/">Timber</a> · <a href="ideas/tensile-structures/">Tensile structures</a></p>
   <h3><a href="guides/">Guides</a></h3>
-  <p><a href="guides/a1-presentation-board/">How to make an A1 architecture presentation board</a> · <a href="studio/guides/architecture-jury-presentation-tips/">How to present at an architecture jury</a> · <a href="studio/guides/architecture-jury-presentation-slides/">How to make an architecture jury deck</a> · <a href="guides/precedent-study/">How to do an architecture precedent study</a></p>
+  <p><a href="guides/a1-presentation-board/">How to make an A1 architecture presentation board</a> · <a href="https://archistudioai.com/guides/architecture-jury-presentation-slides/">How to make an architecture jury deck</a> · <a href="guides/precedent-study/">How to do an architecture precedent study</a> · <a href="https://archistudioai.com/guides/architecture-jury-presentation-tips/">How to present at an architecture jury</a></p>
   <h3><a href="books/">Reading and watching lists</a></h3>
   <p><a href="books/best-architecture-books-for-students/">The best architecture books for students</a> · <a href="documentaries/best-architecture-documentaries/">The best architecture documentaries</a> · <a href="books/le-corbusier/">Books on Le Corbusier: what to read, and for what</a> · <a href="books/louis-kahn/">Books on Louis Kahn: what to read, and for what</a> · <a href="books/architecture-theory-books/">Architecture theory books: the key texts, in the order the arguments happened</a> · <a href="books/brutalism/">Books on brutalism: what to read, and where to start</a> · <a href="documentaries/about-architects/">Documentaries about famous architects: 24 films to watch</a></p>
   <h3>Most looked-up buildings</h3>
@@ -206,7 +206,7 @@
 <script src="data/swipe.js?v=d0116270"></script>
 <script src="data/arch_pages.js?v=dc45734d"></script>
 <script src="search.js?v=f546ac4a"></script>
-<script src="app.js?v=3d3bd921"></script>
+<script src="app.js?v=16135353"></script>
 <script src="searchbox.js?v=771d0259"></script>
 <script src="filter.js?v=e53b1252"></script>
 <script src="rows.js?v=94d6282d"></script>

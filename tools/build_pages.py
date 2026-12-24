@@ -251,7 +251,7 @@ TOPBAR = """<header class="top" data-nosnippet>
   <form class="search" action="{up}" method="get" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><label class="sr" for="tq">Search buildings, architects, cities or ideas</label><input id="tq" type="search" name="q" placeholder="Search a building, architect, city or idea…" autocomplete="off" enterkeyhint="search"></form><script src="{up}sitesearch.js" defer></script>
   <a class="tbtn fbtn" href="{up}#filter" aria-label="Filter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span>Filter</span></a>
   {theme_btn}
-  <a class="ai-btn ai-bar" href="{up}studio/?ref=page" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
+  <a class="ai-btn ai-bar" href="https://archistudioai.com/?ref=page" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
   <div class="play"><button type="button" class="tbtn play-btn" aria-haspopup="menu" aria-expanded="false"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Guess the building?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="play-menu" role="menu" hidden><a role="menuitem" href="{up}play/#daily"><b>Daily five</b><span>Same five for everyone. New every day.</span></a><a role="menuitem" href="{up}play/#endless"><b>Endless</b><span>Keep going until you miss one.</span></a></div></div>
   {share_btn}
@@ -288,9 +288,9 @@ GUIDE = ('<p><a href="{up}guides/a1-presentation-board/">Guide: how to make an A
 # researching a precedent. Edit the words here; building_page() places it after the page's content, before the foot.
 STUDIO_BANNER = {
     'heading': 'Jury coming up?',
-    'text': 'Studio FGA lays out your own drawings, renders and brief as an editable jury board + deck. Polish $6.49 · Transform $9.34. No subscription.',
-    'link_text': 'Try Studio FGA →',
-    'link': 'studio/?utm_source=site&utm_campaign=building_page',   # from the site root
+    'text': 'Archi Studio lays out your own drawings, renders and brief as an editable jury board + deck. Polish $6.49 · Transform $9.34. No subscription.',
+    'link_text': 'Try Archi Studio →',
+    'link': 'https://archistudioai.com/?utm_source=site&utm_campaign=building_page',   # Archi Studio's own site (18 Dec 2026)
 }
 
 
@@ -299,14 +299,14 @@ STUDIO_BANNER = {
 # architect and hub pages as a block in the left column (study_guides_blk). Paths are from the site root.
 STUDY_GUIDES = [
     ('How to do a precedent study', 'guides/precedent-study/'),
-    ('How to lay out an A1 board', 'studio/guides/how-to-lay-out-an-a1-architecture-board/'),
-    ('Concept diagram ideas', 'studio/guides/architecture-concept-diagram-ideas/'),
-    ('Jury presentation tips', 'studio/guides/architecture-jury-presentation-tips/'),
+    ('How to lay out an A1 board', 'https://archistudioai.com/guides/how-to-lay-out-an-a1-architecture-board/'),
+    ('Concept diagram ideas', 'https://archistudioai.com/guides/architecture-concept-diagram-ideas/'),
+    ('Jury presentation tips', 'https://archistudioai.com/guides/architecture-jury-presentation-tips/'),
 ]
 
 
 def study_guides(up):
-    return ' · '.join(f'<a href="{up}{h}">{e(t)}</a>' for t, h in STUDY_GUIDES)
+    return ' · '.join(f'<a href="{h if h.startswith("https://") else up + h}">{e(t)}</a>' for t, h in STUDY_GUIDES)
 
 
 def study_guides_blk(up):
@@ -319,7 +319,7 @@ def studio_banner(up):
     s = STUDIO_BANNER
     return (f'<aside class="block studio-banner" aria-labelledby="studio-banner-h" data-nosnippet><div class="sb-box">'
             f'<h2 id="studio-banner-h">{e(s["heading"])}</h2><p>{e(s["text"])}</p>'
-            f'<a class="sb-go" href="{e(up + s["link"])}" target="_blank" rel="noopener">{e(s["link_text"])}</a>'
+            f'<a class="sb-go" href="{e(s["link"])}" target="_blank" rel="noopener">{e(s["link_text"])}</a>'
             f'<p class="sb-guides">Free guides: {study_guides(up)}</p></div></aside>\n')
 
 
@@ -330,7 +330,7 @@ def legal_foot(up):
 FOOT = """<footer class="foot" data-nosnippet>
   <p>Photos are public domain or Creative Commons, credited under each photo and sourced from Wikimedia Commons; a few historic drawings and photos come from the Art Institute of Chicago (public domain).</p>
   <p><a href="{up}">Find Great Architecture</a> · <a href="{up}buildings/">All buildings</a></p>
-  <p><a href="{up}studio/?ref=footer" target="_blank" rel="noopener">Studio FGA: make an architecture presentation board from your own drawings →</a></p>
+  <p><a href="https://archistudioai.com/?ref=footer" target="_blank" rel="noopener">Archi Studio: make an architecture presentation board from your own drawings →</a></p>
   {legal}
 </footer>
 {dock}
@@ -373,7 +373,7 @@ def guide_links():
         return ''
     lists = sorted((json.loads(f.read_text()) for f in (ROOT / 'tools' / 'lists').glob('*.json')), key=lambda g: g['published'])
     # A guide folded into a Studio FGA guide links to its new home (guide_pages.moved).
-    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="{g["moved_to"].lstrip("/") if g.get("moved_to") else "guides/" + g["slug"] + "/"}">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n'
+    return ('  <h3><a href="guides/">Guides</a></h3>\n  <p>' + ' · '.join(f'<a href="{(g["moved_to"] if g["moved_to"].startswith("https://") else g["moved_to"].lstrip("/")) if g.get("moved_to") else "guides/" + g["slug"] + "/"}">{e(g["title"].split(":")[0])}</a>' for g in gs) + '</p>\n'
             + ('  <h3><a href="books/">Reading and watching lists</a></h3>\n  <p>' + ' · '.join(f'<a href="{"documentaries" if g.get("kind") == "films" else "books"}/{g["slug"]}/">{e(g["title"])}</a>' for g in lists) + '</p>\n' if lists else ''))
 
 
@@ -1171,7 +1171,7 @@ def main():
     (SITE / 'buildings' / 'index.html').write_text(outward(index_page(items)))
     if any(x.get('images') for x in items):
         og_image(items)
-    urls = [BASE, BASE + 'play/', BASE + 'studio/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS if list_pages.folder(g) == 'books'))] if any(list_pages.folder(g) == 'books' for g in LISTS) else []) + [(f"{BASE}{list_pages.folder(g)}/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS] + studio_guide_urls()
+    urls = [BASE, BASE + 'play/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS if list_pages.folder(g) == 'books'))] if any(list_pages.folder(g) == 'books' for g in LISTS) else []) + [(f"{BASE}{list_pages.folder(g)}/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS]
     # A building page that gained a write-up says when (writeups.json "added"), so search engines re-read it first.
     changed = {f"{BASE}buildings/{b['id']}/": b['writeup']['added'] for b in items if b.get('writeup', {}).get('added')}
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

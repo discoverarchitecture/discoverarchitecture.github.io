@@ -28,16 +28,16 @@
   "credit": "Sample project used with the student's permission."
  },
  "cta": {
-  "h": "Make yours with Studio FGA",
-  "p": "Studio FGA does these steps for you: upload your plans, sections, sketches and model photos, answer a few quick questions, and pay once ($6.49 or $9.34) for a jury-ready A1 board and a matching jury deck, to download as PDF, PowerPoint and InDesign, and keep editing.",
+  "h": "Make yours with Archi Studio",
+  "p": "Archi Studio does these steps for you: upload your plans, sections, sketches and model photos, answer a few quick questions, and pay once ($6.49 or $9.34) for a jury-ready A1 board and a matching jury deck, to download as PDF, PowerPoint and InDesign, and keep editing.",
   "link": "Start · from $6.49",
-  "href": "studio/?ref=guide"
+  "href": "https://archistudioai.com/?ref=guide"
  },
  "faq": [
   {"q": "What size is an A1 presentation board?", "a": "A1 is 594 × 841 mm, or about 23.4 × 33.1 inches. Many schools in North America use 24 × 36 inches instead, which is close in size but a little wider. Check your brief."},
   {"q": "Should an A1 board be portrait or landscape?", "a": "Either works. Portrait suits tall buildings and a top-to-bottom story; landscape suits long sections and site plans. Follow your brief if it says, and keep every board in a set the same way round."},
   {"q": "How many drawings should go on one A1 board?", "a": "Usually six to ten: one hero image, the site plan, the key plan and section, and a few supporting drawings, sketches or model photos. If you need more, use a second board or the jury deck."},
   {"q": "What font size should I use on an A1 board?", "a": "Large enough to read from about a metre away at full size. The simplest test is an A3 print: if you can read the captions comfortably at arm's length, they will work at A1."},
-  {"q": "What software is used for architecture presentation boards?", "a": "Most students use InDesign, Illustrator or Photoshop, and many now use PowerPoint, Canva or Figma. Studio FGA makes a first board from your drawings that you can keep editing in PowerPoint or InDesign."}
+  {"q": "What software is used for architecture presentation boards?", "a": "Most students use InDesign, Illustrator or Photoshop, and many now use PowerPoint, Canva or Figma. Archi Studio makes a first board from your drawings that you can keep editing in PowerPoint or InDesign."}
  ]
 }
