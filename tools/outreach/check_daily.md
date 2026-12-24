@@ -1,14 +1,17 @@
-# Guide check for daily, 2026-12-21
+# Guide check for daily, 2026-12-24
 
-12 guides loaded, 9 look strong, 5 failed.
+10 guides loaded, 7 look strong, 8 failed.
 
 ## Failed or weak (replace these)
 
-- University of South Australia: https://guides.library.unisa.edu.au/ArchitectureAndInteriorArchitecture — could not open (URLError)
-- San José State University: https://library.sjsu.edu/research-guides — weak: the page never mentions architecture
-- Virginia Tech: https://guides.lib.vt.edu/subject-guides/arch — could not open (URLError)
-- Rhode Island School of Design: https://risd.libguides.com/architecturaldrawings — could not open (URLError)
-- University of Wisconsin-Milwaukee: https://guides.library.uwm.edu/arch_up — weak: links to only 2 outside sites
-- University of Arkansas: https://libguides.uark.edu/archdesign — weak: links to only 0 outside sites
-- Portland State University: https://guides.library.pdx.edu/architecture — could not open (TimeoutError)
-- South East Technological University (Carlow): https://libguides.itcarlow.ie/architecture — could not open (URLError)
+- University of Southern California: https://libguides.usc.edu/precedent — could not open (404)
+- Ohio University: https://libguides.library.ohio.edu/interiorarchitecture — could not open (404)
+- Merrimack College: https://libguides.merrimack.edu/architecture/Websites — could not open (404)
+- Blinn College: https://libguides.blinn.edu/arch/1302 — could not open (TimeoutError)
+- York County Community College: https://virtual.yccc.edu/arc101 — could not open (404)
+- Columbia University: https://guides.library.columbia.edu/frank-lloyd-wright — could not open (URLError)
+- University of Utah: https://campusguides.lib.utah.edu/c.php?g=160527 — weak: links to only 0 outside sites
+- Oxford Brookes University: https://service.brookes.ac.uk/students?id=kb_article&sysparm_article=KB0017075 — weak: the page never mentions architecture
+- University of Northampton: https://libguides.northampton.ac.uk/architecture — weak: links to only 0 outside sites
+- London South Bank University: https://library.lsbu.ac.uk/architecture — could not open (404)
+- Queensland University of Technology: https://libguides.library.qut.edu.au/getstarted/studyarea/architecture-builtenvironment/interior-architecture — could not open (404)
