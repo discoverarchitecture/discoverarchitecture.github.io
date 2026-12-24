@@ -65,6 +65,7 @@ BULK = 300  # more pages than this in one push is a template change, not new wri
 
 
 STAMP = re.compile(r'\?v=[0-9a-f]{6,}')
+GOOGLE_ONLY = '<meta name="googlebot"'  # a line meant for Google alone: nothing changed for Bing
 
 
 def stamp_only_skipped(before, after, files):
@@ -90,7 +91,7 @@ def stamp_only_skipped(before, after, files):
         elif line.startswith('new file') or line.startswith('deleted file'):
             if cur and cur not in real:
                 real.append(cur)
-        elif line.startswith('---') or line.startswith('+++'):
+        elif line.startswith('---') or line.startswith('+++') or line[1:].startswith(GOOGLE_ONLY):
             continue
         elif line.startswith('-'):
             minus.append(line[1:])

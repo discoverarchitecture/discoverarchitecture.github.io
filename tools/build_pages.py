@@ -733,13 +733,18 @@ def films_for_building(b, up):
             f'<a href="{up}documentaries/">All documentaries →</a></h2><div class="films">{cards}</div></section>')
 
 
-# Building pages Google may index (owner, 29 Oct 2026, after Google dropped the site on 25 Oct): those Google showed at
-# least once before the drop, listed in tools/seo/index_keep.txt by tools/index_keep.py. The rest stay on the wall and in
-# every link but tell Google alone not to index them ("googlebot", so Bing and ChatGPT search keep them) and leave the
-# sitemap. Without the file every building page is indexable.
-KEEP_FILE = Path(__file__).resolve().parent / 'seo' / 'index_keep.txt'
-KEEP = ({l.strip() for l in KEEP_FILE.read_text().splitlines() if l.strip() and not l.startswith('#')}
-        if KEEP_FILE.exists() else None)
+# Building and architect pages Google may index (owner, 29 Oct 2026, after Google dropped the site on 25 Oct; cut to the
+# strongest pages on 24 Dec 2026), listed in tools/seo/index_keep.txt and index_keep_architects.txt. The rest stay on the
+# wall and in every link but tell Google alone not to index them ("googlebot", so Bing and ChatGPT search keep them) and
+# leave the sitemap. Without a list every page of that kind is indexable.
+def keep_list(name):
+    f = Path(__file__).resolve().parent / 'seo' / name
+    return {l.strip() for l in f.read_text().splitlines() if l.strip() and not l.startswith('#')} if f.exists() else None
+
+
+KEEP = keep_list('index_keep.txt')
+KEEP_ARCHITECTS = keep_list('index_keep_architects.txt')
+HIDE_FROM_GOOGLE = '<meta name="googlebot" content="noindex, follow">\n'
 
 
 # Every search engine and AI assistant may read the whole site (owner, 29 Oct 2026: be found in ChatGPT, Claude,
@@ -773,6 +778,10 @@ def indexable(b):
     return KEEP is None or b['id'] in KEEP
 
 
+def architect_indexable(slug):
+    return KEEP_ARCHITECTS is None or slug in KEEP_ARCHITECTS
+
+
 def building_page(b, items):
     up = '../../'
     url = f"{BASE}buildings/{b['id']}/"
@@ -789,7 +798,7 @@ def building_page(b, items):
         ld['sameAs'] = b['wiki']
     head = HEAD.format(title=e(title(b)), desc=e(desc), url=e(url), site=NAME, ogtype='article',
                        ogtitle=e(f"{b['name']} — {b['by']}, {b['year']}"), image=e(og), up=up, wallhash='#' + b['id'],
-                       extra=('' if indexable(b) else '<meta name="googlebot" content="noindex, follow">\n') + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', total=TOTAL, css_v=CSS_V)
+                       extra=('' if indexable(b) else HIDE_FROM_GOOGLE) + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', total=TOTAL, css_v=CSS_V)
     if ims:
         figs = ''.join(
             f'<figure id="photo-{k + 1}"><img src="{e(at(up, im["src"]))}" alt="{e(photo_alt(b, im))}" width="{im["w"]}" height="{im["h"]}" loading="{"eager" if k == 0 else "lazy"}">'
@@ -1173,7 +1182,7 @@ def main():
     (SITE / 'buildings' / 'index.html').write_text(outward(index_page(items)))
     if any(x.get('images') for x in items):
         og_image(items)
-    urls = [BASE, BASE + 'play/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values())] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS if list_pages.folder(g) == 'books'))] if any(list_pages.folder(g) == 'books' for g in LISTS) else []) + [(f"{BASE}{list_pages.folder(g)}/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS]
+    urls = [BASE, BASE + 'play/', BASE + 'pricing/', BASE + 'buildings/'] + film_urls + ([BASE + 'architects/'] + [f"{BASE}architects/{v}/" for v in sorted(ARCH.values()) if architect_indexable(v)] if ARCH else []) + [f"{BASE}{hub_pages.kind_url(k)}" for k in hub_pages.KINDS if any(h['intro'] for h in HUBS if h['kind'] == k)] + [f"{BASE}{h['path']}" for h in HUBS if h['intro']] + [f"{BASE}buildings/{b['id']}/" for b in items if indexable(b)] + [f'{BASE}{p}/' for p in ('terms', 'privacy', 'refunds', 'contact')] + [(BASE + 'guides/', max(g.get('updated', g['published']) for g in GUIDES))] + [(f"{BASE}guides/{g['slug']}/", g.get('updated', g['published'])) for g in GUIDES] + ([(BASE + 'books/', max(g.get('updated', g['published']) for g in LISTS if list_pages.folder(g) == 'books'))] if any(list_pages.folder(g) == 'books' for g in LISTS) else []) + [(f"{BASE}{list_pages.folder(g)}/{g['slug']}/", g.get('updated', g['published'])) for g in LISTS]
     # A building page that gained a write-up says when (writeups.json "added"), so search engines re-read it first.
     changed = {f"{BASE}buildings/{b['id']}/": b['writeup']['added'] for b in items if b.get('writeup', {}).get('added')}
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
