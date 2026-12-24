@@ -1,5 +1,7 @@
 # Weekly guides (owner, 15 Nov 2026)
 
+**Stopped 24 Dec 2026 (owner).** Studio FGA is now Archi Studio at archistudioai.com, and its guides are written by that site's daily guide bot (`seo/topics.json` in `akshatpagariya909-svg/archistudio-site`). The topics below were moved there. Kept for the record only.
+
 The owner asked for two or three new guides a week, published without asking first, with a short note in the SEO
 strategy chat each time one goes live. A routine runs this once a week. Publish **two** a week, a third only when a
 topic is clearly strong; quality comes first while Google is re-judging the site (CLAUDE.md, 29 Oct 2026).

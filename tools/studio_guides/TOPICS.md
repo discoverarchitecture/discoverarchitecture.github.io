@@ -1,5 +1,7 @@
 # Guide topics, in order (weekly guides; owner, 15 Nov 2026)
 
+**Stopped 24 Dec 2026 (owner).** Studio FGA is now Archi Studio at archistudioai.com, and its guides are written by that site's daily guide bot (`seo/topics.json` in `akshatpagariya909-svg/archistudio-site`). The topics below were moved there. Kept for the record only.
+
 The weekly routine (`WEEKLY.md`) takes the top two topics that are not yet written, and moves them to "Done" with the
 date. Every topic must pass the owner's test (10 Nov 2026, when free board grids were turned down): **would a student
 working on a project be glad they found this page?** Search demand alone is not enough. Add new topics from Search
