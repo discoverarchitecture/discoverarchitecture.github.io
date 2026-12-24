@@ -40,7 +40,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | no verified address 2026-12-02 or 2026-12-22 (only a 2023 personal address in a senate list and an unofficial directory); try again later |
 | Department of Architecture, Planning and Design, IIT (BHU) | Varanasi | department or library | 2026-12-02 (head of department, department address from the department's HoD page and the RTI list on iitbhu.ac.in) |
 | Department of Architecture and Planning, NIT Rourkela | Rourkela | department or library | 2026-12-03 (head of department, department address from nitrkl.ac.in's Heads of Department list) |
-| Dr. B.N. College of Architecture (BNCA) | Pune | library | no library address 2026-12-03 (librarian named on the college site, no email; only a general address in a directory); try again later |
+| Dr. B.N. College of Architecture (BNCA) | Pune | library | 2026-12-24 (librarian by name, college address from the library page on bnca.ac.in) |
 | Department of Architecture, Thiagarajar College of Engineering | Madurai | department or library | 2026-12-03 (head of department, address from the department's contact page on tce.edu) |
 | Department of Architecture, Guru Nanak Dev University | Amritsar | department or library | no verified address 2026-12-03 (only an aggregator listing); try again later |
 | Indubhai Parekh School of Architecture | Rajkot | library | no verified address 2026-12-04 (only a general address in directory listings); try again later |
@@ -61,7 +61,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Amity School of Architecture and Planning | Noida | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
 | School of Architecture and Design, Lovely Professional University | Phagwara | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
 | School of Building and Environment (Architecture), Sathyabama Institute | Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
-| Marathwada Mitra Mandal's College of Architecture | Pune | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| Marathwada Mitra Mandal's College of Architecture | Pune | department or library | 2026-12-24 (college office, address from the contact page on mmcoa.edu.in) |
 | School of Architecture, CHRIST (Deemed to be University) | Bengaluru | department or library | 2026-12-14 (head of the school, school address from the School of Architecture page on christuniversity.in); bounced 14 Dec, address does not exist: find another address later |
 | Department of Planning and Architecture, Mizoram University | Aizawl | department or library | 2026-12-14 (school office of the School of Fine Arts, Architecture and Fashion Technology, from the school's page on mzu.edu.in) |
 | Department of Architecture, DCRUST Murthal | Sonipat | department or library | no verified address 2026-12-14 (only a third-party directory); try again later |
@@ -95,4 +95,4 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Faculty of Architecture, Sarvajanik College of Engineering and Technology (SCET) | Surat | department or library | no verified address 2026-12-22 (architecture address only in an old Council of Architecture list; the college site shows a general one); try again later |
 | Royal School of Architecture, Assam Royal Global University | Guwahati | department or library | no verified address 2026-12-22 (only 2018-2021 listings); try again later |
 | Guwahati College of Architecture | Guwahati | department or library | no verified address 2026-12-22 (principal named in a directory, no address); try again later |
-| School of Architecture, P P Savani University | Surat | department or library | not yet sent; head of department's address is on the faculty page on ppsu.ac.in (found 2026-12-22) |
+| School of Architecture, P P Savani University | Surat | department or library | not yet sent; head of department's address is on the faculty page on ppsu.ac.in (found 2026-12-22); its own pages named two different heads on 2026-12-24, check which is current |
