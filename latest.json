@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-24T05:49:47+00:00",
+ "fetched_at": "2026-12-24T13:40:01+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7680,
+ "visits_30d": 7731,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 163,
+     "count": 164,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 134,
+     "count": 137,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 127,
+     "count": 130,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 4
     },
     {
-     "count": 126,
+     "count": 130,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 46,
+     "count": 47,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 38,
+     "count": 41,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 35,
+     "count": 36,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -63,12 +63,20 @@
      "max": 2
     },
     {
-     "count": 32,
+     "count": 33,
      "path_id": 117976633,
      "path": "studio/screen/q",
      "event": true,
      "title": "Studio \u00b7 screen \u00b7 q",
      "max": 3
+    },
+    {
+     "count": 27,
+     "path_id": 118826722,
+     "path": "studio/screen/price",
+     "event": true,
+     "title": "Studio \u00b7 screen \u00b7 price",
+     "max": 1
     },
     {
      "count": 27,
@@ -79,19 +87,27 @@
      "max": 2
     },
     {
+     "count": 27,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "max": 1
+    },
+    {
+     "count": 26,
+     "path_id": 117976689,
+     "path": "studio/click/q/qnext",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
+     "max": 1
+    },
+    {
      "count": 26,
      "path_id": 117976607,
      "path": "studio/files/upload",
      "event": true,
      "title": "Studio \u00b7 files \u00b7 upload",
-     "max": 1
-    },
-    {
-     "count": 26,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
      "max": 1
     },
     {
@@ -103,28 +119,20 @@
      "max": 2
     },
     {
-     "count": 25,
-     "path_id": 118826722,
-     "path": "studio/screen/price",
-     "event": true,
-     "title": "Studio \u00b7 screen \u00b7 price",
-     "max": 1
-    },
-    {
-     "count": 25,
-     "path_id": 117976689,
-     "path": "studio/click/q/qnext",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
-     "max": 1
-    },
-    {
      "count": 24,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 add",
      "max": 1
+    },
+    {
+     "count": 21,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
+     "max": 2
     },
     {
      "count": 20,
@@ -136,11 +144,11 @@
     },
     {
      "count": 20,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
+     "path_id": 116837291,
+     "path": "studio/scroll/50",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 50",
+     "max": 1
     },
     {
      "count": 18,
@@ -151,20 +159,20 @@
      "max": 1
     },
     {
-     "count": 18,
-     "path_id": 116837291,
-     "path": "studio/scroll/50",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 50",
-     "max": 1
-    },
-    {
      "count": 17,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
      "title": "How to Make an A1 Architecture Presentation Board (Guide)",
      "max": 2
+    },
+    {
+     "count": 17,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
     },
     {
      "count": 16,
@@ -184,10 +192,10 @@
     },
     {
      "count": 16,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
+     "path_id": 119572539,
+     "path": "studio/video/play",
      "event": true,
-     "title": "AI jury presentation generator",
+     "title": "Studio \u00b7 video \u00b7 play",
      "max": 1
     },
     {
@@ -199,19 +207,19 @@
      "max": 1
     },
     {
-     "count": 15,
-     "path_id": 119572539,
-     "path": "studio/video/play",
-     "event": true,
-     "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
      "count": 14,
      "path_id": 120824340,
      "path": "/studio/guides/architecture-presentation-board-templates",
      "event": false,
      "title": "Architecture Presentation Board Templates, Explained",
+     "max": 1
+    },
+    {
+     "count": 14,
+     "path_id": 116837478,
+     "path": "studio/scroll/75",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 75",
      "max": 1
     },
     {
@@ -247,6 +255,14 @@
      "max": 1
     },
     {
+     "count": 13,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
+    },
+    {
      "count": 12,
      "path_id": 118194828,
      "path": "/buildings/barcelona-pavilion",
@@ -261,22 +277,6 @@
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 addBrief",
      "max": 1
-    },
-    {
-     "count": 12,
-     "path_id": 116837478,
-     "path": "studio/scroll/75",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 75",
-     "max": 1
-    },
-    {
-     "count": 12,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
     },
     {
      "count": 10,
@@ -300,6 +300,14 @@
      "path": "studio/click/home/sec",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
+     "max": 1
+    },
+    {
+     "count": 9,
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
      "max": 1
     },
     {
@@ -352,10 +360,10 @@
     },
     {
      "count": 8,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "path_id": 116838001,
+     "path": "studio/scroll/100",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 100",
      "max": 1
     },
     {
@@ -440,6 +448,14 @@
     },
     {
      "count": 6,
+     "path_id": 121452684,
+     "path": "studio/click/price/pay",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 price \u00b7 pay",
+     "max": 1
+    },
+    {
+     "count": 6,
      "path_id": 121021380,
      "path": "/studio/guides/architecture-jury-presentation-slides",
      "event": false,
@@ -452,14 +468,6 @@
      "path": "/studio/guides",
      "event": false,
      "title": "Guides for Architecture Students \u00b7 Studio FGA",
-     "max": 1
-    },
-    {
-     "count": 6,
-     "path_id": 116838001,
-     "path": "studio/scroll/100",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 100",
      "max": 1
     },
     {
@@ -493,14 +501,6 @@
      "event": false,
      "title": "Commerzbank Tower by Foster, 1997: photos & key features",
      "max": 2
-    },
-    {
-     "count": 5,
-     "path_id": 121452684,
-     "path": "studio/click/price/pay",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 price \u00b7 pay",
-     "max": 1
     },
     {
      "count": 5,
@@ -540,6 +540,14 @@
      "path": "studio/click/upload/retryUp",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
+     "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 120261319,
+     "path": "studio/typed/home",
+     "event": true,
+     "title": "Studio \u00b7 typed \u00b7 home",
      "max": 1
     },
     {
@@ -792,14 +800,6 @@
     },
     {
      "count": 4,
-     "path_id": 120261319,
-     "path": "studio/typed/home",
-     "event": true,
-     "title": "Studio \u00b7 typed \u00b7 home",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 119549257,
      "path": "/buildings/djamaa-el-djazair",
      "event": false,
@@ -807,32 +807,32 @@
      "max": 2
     }
    ],
-   "total": 1526,
+   "total": 1560,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1186,
+     "count": 1211,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 270,
+     "count": 271,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 223,
+     "count": 228,
      "ref_scheme": "h"
     },
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 216,
+     "count": 218,
      "ref_scheme": "c"
     },
     {
@@ -878,6 +878,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "tab",
+     "name": "tab",
+     "count": 10,
+     "ref_scheme": "c"
+    },
+    {
      "id": "www.perplexity.ai",
      "name": "www.perplexity.ai",
      "count": 10,
@@ -894,12 +900,6 @@
      "name": "sites.google.com",
      "count": 9,
      "ref_scheme": "h"
-    },
-    {
-     "id": "tab",
-     "name": "tab",
-     "count": 9,
-     "ref_scheme": "c"
     },
     {
      "id": "www.ecosia.org",
@@ -1053,7 +1053,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2038
+     "count": 2089
     },
     {
      "id": "Safari",
@@ -1077,7 +1077,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1585
+     "count": 1618
     },
     {
      "id": "iOS",
@@ -1092,12 +1092,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 222
+     "count": 223
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 149
+     "count": 166
     }
    ],
    "more": false
@@ -1107,22 +1107,22 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 348
+     "count": 371
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 346
+     "count": 348
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 247
+     "count": 249
     },
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 122
+     "count": 144
     },
     {
      "id": "BR",
@@ -1130,13 +1130,13 @@
      "count": 106
     },
     {
-     "id": "DE",
-     "name": "Germany",
-     "count": 102
-    },
-    {
      "id": "GB",
      "name": "United Kingdom",
+     "count": 103
+    },
+    {
+     "id": "DE",
+     "name": "Germany",
      "count": 102
     },
     {
@@ -1317,7 +1317,7 @@
     {
      "id": "KE",
      "name": "Kenya",
-     "count": 10
+     "count": 11
     },
     {
      "id": "NP",
@@ -1572,12 +1572,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1785
+     "count": 1829
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 127
+     "count": 134
     },
     {
      "id": "unknown",
@@ -1592,7 +1592,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2559
+     "count": 2610
     }
    ],
    "more": false
