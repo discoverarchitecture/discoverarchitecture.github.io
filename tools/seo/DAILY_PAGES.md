@@ -3,8 +3,7 @@
 The owner asked for the SEO pages to be worked on automatically, **one new page every weekday, published without
 asking** (like the weekly Studio guides), with a short note in the SEO strategy chat each time. A routine (`trig_01LaT6CfdKPBvDwUmPvUcMUT`, 11:13 UTC
 weekdays) wakes the SEO strategy chat each weekday and it follows this file (moved there on 15 Dec 2026: the
-fresh-session runs had no access to the repository). The weekly Studio guides (`tools/studio_guides/WEEKLY.md`, Tuesdays) are
-separate and keep running.
+fresh-session runs had no access to the repository). The weekly Studio guides stopped on 24 Dec 2026: Archi Studio's guides are written by its own site's bot.
 
 Google cut most of the site on 25 Oct 2026 for thin, auto-made pages, so speed never beats quality: **a day with no page
 that passes the checks publishes nothing**, and the note says why. Never bulk-add building pages (CLAUDE.md).
