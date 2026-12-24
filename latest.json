@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-24T13:40:01+00:00",
+ "fetched_at": "2026-12-24T22:43:20+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7731,
+ "visits_30d": 7738,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 164,
+     "count": 166,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -807,20 +807,20 @@
      "max": 2
     }
    ],
-   "total": 1560,
+   "total": 1562,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1211,
+     "count": 1215,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 271,
+     "count": 272,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 72,
+     "count": 74,
      "ref_scheme": "h"
     },
     {
@@ -1053,7 +1053,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2089
+     "count": 2094
     },
     {
      "id": "Safari",
@@ -1063,7 +1063,7 @@
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 71
+     "count": 73
     },
     {
      "name": "",
@@ -1077,7 +1077,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1618
+     "count": 1621
     },
     {
      "id": "iOS",
@@ -1092,12 +1092,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 223
+     "count": 225
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 166
+     "count": 168
     }
    ],
    "more": false
@@ -1107,12 +1107,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 371
+     "count": 372
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 348
+     "count": 354
     },
     {
      "id": "SG",
@@ -1572,12 +1572,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1829
+     "count": 1835
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 134
+     "count": 135
     },
     {
      "id": "unknown",
@@ -1592,7 +1592,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2610
+     "count": 2617
     }
    ],
    "more": false
