@@ -445,7 +445,8 @@ def page(bp, plans, key, ctx):
           {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
               {'@type': 'ListItem', 'position': 1, 'name': 'Architects', 'item': bp.BASE + 'architects/'},
               {'@type': 'ListItem', 'position': 2, 'name': name, 'item': url}]}]
-    extra = (f'<link rel="stylesheet" href="{up}architect.css?v={bp.fingerprint(bp.SITE / "architect.css")}">\n'
+    extra = (('' if bp.architect_indexable(plans[key]['slug']) else bp.HIDE_FROM_GOOGLE)
+             + f'<link rel="stylesheet" href="{up}architect.css?v={bp.fingerprint(bp.SITE / "architect.css")}">\n'
              + '\n'.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld))
     og = bp.at(bp.BASE, bs[0]['images'][0]['thumb']) if bs and bs[0].get('images') else bp.BASE + 'og.jpg'
     head = bp.HEAD.format(title=bp.e(title), desc=bp.e(desc), url=bp.e(url), site=bp.NAME, ogtype='profile', ogtitle=bp.e(f'{name} buildings'),

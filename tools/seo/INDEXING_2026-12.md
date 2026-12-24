@@ -147,3 +147,20 @@ Day 7:
 
 Day 8:
 - [ ] https://findgreatarchitecture.com/ideas/ (hub page)
+
+## 24 Dec 2026: Google sees only the strongest 477 pages (owner's decision)
+
+| | Before | Now |
+|---|---|---|
+| Building pages open to Google | 1,956 | 317 |
+| Architect pages open to Google | 253 | 58 |
+| Hubs, guides, reading lists, films and the rest | 102 | 102 |
+| Sitemap | 2,311 | **477** |
+
+- Why: on 23 Dec Google had indexed 195 of 2,312 pages and set 1,992 aside as "Crawled - currently not indexed".
+- The hidden pages carry a Google-only `noindex, follow`. Bing, ChatGPT and DuckDuckGo may still index all of them.
+- The rules are at the top of `index_keep.txt` and `index_keep_architects.txt`. To undo, restore the list from
+  `c8d482eacc`, delete the architects list, and run `python3 tools/build_pages.py`.
+- The weekday SEO page is paused as well.
+- Check in March 2027, and change nothing before May 2027: the share of the sitemap Google has indexed, how many pages
+  it has read since 24 Dec, weekly impressions, and that Bing and ChatGPT visits held steady.

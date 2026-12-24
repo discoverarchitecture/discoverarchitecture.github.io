@@ -1,5 +1,8 @@
 # SEO pages, every weekday (owner, 10 Dec 2026)
 
+> **Paused 24 Dec 2026 (owner).** The routine is switched off while Google re-judges a smaller site (see
+> `INDEXING_2026-12.md`). Don't publish from this queue without the owner's word.
+
 The owner asked for the SEO pages to be worked on automatically, **one new page every weekday, published without
 asking** (like the weekly Studio guides), with a short note in the SEO strategy chat each time. A routine (`trig_01LaT6CfdKPBvDwUmPvUcMUT`, 11:13 UTC
 weekdays) wakes the SEO strategy chat each weekday and it follows this file (moved there on 15 Dec 2026: the
