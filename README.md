@@ -1,22 +1,26 @@
-# Pagaria
-Its my personal work repository
+<a href="https://findgreatarchitecture.com"><img src="site/og.jpg" width="100%" alt="Find Great Architecture: a grid of building photos behind the site's name"></a>
 
-## Discover Architecture (working name)
+# Find Great Architecture
 
-A wall of 100 buildings you wander instead of search. Each tile shows one free image (photographs, paintings, prints, drawings and archive photos) and opens to links that take you elsewhere to read more.
+A wall of great buildings to wander instead of search. Every building opens to free photos with credits, its key features, and links to plans, sections and articles. There is also a globe, a shelf of books and a guess-the-building game.
 
-- `site/` is the website. Plain HTML, CSS and JavaScript with no build step.
-  - Open `site/index.html` in a browser to try it locally.
-  - All content lives in `site/data/buildings.js`, one object per building.
-- `tools/build_pages.py` builds one page per building (`site/buildings/<id>/`), an A–Z index, link previews, `sitemap.xml` and `robots.txt`. Run it after changing `buildings.js`.
-- `tools/fetch_images.py` downloads a free image for each building from Wikimedia, with licence and credit, and writes `tools/review.html` so you can check every pick. It needs network access to Wikimedia.
-- `design/` holds the design canvas source and drawn placeholder images from the exploration.
+**[Open the wall](https://findgreatarchitecture.com)** · [Play the game](https://findgreatarchitecture.com/play/)
 
-### Putting it online (free)
+## How it's made
 
-`.github/workflows/pages.yml` publishes `site/` to GitHub Pages whenever `main` changes. To set it up once:
+The site is plain HTML, CSS and JavaScript, published with GitHub Pages. Python scripts gather the building data and write a page for each building and architect.
 
-1. In the repo, open Settings → Pages and set Source to GitHub Actions.
-2. Merge this branch into `main`.
+| Path | What |
+|---|---|
+| `site/` | the website; open `site/index.html` to try it |
+| `site/data/` | the buildings, books and links |
+| `tools/` | the scripts that find free photos, check facts and build the pages |
+| `design/` | the drawings and layouts it started from |
 
-The site then appears at `https://findgreatarchitecture.com/`.
+## Photos
+
+Photos come from Wikimedia Commons and the Art Institute of Chicago under free licenses. Each one is shown with its credit and license, and those terms stay with the photo.
+
+## Who makes it
+
+Designed and built by [Akshat Pagaria](https://github.com/akshat-pagaria), an architect trained at CEPT University, Ahmedabad. The code is here to read; please ask before reusing it.
