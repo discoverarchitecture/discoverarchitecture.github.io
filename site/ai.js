@@ -27,7 +27,7 @@
       '<img class="ai-board" src="' + up + 'studio/board.webp" alt="A sample A1 jury board of the Salk Institute, made for this preview" width="600" height="849" loading="lazy">' +
       '<p class="ai-text">You design; it presents. Upload your drawings, name the ideas your board must explain, and get a professional-grade jury board and editable deck.</p>' +
       '<ul class="ai-list"><li>Concept diagrams you guide</li><li>A1, A0 and 24 × 36 in boards</li><li>Editable PowerPoint and PDF</li></ul>' +
-      '<a class="ai-go" href="' + url + '" target="_blank" rel="noopener">See Archi Studio <span aria-hidden="true">→</span></a>' +
+      '<a class="ai-go" href="' + url + '" target="_blank" rel="nofollow noopener">See Archi Studio <span aria-hidden="true">→</span></a>' +
       '<p class="ai-fine">Pay once from $6.49 · free redo or money back</p>' +
       '<p class="ai-fine ai-legal"><a href="' + up + 'pricing/">Pricing</a> · <a href="' + up + 'terms/">Terms</a> · <a href="' + up + 'refunds/">Refunds</a> · <a href="' + up + 'privacy/">Privacy</a> · <a href="' + up + 'contact/">Contact</a></p>';
     document.body.appendChild(veil); document.body.appendChild(pop);
@@ -54,6 +54,6 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && pop && !pop.hidden) { show(false); if (from) from.focus(); } });
   // the buttons written into the page point at the right address before anything is pressed
   document.addEventListener('DOMContentLoaded', function () {
-    [].forEach.call(document.querySelectorAll('a.ai-btn'), function (a) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; });
+    [].forEach.call(document.querySelectorAll('a.ai-btn'), function (a) { a.href = url; a.target = '_blank'; a.rel = 'nofollow noopener'; });
   });
 })();
