@@ -28,7 +28,8 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
    characters, description ≤ 160; screenshots at 390 px and desktop, day and night: no sideways scroll, every cover
    loads, no script errors. Read it once as a student would and cut what doesn't help.
 4. **Publish:** a branch `claude/seo-page-<slug>`, a pull request, merge it, wait for the "Deploy site" run to succeed.
-   Mark the row Done with the date.
+   Mark the row Done with the date. Put the page's address at the top of "New pages" in
+   `tools/seo/INDEXING_2026-12.md` (the owner requests indexing for it in Search Console) in the same pull request.
 5. **Tell the owner** in the SEO strategy chat:
    "Published: [title](live link): one line on what it gives students." If nothing was published, one line saying why.
 6. **Keep the queue full:** when fewer than three rows are open, add new ones from Search Console queries
@@ -47,8 +48,8 @@ that passes the checks publishes nothing**, and the note says why. Never bulk-ad
 | 5 | Books on Zaha Hadid | /books/zaha-hadid/ | Skipped 17 Dec 2026: only 6 books on the shelf (needs 8); retry when the books chat adds more |
 | 6 | Books on Tadao Ando | /books/tadao-ando/ | Skipped 17 Dec 2026: only 4 books on the shelf (needs 8); retry when the books chat adds more |
 | 7 | Architecture theory books | /books/architecture-theory-books/ | Done 17 Dec 2026 |
-| 8 | Books on brutalism | /books/brutalism/ | |
-| 9 | Documentaries about famous architects | /documentaries/about-architects/ | |
+| 8 | Books on brutalism | /books/brutalism/ | Done 22 Dec 2026 |
+| 9 | Documentaries about famous architects | /documentaries/about-architects/ | Done 23 Dec 2026 |
 | 10 | Architecture documentaries you can watch free | /documentaries/free-architecture-documentaries/ | Only with at least 6 free films with checked dates |
 | 11 | Books on Frank Lloyd Wright | /books/frank-lloyd-wright/ | |
 | 12 | Books on Mies van der Rohe | /books/mies-van-der-rohe/ | |

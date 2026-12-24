@@ -1,0 +1,105 @@
+{
+  "slug": "about-architects",
+  "kind": "films",
+  "title": "Documentaries about famous architects: 24 films to watch",
+  "seo_title": "Documentaries About Architects: 24 Films to Watch",
+  "description": "24 documentaries about famous architects, chosen by an architect: Louis Kahn, Frank Gehry, Aalto, Frank Lloyd Wright, Gaudí, Zumthor and less-known names.",
+  "kicker": "Watch list · Documentaries",
+  "author": "Akshat",
+  "author_note": "Architect, trained at CEPT University, Ahmedabad",
+  "published": "2026-12-23",
+  "answer": "Start with My Architect (2003), Nathaniel Kahn's film about his father, Louis Kahn, and Sketches of Frank Gehry, Sydney Pollack's portrait of Gehry at work. Then pick the architect you're studying: there are films on Frank Lloyd Wright (Ken Burns), Alvar Aalto, Antoni Gaudí, Adolf Loos, Paul Rudolph, John Lautner and, the newest, Peter Zumthor by Wim Wenders. Each film's page says where to find it and, where checked, where it streams free.",
+  "how": "Chosen from the documentaries on the site's film shelf that follow one architect, or a few, through their life and work. Each line on a film is quoted or summarised from its sources on Wikipedia, Wikidata and TMDB.",
+  "sections": [
+    {
+      "h": "Start here: four films about architects",
+      "p": "If you watch only four, watch these. Each shows how one architect, or one couple, thought and worked, and each is easy to find.",
+      "books": [
+        "my-architect",
+        "sketches-of-frank-gehry",
+        "eames-the-architect-and-the-painter",
+        "aalto"
+      ]
+    },
+    {
+      "h": "Twentieth-century masters",
+      "p": "The architects most often taught in history courses, from Gaudí's Barcelona to Saarinen's airport terminal in New York. Watch the one you're studying before you start the drawings.",
+      "books": [
+        "frank-lloyd-wright",
+        "antonio-gaudi",
+        "loos-ornamental",
+        "mendelsohn-s-incessant-visions",
+        "the-amateur",
+        "the-proposal",
+        "spaces-the-architecture-of-paul-rudolph",
+        "infinite-space-the-architecture-of-john-lautner",
+        "eero-saarinen-the-architect-who-saw-the-future",
+        "kevin-roche-the-quiet-architect"
+      ]
+    },
+    {
+      "h": "Architects of our time",
+      "p": "Architects who have worked in the last few decades, shown in the middle of the work: competitions, clients, models and building sites.",
+      "books": [
+        "from-inside-out-the-architecture-of-peter-zumthor",
+        "big-time",
+        "conversaciones-con-renzo-piano",
+        "eye-over-prague"
+      ]
+    },
+    {
+      "h": "Told by their children",
+      "p": "Like My Architect, these two were made by an architect's son or daughter, so they show the person as closely as the buildings.",
+      "books": [
+        "lullaby-to-my-father",
+        "ada-my-mother-the-architect"
+      ]
+    },
+    {
+      "h": "Beyond the famous names",
+      "p": "Architects the history books often leave out, and other ways of building: four women who shaped North American cities, earth and slate in the Himalayas, houses made from waste, and a town in the Arizona desert.",
+      "books": [
+        "city-dreamers",
+        "didi-contractor-marrying-the-earth-to-the-building",
+        "garbage-warrior",
+        "the-vision-of-paolo-soleri-prophet-in-the-desert"
+      ]
+    }
+  ],
+  "notes": {
+    "the-amateur": "Maria Mauti's film on Piero Portaluppi, the Milanese architect whose buildings and drawings are less known outside Italy.",
+    "big-time": "Follows Bjarke Ingels of BIG for six years as he struggles to complete his largest projects, including W57 in New York and Two World Trade Center."
+  },
+  "faq": [
+    {
+      "q": "What is the best documentary about an architect?",
+      "a": "For most students, My Architect. Nathaniel Kahn goes looking for his father, Louis Kahn, through the buildings he left, including the parliament in Dhaka, and through the people who knew him. It shows a building through the life around it, which is what a precedent study asks of you."
+    },
+    {
+      "q": "Is there a documentary about Frank Lloyd Wright?",
+      "a": "Yes. Ken Burns's two-part series Frank Lloyd Wright (1998) covers his life and work. For one building, The Last Wright follows the Park Inn Hotel in Mason City, Iowa, the only surviving hotel he designed; it is on the site's documentary shelf."
+    },
+    {
+      "q": "Where can I watch documentaries about architects?",
+      "a": "Each film's page on this site links to JustWatch, which lists the streaming and rental services in your country. Some are free through library apps such as Kanopy and Hoopla, or free services with ads; where that has been checked, the film's page says where and when."
+    }
+  ],
+  "related": [
+    {
+      "text": "The best architecture documentaries",
+      "href": "documentaries/best-architecture-documentaries/"
+    },
+    {
+      "text": "All documentaries",
+      "href": "documentaries/"
+    },
+    {
+      "text": "Books on Louis Kahn",
+      "href": "books/louis-kahn/"
+    },
+    {
+      "text": "How to do a precedent study",
+      "href": "guides/precedent-study/"
+    }
+  ]
+}

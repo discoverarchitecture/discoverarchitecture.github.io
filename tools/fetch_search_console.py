@@ -7,6 +7,7 @@ Writes, into --out:
   latest.json    the last 28 days: top queries, pages, countries, devices, query+page pairs, and the same for image search
   indexing.json  Google's verdict on each page it has been asked about (indexed or not, and why), a few hundred pages a day,
                  so the whole sitemap is checked every week or two; its summary counts pages per verdict
+  sitemaps.json  what Google says about each submitted sitemap: when it last read it, pages it found, errors and warnings
 Fails loudly (non-zero exit) on any problem, so a broken job is never mistaken for "no searches".
 
     GSC_SERVICE_ACCOUNT="$(cat key.json)" python3 tools/fetch_search_console.py --out /tmp/gsc
@@ -174,6 +175,28 @@ def inspect(token, site, out_dir, limit, minutes):
     return done, summary
 
 
+def save_sitemaps(token, site, out_dir):
+    """Google's own record of each submitted sitemap (last read, pages found, errors), into sitemaps.json.
+    Extra information only: a failure here is printed and the run goes on."""
+    try:
+        found = call(token, 'GET', f'/webmasters/v3/sites/{urllib.parse.quote(site, safe="")}/sitemaps', attempts=2)
+    except SystemExit as e:
+        print(f'Sitemap status not saved: {e}', flush=True)
+        return
+    maps = [{'path': m.get('path'), 'last_submitted': m.get('lastSubmitted'), 'last_downloaded': m.get('lastDownloaded'),
+             'is_pending': m.get('isPending'), 'errors': int(m.get('errors') or 0), 'warnings': int(m.get('warnings') or 0),
+             'submitted_pages': sum(int(c.get('submitted') or 0) for c in m.get('contents') or [])}
+            for m in found.get('sitemap') or []]
+    with open(os.path.join(out_dir, 'sitemaps.json'), 'w') as f:
+        json.dump({'fetched_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'site': site,
+                   'sitemaps': maps}, f, indent=1)
+    if not maps:
+        print('Google has no sitemap on record for this property: submit sitemap.xml in Search Console.', flush=True)
+    for m in maps:
+        print(f"Sitemap {m['path']}: last read by Google {m['last_downloaded'] or 'never'}, "
+              f"{m['submitted_pages']} pages, {m['errors']} errors, {m['warnings']} warnings.", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
@@ -225,6 +248,7 @@ def main():
     print(f"Last {WINDOW} days, web: {web['clicks']} clicks, {web['impressions']} impressions,",
           f"{len(latest['web']['queries'])} queries, {len(latest['web']['pages'])} pages.",
           f"Image search: {latest['image']['total']['clicks']} clicks.", flush=True)
+    save_sitemaps(token, site, args.out)
     print('Search numbers saved; checking pages for indexing.', flush=True)
     done, summary = inspect(token, site, args.out, args.inspect, args.inspect_minutes) if args.inspect else (0, None)
 

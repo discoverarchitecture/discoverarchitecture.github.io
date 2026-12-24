@@ -1187,7 +1187,9 @@ def sitemap_line(url, mod=None):
 
 
 def studio_guide_urls():
-    """Studio FGA's guides (tools/build_guides.py writes them from tools/studio_guides/<slug>.md)."""
+    """Studio FGA's guides. They moved to archistudioai.com on 18 Dec 2026 and /studio/guides/ now holds noindex
+    forwarding pages (pull request 239), so they stay out of this sitemap; delete the return below only if they come back."""
+    return []
     src = Path(__file__).resolve().parent / 'studio_guides'
     slugs = sorted(f.stem for f in src.glob('*.md') if not f.stem.isupper()) if src.exists() else []
     if not slugs:
