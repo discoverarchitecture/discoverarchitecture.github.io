@@ -251,7 +251,7 @@ TOPBAR = """<header class="top" data-nosnippet>
   <form class="search" action="{up}" method="get" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><label class="sr" for="tq">Search buildings, architects, cities or ideas</label><input id="tq" type="search" name="q" placeholder="Search a building, architect, city or idea…" autocomplete="off" enterkeyhint="search"></form><script src="{up}sitesearch.js" defer></script>
   <a class="tbtn fbtn" href="{up}#filter" aria-label="Filter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span>Filter</span></a>
   {theme_btn}
-  <a class="ai-btn ai-bar" href="https://archistudioai.com/?ref=page" target="_blank" rel="noopener" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
+  <a class="ai-btn ai-bar" href="https://archistudioai.com/?ref=page" target="_blank" rel="nofollow noopener" aria-haspopup="dialog" aria-expanded="false">{ai_spark}<span class="ai-long">AI Jury Presentation Generator</span><span class="ai-short">AI</span></a>
   <div class="play"><button type="button" class="tbtn play-btn" aria-haspopup="menu" aria-expanded="false"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Guess the building?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="play-menu" role="menu" hidden><a role="menuitem" href="{up}play/#daily"><b>Daily five</b><span>Same five for everyone. New every day.</span></a><a role="menuitem" href="{up}play/#endless"><b>Endless</b><span>Keep going until you miss one.</span></a></div></div>
   {share_btn}
@@ -306,7 +306,9 @@ STUDY_GUIDES = [
 
 
 def study_guides(up):
-    return ' · '.join(f'<a href="{h if h.startswith("https://") else up + h}">{e(t)}</a>' for t, h in STUDY_GUIDES)
+    # nofollow on every template link to Archi Studio (24 Dec 2026): Google counts repeated links in the templates of
+    # sites under one owner as link spam unless they are marked. Links written into a guide's text stay plain.
+    return ' · '.join(f'<a href="{h}" target="_blank" rel="nofollow noopener">{e(t)}</a>' if h.startswith('https://') else f'<a href="{up + h}">{e(t)}</a>' for t, h in STUDY_GUIDES)
 
 
 def study_guides_blk(up):
@@ -319,7 +321,7 @@ def studio_banner(up):
     s = STUDIO_BANNER
     return (f'<aside class="block studio-banner" aria-labelledby="studio-banner-h" data-nosnippet><div class="sb-box">'
             f'<h2 id="studio-banner-h">{e(s["heading"])}</h2><p>{e(s["text"])}</p>'
-            f'<a class="sb-go" href="{e(s["link"])}" target="_blank" rel="noopener">{e(s["link_text"])}</a>'
+            f'<a class="sb-go" href="{e(s["link"])}" target="_blank" rel="nofollow noopener">{e(s["link_text"])}</a>'
             f'<p class="sb-guides">Free guides: {study_guides(up)}</p></div></aside>\n')
 
 
@@ -330,7 +332,7 @@ def legal_foot(up):
 FOOT = """<footer class="foot" data-nosnippet>
   <p>Photos are public domain or Creative Commons, credited under each photo and sourced from Wikimedia Commons; a few historic drawings and photos come from the Art Institute of Chicago (public domain).</p>
   <p><a href="{up}">Find Great Architecture</a> · <a href="{up}buildings/">All buildings</a></p>
-  <p><a href="https://archistudioai.com/?ref=footer" target="_blank" rel="noopener">Archi Studio: make an architecture presentation board from your own drawings →</a></p>
+  <p><a href="https://archistudioai.com/?ref=footer" target="_blank" rel="nofollow noopener">Archi Studio, our tool for architecture students →</a></p>
   {legal}
 </footer>
 {dock}
