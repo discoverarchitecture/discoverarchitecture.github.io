@@ -1,121 +1,128 @@
 [
 {
-"school": "Wentworth Institute of Technology",
+"school": "University of Southern California",
 "country": "US",
-"guide": "Architecture guide · Images & Plans",
-"url": "https://library.wit.edu/guides/architecture/images-plans",
-"why": "queue top-up 21 Dec"
+"guide": "Precedent studies guide",
+"url": "https://libguides.usc.edu/precedent",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "University of South Australia",
-"country": "Australia",
-"guide": "Architecture and Interior Architecture guide",
-"url": "https://guides.library.unisa.edu.au/ArchitectureAndInteriorArchitecture",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "San José State University",
+"school": "Ohio University",
 "country": "US",
-"guide": "Architecture guide · California Architecture",
-"url": "https://libguides.sjsu.edu/architecture/CaliforniaArchitecture",
-"why": "queue top-up 21 Dec"
+"guide": "Interior Architecture guide",
+"url": "https://libguides.library.ohio.edu/interiorarchitecture",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "University of Chicago",
+"school": "Merrimack College",
 "country": "US",
-"guide": "ARCH 24199 course guide",
-"url": "https://guides.lib.uchicago.edu/ARCH24199",
-"why": "queue top-up 21 Dec"
+"guide": "Architecture guide · Websites",
+"url": "https://libguides.merrimack.edu/architecture/Websites",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "Ithaca College",
+"school": "Blinn College",
 "country": "US",
-"guide": "Architecture research guide",
-"url": "https://libguides.ithaca.edu/c.php?g=873718",
-"why": "queue top-up 21 Dec"
+"guide": "ARCH 1302 guide",
+"url": "https://libguides.blinn.edu/arch/1302",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "University of Waterloo",
-"country": "Canada",
-"guide": "Canadian Architecture guide · Contemporary Architecture",
-"url": "https://subjectguides.uwaterloo.ca/canadianarchitecture/contemporaryarchitecture",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "Virginia Tech",
+"school": "Santa Fe College",
 "country": "US",
+"guide": "Architecture guide",
+"url": "https://sfcollege.libguides.com/architecture/books",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "York County Community College",
+"country": "US",
+"guide": "ARC 101 guide",
+"url": "https://virtual.yccc.edu/arc101",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Vanderbilt University",
+"country": "US",
+"guide": "Modern Architecture guide",
+"url": "https://researchguides.library.vanderbilt.edu/ModernArchitecture-Worsnick",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Columbia University",
+"country": "US",
+"guide": "Frank Lloyd Wright Research Guide",
+"url": "https://guides.library.columbia.edu/frank-lloyd-wright",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Smith College",
+"country": "US",
+"guide": "Landscape Studies guide · Websites",
+"url": "https://libguides.smith.edu/landscapestudies/websites",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "University of Utah",
+"country": "US",
+"guide": "Architecture guide",
+"url": "https://campusguides.lib.utah.edu/c.php?g=160527",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Oxford Brookes University",
+"country": "UK",
+"guide": "Architecture and Interior Architecture",
+"url": "https://www.brookes.ac.uk/library/resources-and-services/course-resource-help/architecture-and-interior-architecture",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "University of Northampton",
+"country": "UK",
+"guide": "Architecture guide",
+"url": "https://libguides.northampton.ac.uk/architecture",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "London South Bank University",
+"country": "UK",
 "guide": "Architecture subject guide",
-"url": "https://guides.lib.vt.edu/subject-guides/arch",
-"why": "queue top-up 21 Dec"
+"url": "https://library.lsbu.ac.uk/architecture",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "Rhode Island School of Design",
-"country": "US",
-"guide": "Architectural Drawings guide",
-"url": "https://risd.libguides.com/architecturaldrawings",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "Ohio State University",
-"country": "US",
+"school": "De Montfort University",
+"country": "UK",
 "guide": "Architecture guide",
-"url": "https://guides.osu.edu/c.php?g=312711",
-"why": "queue top-up 21 Dec"
+"url": "https://library.dmu.ac.uk/arch/home",
+"why": "queue top-up 24 Dec"
 },
 {
-"school": "University of Wisconsin-Milwaukee",
+"school": "Norwich University of the Arts",
+"country": "UK",
+"guide": "Architecture subject page",
+"url": "https://library.norwichuni.ac.uk/?p=3968",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Queensland University of Technology",
+"country": "Australia",
+"guide": "Interior Architecture guide",
+"url": "https://libguides.library.qut.edu.au/getstarted/studyarea/architecture-builtenvironment/interior-architecture",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Berlin International University of Applied Sciences",
+"country": "Germany",
+"guide": "Architecture and Design faculty guide",
+"url": "https://libguides.berlin-international.de/books/by-faculty/page/faculty-of-architecture-and-design",
+"why": "queue top-up 24 Dec"
+},
+{
+"school": "Getty Research Institute",
 "country": "US",
-"guide": "Architecture & Urban Planning guide",
-"url": "https://guides.library.uwm.edu/arch_up",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "University of Arkansas",
-"country": "US",
-"guide": "Architectural Design guide",
-"url": "https://libguides.uark.edu/archdesign",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "University of Texas at Arlington",
-"country": "US",
-"guide": "Architecture guide · Resources",
-"url": "https://libguides.uta.edu/architecture/resources",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "Catholic University of America",
-"country": "US",
-"guide": "Architecture and Planning guide",
-"url": "https://guides.lib.cua.edu/ArchPlan",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "Portland State University",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://guides.library.pdx.edu/architecture",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "South East Technological University (Carlow)",
-"country": "Ireland",
-"guide": "Architecture guide",
-"url": "https://libguides.itcarlow.ie/architecture",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "The Cooper Union",
-"country": "US",
-"guide": "Art and Architecture guide",
-"url": "https://library.cooper.edu/art-and-architecture",
-"why": "queue top-up 21 Dec"
-},
-{
-"school": "University of Texas at San Antonio",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://libguides.utsa.edu/architecture",
-"why": "queue top-up 21 Dec"
+"guide": "Architecture and Design guide",
+"url": "https://libguides.getty.edu/architecture_design/architects_designers",
+"why": "queue top-up 24 Dec"
 }
 ]
