@@ -1188,7 +1188,9 @@ day,path,count
 2026-12-23,studio/scroll/50,2
 2026-12-23,studio/scroll/75,1
 2026-12-23,studio/typed/q,2
-2026-12-24,/studio,1
+2026-12-24,/studio,3
+2026-12-24,studio/ai-button,1
 2026-12-24,studio/click/home/hpick,1
-2026-12-24,studio/flow/paywall,1
-2026-12-24,studio/screen/home,1
+2026-12-24,studio/flow/paywall,3
+2026-12-24,studio/screen/home,3
+2026-12-24,studio/scroll/25,1
