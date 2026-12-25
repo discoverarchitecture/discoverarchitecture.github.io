@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-25T13:30:42+00:00",
+ "fetched_at": "2026-12-25T22:43:34+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7749,
+ "visits_30d": 7759,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 163,
+     "count": 164,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -159,6 +159,22 @@
      "max": 1
     },
     {
+     "count": 17,
+     "path_id": 118234266,
+     "path": "/guides/a1-presentation-board",
+     "event": false,
+     "title": "How to Make an A1 Architecture Presentation Board (Guide)",
+     "max": 1
+    },
+    {
+     "count": 17,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
      "count": 16,
      "path_id": 121730660,
      "path": "studio/click/q/chip",
@@ -180,22 +196,6 @@
      "path": "studio/video/play",
      "event": true,
      "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
-     "count": 16,
-     "path_id": 118234266,
-     "path": "/guides/a1-presentation-board",
-     "event": false,
-     "title": "How to Make an A1 Architecture Presentation Board (Guide)",
-     "max": 1
-    },
-    {
-     "count": 16,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -360,6 +360,14 @@
     },
     {
      "count": 8,
+     "path_id": 114317607,
+     "path": "/ideas/adaptive-reuse",
+     "event": false,
+     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
+     "max": 1
+    },
+    {
+     "count": 8,
      "path_id": 113976891,
      "path": "play/endless/over",
      "event": true,
@@ -404,14 +412,6 @@
      "path": "studio/click/price/tier",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 price \u00b7 tier",
-     "max": 1
-    },
-    {
-     "count": 7,
-     "path_id": 114317607,
-     "path": "/ideas/adaptive-reuse",
-     "event": false,
-     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
      "max": 1
     },
     {
@@ -608,6 +608,14 @@
     },
     {
      "count": 4,
+     "path_id": 133408158,
+     "path": "/books/best-architecture-books-for-students",
+     "event": false,
+     "title": "Best Architecture Books for Students: 40 to Read (2026)",
+     "max": 2
+    },
+    {
+     "count": 4,
      "path_id": 133228506,
      "path": "/buildings/chichu-art-museum",
      "event": false,
@@ -797,30 +805,22 @@
      "event": false,
      "title": "25 bis rue Franklin by Auguste Perret: photos & key features",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 114404358,
-     "path": "/ideas/cantilever",
-     "event": false,
-     "title": "Cantilever architecture examples: 178 buildings & photos",
-     "max": 1
     }
    ],
-   "total": 1537,
+   "total": 1541,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1198,
+     "count": 1201,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 267,
+     "count": 268,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 72,
+     "count": 73,
      "ref_scheme": "h"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 38,
+     "count": 39,
      "ref_scheme": "g"
     },
     {
@@ -1010,6 +1010,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "www.startpage.com",
+     "name": "www.startpage.com",
+     "count": 1,
+     "ref_scheme": "h"
+    },
+    {
      "id": "ya.ru",
      "name": "ya.ru",
      "count": 1,
@@ -1053,12 +1059,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2048
+     "count": 2053
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 442
+     "count": 447
     },
     {
      "id": "Firefox",
@@ -1077,17 +1083,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1576
+     "count": 1578
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 349
+     "count": 354
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 247
+     "count": 250
     },
     {
      "id": "macOS",
@@ -1107,12 +1113,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 364
+     "count": 368
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 356
+     "count": 357
     },
     {
      "id": "SG",
@@ -1127,12 +1133,12 @@
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 103
+     "count": 104
     },
     {
      "id": "DE",
      "name": "Germany",
-     "count": 102
+     "count": 103
     },
     {
      "id": "GB",
@@ -1160,14 +1166,14 @@
      "count": 54
     },
     {
-     "id": "MX",
-     "name": "Mexico",
+     "id": "BE",
+     "name": "Belgium",
      "count": 49
     },
     {
-     "id": "BE",
-     "name": "Belgium",
-     "count": 48
+     "id": "MX",
+     "name": "Mexico",
+     "count": 49
     },
     {
      "id": "JP",
@@ -1485,6 +1491,11 @@
      "count": 2
     },
     {
+     "id": "NZ",
+     "name": "New Zealand",
+     "count": 2
+    },
+    {
      "id": "SD",
      "name": "Sudan",
      "count": 2
@@ -1520,11 +1531,6 @@
      "count": 1
     },
     {
-     "id": "NZ",
-     "name": "New Zealand",
-     "count": 1
-    },
-    {
      "id": "RE",
      "name": "R\u00e9union",
      "count": 1
@@ -1550,6 +1556,11 @@
      "count": 1
     },
     {
+     "id": "UG",
+     "name": "Uganda",
+     "count": 1
+    },
+    {
      "id": "YE",
      "name": "Yemen",
      "count": 1
@@ -1562,7 +1573,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 579
+     "count": 587
     },
     {
      "id": "tablet",
@@ -1572,7 +1583,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1795
+     "count": 1797
     },
     {
      "id": "desktophd",
@@ -1592,7 +1603,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2563
+     "count": 2573
     }
    ],
    "more": false
