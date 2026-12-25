@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-24T11:52:36+00:00",
+ "fetched_at": "2026-12-25T11:44:52+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-27",
- "end": "2026-12-24",
+ "start": "2026-11-28",
+ "end": "2026-12-25",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 96,
-   "ctr": 0.0521,
-   "position": 51.2
+   "impressions": 100,
+   "ctr": 0.05,
+   "position": 49.2
   },
   "queries": [
    {
@@ -62,6 +62,13 @@
     "position": 97
    },
    {
+    "query": "looking for architecture",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 99
+   },
+   {
     "query": "mode gakuen cocoon tower",
     "clicks": 0,
     "impressions": 5,
@@ -94,9 +101,9 @@
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 5,
-    "impressions": 17,
-    "ctr": 0.2941,
-    "position": 30.9
+    "impressions": 19,
+    "ctr": 0.2632,
+    "position": 32.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/acros-fukuoka/",
@@ -157,9 +164,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/city-hochhaus-leipzig/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 51
+    "position": 10
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/corpus-christi-church-aachen/",
@@ -167,6 +174,27 @@
     "impressions": 1,
     "ctr": 0,
     "position": 11
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/denver-art-museum-hamilton-building/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/deutsche-bank-place/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 93
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/festspielhaus-baden-baden/",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 6.5
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/goldsmith-street/",
@@ -283,9 +311,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/national-taichung-theater/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 74.5
+    "position": 78
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/neviges-pilgrimage-church/",
@@ -369,7 +397,7 @@
     "clicks": 0,
     "impressions": 4,
     "ctr": 0,
-    "position": 52
+    "position": 39.8
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/siedlung-halen/",
@@ -474,9 +502,9 @@
    {
     "country": "aus",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 74
+    "position": 77.2
    },
    {
     "country": "aze",
@@ -516,9 +544,9 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0,
-    "position": 70
+    "position": 62.7
    },
    {
     "country": "col",
@@ -600,9 +628,9 @@
    {
     "country": "rus",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 74
+    "position": 82.3
    },
    {
     "country": "tun",
@@ -621,9 +649,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 20,
+    "impressions": 23,
     "ctr": 0,
-    "position": 18.6
+    "position": 12
    },
    {
     "country": "vnm",
@@ -651,16 +679,16 @@
    {
     "device": "DESKTOP",
     "clicks": 3,
-    "impressions": 35,
-    "ctr": 0.0857,
-    "position": 46.6
+    "impressions": 42,
+    "ctr": 0.0714,
+    "position": 44.0
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 60,
-    "ctr": 0.0167,
-    "position": 54.7
+    "impressions": 57,
+    "ctr": 0.0175,
+    "position": 53.9
    },
    {
     "device": "TABLET",
@@ -726,6 +754,14 @@
     "impressions": 1,
     "ctr": 0,
     "position": 97
+   },
+   {
+    "query": "looking for architecture",
+    "page": "https://findgreatarchitecture.com/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 99
    },
    {
     "query": "mode gakuen cocoon tower",
