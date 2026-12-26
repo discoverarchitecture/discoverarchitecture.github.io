@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-25T11:44:52+00:00",
+ "fetched_at": "2026-12-26T11:14:13+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-28",
- "end": "2026-12-25",
+ "start": "2026-11-29",
+ "end": "2026-12-26",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 100,
-   "ctr": 0.05,
-   "position": 49.2
+   "impressions": 92,
+   "ctr": 0.0543,
+   "position": 48.4
   },
   "queries": [
    {
@@ -71,9 +71,9 @@
    {
     "query": "mode gakuen cocoon tower",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 82.8
+    "position": 83
    },
    {
     "query": "site:www.greatarchitect.ru",
@@ -88,22 +88,15 @@
     "impressions": 1,
     "ctr": 0,
     "position": 86
-   },
-   {
-    "query": "virasate khalsa",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 93
    }
   ],
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 5,
-    "impressions": 19,
-    "ctr": 0.2632,
-    "position": 32.9
+    "impressions": 21,
+    "ctr": 0.2381,
+    "position": 36.7
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/acros-fukuoka/",
@@ -113,25 +106,11 @@
     "position": 86
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/aore-nagaoka/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 28
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/aqua-tower/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 81
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/argo-contemporary-art-museum/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 50.5
+    "position": 64
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/bank-of-america-tower/",
@@ -150,9 +129,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/brazilian-museum-of-sculpture-mube/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 74
+    "position": 82
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/capilla-lomas-de-cuernavaca/",
@@ -239,13 +218,6 @@
     "position": 55
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/kunstmuseum-moritzburg-extension/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 36
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/lentos-kunstmuseum-linz/",
     "clicks": 0,
     "impressions": 1,
@@ -290,16 +262,16 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 14,
     "ctr": 0,
-    "position": 75.4
+    "position": 74.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/musee-de-la-romanite/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 39
+    "position": 1
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/national-kaohsiung-center-for-the-arts/",
@@ -451,9 +423,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/virasat-e-khalsa/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 48.5
+    "position": 4
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/wexner-center-for-the-arts/",
@@ -507,13 +479,6 @@
     "position": 77.2
    },
    {
-    "country": "aze",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 68
-   },
-   {
     "country": "bgd",
     "clicks": 0,
     "impressions": 1,
@@ -530,9 +495,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 14,
+    "impressions": 13,
     "ctr": 0,
-    "position": 63.1
+    "position": 64.3
    },
    {
     "country": "brn",
@@ -544,16 +509,9 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 62.7
-   },
-   {
-    "country": "col",
-    "clicks": 0,
     "impressions": 2,
     "ctr": 0,
-    "position": 70
+    "position": 53
    },
    {
     "country": "dnk",
@@ -591,13 +549,6 @@
     "position": 74
    },
    {
-    "country": "isr",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 28
-   },
-   {
     "country": "ita",
     "clicks": 0,
     "impressions": 2,
@@ -614,9 +565,9 @@
    {
     "country": "pak",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 64.3
+    "position": 56
    },
    {
     "country": "phl",
@@ -633,13 +584,6 @@
     "position": 82.3
    },
    {
-    "country": "tun",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 37
-   },
-   {
     "country": "ury",
     "clicks": 0,
     "impressions": 1,
@@ -649,16 +593,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 23,
+    "impressions": 24,
     "ctr": 0,
-    "position": 12
-   },
-   {
-    "country": "vnm",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 36
+    "position": 13.6
    },
    {
     "country": "xkk",
@@ -681,14 +618,14 @@
     "clicks": 3,
     "impressions": 42,
     "ctr": 0.0714,
-    "position": 44.0
+    "position": 43.2
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 57,
-    "ctr": 0.0175,
-    "position": 53.9
+    "impressions": 49,
+    "ctr": 0.0204,
+    "position": 53.7
    },
    {
     "device": "TABLET",
@@ -767,9 +704,9 @@
     "query": "mode gakuen cocoon tower",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 82.8
+    "position": 83
    },
    {
     "query": "site:www.greatarchitect.ru",
@@ -786,14 +723,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 86
-   },
-   {
-    "query": "virasate khalsa",
-    "page": "https://findgreatarchitecture.com/buildings/virasat-e-khalsa/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 93
    }
   ]
  },

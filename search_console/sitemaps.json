@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-25T11:44:58+00:00",
+ "fetched_at": "2026-12-26T11:14:23+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "sitemaps": [
   {
    "path": "https://findgreatarchitecture.com/sitemap.xml",
    "last_submitted": "2026-10-29T14:02:46.804Z",
-   "last_downloaded": "2026-11-24T23:55:06.354Z",
+   "last_downloaded": "2026-12-25T12:03:51.194Z",
    "is_pending": false,
    "errors": 0,
    "warnings": 0,
-   "submitted_pages": 2765
+   "submitted_pages": 477
   }
  ]
 }

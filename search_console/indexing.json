@@ -1,434 +1,434 @@
 {
- "updated_at": "2026-12-25T11:52:47+00:00",
+ "updated_at": "2026-12-26T11:22:23+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "summary": {
   "sitemap_pages": 477,
   "checked": 477,
-  "indexed": 167,
-  "indexed_share": 0.35,
+  "indexed": 153,
+  "indexed_share": 0.321,
   "by_state": {
-   "Crawled - currently not indexed": 226,
-   "Submitted and indexed": 167,
+   "Crawled - currently not indexed": 240,
+   "Submitted and indexed": 153,
    "URL is unknown to Google": 63,
    "Excluded by \u2018noindex\u2019 tag": 21
   }
  },
  "pages": {
   "https://findgreatarchitecture.com/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-12-22",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/alvar-aalto/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/alvaro-siza/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/antoni-gaudi/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/arata-isozaki/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/aris-konstantinidis/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/arne-jacobsen/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/auguste-perret/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/big/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/carlos-raul-villanueva/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/charles-correa/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/daniel-libeskind/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/david-chipperfield/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/eero-saarinen/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/erich-mendelsohn/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/frank-gehry/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-18",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/frank-lloyd-wright/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/fumihiko-maki/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-22",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/gordon-bunshaft/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/gottfried-bohm/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/harry-seidler/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/henry-hobson-richardson/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/herzog-and-de-meuron/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-18",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/i-m-pei/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/james-stirling/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/jean-nouvel/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/jorn-utzon/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/kengo-kuma/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/kenzo-tange/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/kisho-kurokawa/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/kunio-maekawa/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/le-corbusier/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-18",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/louis-kahn/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/louis-sullivan/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/marcel-breuer/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/mario-botta/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/mies-van-der-rohe/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/mimar-sinan/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/moshe-safdie/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/mvrdv/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-28",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/nikken-sekkei/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/norman-foster/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-19",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/oma/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-19",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/oscar-niemeyer/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-19",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/paul-rudolph/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/philip-johnson/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/pier-luigi-nervi/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/rafael-moneo/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/renzo-piano/": {
-   "checked": "2026-12-25",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-19",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/richard-meier/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/richard-rogers/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-23",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/sanaa/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/santiago-calatrava/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/shigeru-ban/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/som/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/steven-holl/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/tadao-ando/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/toyo-ito/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/architects/zaha-hadid/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
@@ -442,7 +442,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/books/architecture-theory-books/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
@@ -463,35 +463,35 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/books/le-corbusier/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/books/louis-kahn/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/1-bligh-street/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/122-leadenhall-street/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -505,14 +505,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/21-21-design-sight/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/56-leonard-street/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -526,14 +526,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/aami-park/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/aiwan-e-sadr/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -547,14 +547,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/al-rifai-mosque-cairo/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/alden-dow-house-and-studio/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-12-23",
@@ -568,7 +568,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/alila-villas-uluwatu/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -582,14 +582,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/angkor-wat/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/anna-centenary-library/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -603,14 +603,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/antwerpen-centraal-station/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/aqua-tower/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -631,7 +631,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/atakule/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-21",
@@ -652,14 +652,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/australia-square/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-14",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/bank-of-georgia-headquarters/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -673,14 +673,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/baron-empain-palace/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/bayard-condict-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-19",
@@ -694,7 +694,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/beijing-railway-station/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-12-22",
@@ -708,7 +708,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/bensberg-town-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -722,21 +722,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/bibliotheque-sainte-genevieve/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/bilbao-metro-fosteritos/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/biswa-bangla-gate/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -750,14 +750,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/blenheim-palace/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/blues-point-tower/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -771,21 +771,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/borobudur/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/braga-municipal-stadium/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/breuer-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
@@ -813,14 +813,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/byker-wall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/caixaforum-madrid/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -834,7 +834,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/casa-de-ferro-maputo/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -848,14 +848,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/castello-di-rivoli/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/catedral-de-talca/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -876,10 +876,10 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/centro-de-exposicoes-centro-administrativo-da-bahia/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-15",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/chand-baori/": {
@@ -890,21 +890,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/chapelle-du-rosaire/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-20",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/chateau-frontenac/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/chiang-kai-shek-memorial-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -918,7 +918,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/chichu-art-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -939,16 +939,16 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/church-of-san-giovanni-battista/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/church-of-st-joan-of-arc/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-17",
    "google_canonical": null
   },
@@ -960,21 +960,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/cidade-das-artes/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/city-of-arts-and-sciences/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-13",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-24",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/coltejer-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
@@ -1002,24 +1002,24 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/copenhill/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/custom-house-dublin/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/daily-express-building-london/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-15",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/denver-art-museum-hamilton-building/": {
@@ -1037,28 +1037,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/dorset-street-flats/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/eastgate-centre/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/esplanade-theatres-on-the-bay/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/faisal-mosque/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -1079,35 +1079,35 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/flamengo-park/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/foguang-temple-east-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/fondation-cartier/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/forbidden-city/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/ford-foundation-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -1121,7 +1121,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/fredensborg-houses/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
@@ -1142,7 +1142,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/german-maritime-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1163,28 +1163,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/grande-halle-de-la-villette/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/great-mosque-of-rome/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-21",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-24",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/groninger-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/grundtvig-s-church/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -1198,28 +1198,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hagia-sophia/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hangzhou-olympic-sports-expo-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hanoi-opera-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/heathrow-terminal-5/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1240,7 +1240,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hibiya-public-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1254,14 +1254,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/home-federal-savings-des-moines/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hong-kong-design-institute/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
@@ -1282,7 +1282,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/hornbaekhus/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -1296,7 +1296,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/humble-administrator-s-garden/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -1310,14 +1310,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/india-habitat-centre/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/itamaraty-palace/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
@@ -1338,14 +1338,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/jin-mao-tower/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/john-hancock-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1380,7 +1380,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/kaufmann-desert-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
@@ -1401,21 +1401,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/kleinhans-music-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/knut-hamsun-centre/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/kuala-lumpur-railway-station/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -1429,14 +1429,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/la-grande-borne/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/lahore-expo-centre/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
@@ -1457,17 +1457,17 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/lester-b-pearson-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/library-of-birmingham/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-20",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/liederhalle/": {
@@ -1485,7 +1485,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/los-angeles-county-hall-of-records/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1527,7 +1527,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/martinelli-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1541,7 +1541,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/mercado-municipal-de-sao-paulo/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -1590,7 +1590,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/montreal-biosphere/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -1604,7 +1604,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/museum-brandhorst/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1674,7 +1674,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/national-kaohsiung-center-for-the-arts/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -1702,7 +1702,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/national-museum-of-japanese-history/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -1716,7 +1716,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/national-palace-museum-taipei/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1730,14 +1730,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/national-taichung-theater/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/nelum-pokuna-mahinda-rajapaksa-theatre/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -1772,7 +1772,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/new-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1786,7 +1786,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/new-world-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -1807,24 +1807,24 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/noa-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/nuovo-villaggio-matteotti/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/oakes-ames-memorial-hall/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "last_crawl": "2026-10-15",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "last_crawl": "2026-12-25",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/okanoyama-museum-of-art/": {
@@ -1842,7 +1842,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/oregon-convention-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1856,28 +1856,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/pacific-design-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/padre-pio-pilgrimage-church/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/palace-of-justice-putrajaya/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/palace-of-justice-sao-paulo/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1891,7 +1891,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/palace-of-westminster/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -1912,7 +1912,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/palacio-lapido/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -1933,21 +1933,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/park-guell/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/parliament-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/paul-vi-audience-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -1961,14 +1961,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/peter-b-lewis-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-12-23",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/petrobras-headquarters-edise/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -1989,7 +1989,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/piazza-d-italia/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
@@ -2010,21 +2010,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/ponte-della-costituzione/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-17",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/pope-leighey-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/preston-bus-station/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
@@ -2038,14 +2038,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/prime-tower/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/quartier-schutzenstrasse/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -2059,28 +2059,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/reichstag/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/reliance-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/reunion-tower/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/rialto-towers/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -2101,14 +2101,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/rmit-design-hub/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/robie-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
@@ -2122,14 +2122,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/rookery-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/rose-seidler-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
@@ -2143,35 +2143,35 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/royal-greenhouses-laeken/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/royal-palace-amsterdam/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/royal-pavilion-brighton/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/saint-benedict-chapel/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/saint-cyr-house-brussels/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
@@ -2199,28 +2199,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/sappaya-sapasathan/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/sarasota-high-school/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/scheepvaarthuis-amsterdam/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/schindler-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -2248,14 +2248,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/shah-mosque-isfahan/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/shanghai-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -2276,21 +2276,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/sofia-central-station/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/spa-green-estate/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/st-george-cathedral-addis-ababa/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
@@ -2304,14 +2304,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/st-joseph-s-church/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-19",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/st-pancras-railway-station/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-17",
@@ -2325,7 +2325,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stadio-renato-dall-ara/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-19",
@@ -2339,49 +2339,49 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stata-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-17",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stazione-di-milano-centrale/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stazione-di-venezia-santa-lucia/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stockholm-city-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/stockholm-court-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-22",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/supreme-court-of-pakistan/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/suzhou-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -2416,28 +2416,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/tai-kwun/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/taipei-fine-arts-museum/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/tass-building-moscow/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/teatro-degli-arcimboldi/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -2451,28 +2451,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/temple-of-heaven/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/thorncrown-chapel/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/tianjin-binhai-library/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
@@ -2493,7 +2493,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/toyota-stadium/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-16",
@@ -2514,35 +2514,35 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/tsukuba-center-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/twa-flight-center/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/uea-ziggurats/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/unity-temple/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/universita-luigi-bocconi-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-14",
@@ -2556,35 +2556,35 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/university-of-ruhuna/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/university-of-warsaw-library/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/vanna-venturi-house/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/viaduc-de-garabit/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/villa-arson/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-20",
@@ -2619,21 +2619,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/watergate-complex/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/weston-library-oxford/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/whitechapel-gallery-london/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-21",
@@ -2647,7 +2647,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/wollaton-hall/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-16",
@@ -2661,9 +2661,9 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/wyndham-court/": {
-   "checked": "2026-12-24",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
+   "checked": "2026-12-26",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-13",
    "google_canonical": null
   },
@@ -2675,21 +2675,21 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/ympyratalo/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/zarya-vostoka-building/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-15",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/buildings/zaryadye-park/": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-26",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "last_crawl": "2026-10-13",
@@ -2703,7 +2703,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/cities/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-28",
@@ -2773,14 +2773,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/aalto/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
@@ -2794,28 +2794,28 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/ada-my-mother-the-architect/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/antonio-gaudi/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/battle-for-the-city/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/berlin-babylon/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
@@ -2829,280 +2829,280 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/city-dreamers/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/city-of-gold/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/conversaciones-con-renzo-piano/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/didi-contractor-marrying-the-earth-to-the-building/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/dilli/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/eames-the-architect-and-the-painter/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/eye-over-prague/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/frank-lloyd-wright/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/from-inside-out-the-architecture-of-peter-zumthor/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/garbage-warrior/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/great-expectations/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/i-am-belfast/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/if-you-build-it/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/infinite-space-the-architecture-of-john-lautner/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/l-esprit-de-mopti/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/loos-ornamental/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/louis-kahn-s-tiger-city/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/lullaby-to-my-father/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/marvellous-melbourne/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/mendelsohn-s-incessant-visions/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/monument-to-the-dream/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/my-architect/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/ruins-of-the-reich/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/sagrada-el-misteri-de-la-creacio/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/sea-point-days/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/sketches-of-frank-gehry/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/sotsgorod-cities-for-utopia/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/spaces-the-architecture-of-paul-rudolph/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/taq-kasra-wonder-of-architecture/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-amateur/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-delhi-way/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-last-wright-frank-lloyd-wright-and-the-park-inn-hotel/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-new-world/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-proposal/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-pruitt-igoe-myth/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/the-vision-of-paolo-soleri-prophet-in-the-desert/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/tokyo-is-dreaming/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/unfinished-spaces/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/urbanized/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/documentaries/visual-acoustics-the-modernism-of-julius-shulman/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "last_crawl": "",
@@ -3130,7 +3130,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/ideas/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-26",
@@ -3179,14 +3179,14 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/play/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-27",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/pricing/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-29",
@@ -3207,77 +3207,77 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-27",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/art-deco/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/art-nouveau/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/brutalism/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/contemporary/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/deconstructivism/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-20",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/high-tech/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-21",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/modernism/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-27",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/parametric/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-28",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/postmodernism/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-28",
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/styles/regionalism/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Excluded by \u2018noindex\u2019 tag",
    "last_crawl": "2026-10-20",
@@ -3291,7 +3291,7 @@
    "google_canonical": null
   },
   "https://findgreatarchitecture.com/types/": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "last_crawl": "2026-10-20",
