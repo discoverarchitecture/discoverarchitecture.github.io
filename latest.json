@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-25T22:43:34+00:00",
+ "fetched_at": "2026-12-26T05:36:08+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7759,
+ "visits_30d": 7763,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 164,
+     "count": 154,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 134,
+     "count": 131,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 126,
+     "count": 123,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 4
     },
     {
-     "count": 126,
+     "count": 123,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 41,
+     "count": 40,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -287,14 +287,6 @@
      "max": 2
     },
     {
-     "count": 10,
-     "path_id": 113751701,
-     "path": "/styles/postmodernism",
-     "event": false,
-     "title": "Postmodern architecture: 150 buildings with photos & plans",
-     "max": 1
-    },
-    {
      "count": 9,
      "path_id": 117212605,
      "path": "studio/click/home/sec",
@@ -308,6 +300,14 @@
      "path": "/buildings/baron-empain-palace",
      "event": false,
      "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
+    },
+    {
+     "count": 9,
+     "path_id": 113751701,
+     "path": "/styles/postmodernism",
+     "event": false,
+     "title": "Postmodern architecture: 150 buildings with photos & plans",
      "max": 1
     },
     {
@@ -360,14 +360,6 @@
     },
     {
      "count": 8,
-     "path_id": 114317607,
-     "path": "/ideas/adaptive-reuse",
-     "event": false,
-     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
-     "max": 1
-    },
-    {
-     "count": 8,
      "path_id": 113976891,
      "path": "play/endless/over",
      "event": true,
@@ -415,20 +407,20 @@
      "max": 1
     },
     {
+     "count": 7,
+     "path_id": 114317607,
+     "path": "/ideas/adaptive-reuse",
+     "event": false,
+     "title": "Adaptive reuse architecture examples: 194 buildings & photos",
+     "max": 1
+    },
+    {
      "count": 6,
      "path_id": 132363405,
      "path": "/buildings/al-faisaliah-tower",
      "event": false,
      "title": "Al Faisaliah Tower by Foster + Partners: photos",
      "max": 2
-    },
-    {
-     "count": 6,
-     "path_id": 123726865,
-     "path": "/types/pavilions",
-     "event": false,
-     "title": "Pavilion architecture: 58 buildings with photos & plans",
-     "max": 1
     },
     {
      "count": 6,
@@ -444,14 +436,6 @@
      "path": "studio/click/price/pay",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 price \u00b7 pay",
-     "max": 1
-    },
-    {
-     "count": 6,
-     "path_id": 121021380,
-     "path": "/studio/guides/architecture-jury-presentation-slides",
-     "event": false,
-     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
      "max": 1
     },
     {
@@ -496,10 +480,26 @@
     },
     {
      "count": 5,
+     "path_id": 123726865,
+     "path": "/types/pavilions",
+     "event": false,
+     "title": "Pavilion architecture: 58 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 5,
      "path_id": 121135577,
      "path": "/studio/guides/architecture-concept-diagram-ideas",
      "event": false,
      "title": "Architecture Concept Diagram Ideas: 10 That Work",
+     "max": 1
+    },
+    {
+     "count": 5,
+     "path_id": 121021380,
+     "path": "/studio/guides/architecture-jury-presentation-slides",
+     "event": false,
+     "title": "How to Structure a 10\u201315 Slide Architecture Jury Deck",
      "max": 1
     },
     {
@@ -564,14 +564,6 @@
      "path": "/styles/parametric",
      "event": false,
      "title": "Parametric architecture: 52 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 113963357,
-     "path": "/types/housing",
-     "event": false,
-     "title": "Housing architecture: 248 buildings with photos & plans",
      "max": 1
     },
     {
@@ -728,14 +720,6 @@
     },
     {
      "count": 4,
-     "path_id": 124846373,
-     "path": "/buildings/galaxy-soho",
-     "event": false,
-     "title": "Galaxy SOHO by Zaha Hadid Architects: photos & plans",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 122910959,
      "path": "/buildings/cbs-building",
      "event": false,
@@ -805,22 +789,38 @@
      "event": false,
      "title": "25 bis rue Franklin by Auguste Perret: photos & key features",
      "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 114404358,
+     "path": "/ideas/cantilever",
+     "event": false,
+     "title": "Cantilever architecture examples: 178 buildings & photos",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 114347812,
+     "path": "/buildings/cept-university",
+     "event": false,
+     "title": "CEPT University by B. V. Doshi, 1966: photos & key features",
+     "max": 1
     }
    ],
-   "total": 1541,
+   "total": 1516,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1201,
+     "count": 1174,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 268,
+     "count": 262,
      "ref_scheme": "h"
     },
     {
@@ -832,37 +832,37 @@
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 211,
+     "count": 206,
      "ref_scheme": "c"
     },
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 73,
+     "count": 74,
      "ref_scheme": "h"
     },
     {
      "id": "Google",
      "name": "Google",
-     "count": 66,
+     "count": 51,
      "ref_scheme": "g"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 45,
+     "count": 46,
      "ref_scheme": "c"
     },
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 39,
+     "count": 38,
      "ref_scheme": "g"
     },
     {
      "id": "Yandex",
      "name": "Yandex",
-     "count": 18,
+     "count": 17,
      "ref_scheme": "g"
     },
     {
@@ -920,12 +920,6 @@
      "ref_scheme": "c"
     },
     {
-     "id": "perplexity",
-     "name": "perplexity",
-     "count": 6,
-     "ref_scheme": "c"
-    },
-    {
      "id": "wall",
      "name": "wall",
      "count": 6,
@@ -936,6 +930,12 @@
      "name": "www.linkedin.com",
      "count": 5,
      "ref_scheme": "h"
+    },
+    {
+     "id": "perplexity",
+     "name": "perplexity",
+     "count": 5,
+     "ref_scheme": "c"
     },
     {
      "id": "com.linkedin.android",
@@ -1059,17 +1059,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2053
+     "count": 2006
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 447
+     "count": 444
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 72
+     "count": 68
     },
     {
      "name": "",
@@ -1083,27 +1083,27 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1578
+     "count": 1530
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 354
+     "count": 350
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 250
+     "count": 249
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 221
+     "count": 219
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 170
+     "count": 171
     }
    ],
    "more": false
@@ -1113,27 +1113,22 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 368
+     "count": 367
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 357
+     "count": 356
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 243
+     "count": 238
     },
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 143
-    },
-    {
-     "id": "BR",
-     "name": "Brazil",
-     "count": 104
+     "count": 139
     },
     {
      "id": "DE",
@@ -1143,7 +1138,12 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 102
+     "count": 101
+    },
+    {
+     "id": "BR",
+     "name": "Brazil",
+     "count": 100
     },
     {
      "id": "TR",
@@ -1153,11 +1153,6 @@
     {
      "id": "KZ",
      "name": "Kazakhstan",
-     "count": 63
-    },
-    {
-     "id": "UZ",
-     "name": "Uzbekistan",
      "count": 63
     },
     {
@@ -1176,24 +1171,29 @@
      "count": 49
     },
     {
+     "id": "UZ",
+     "name": "Uzbekistan",
+     "count": 48
+    },
+    {
      "id": "JP",
      "name": "Japan",
-     "count": 45
+     "count": 44
     },
     {
      "id": "IT",
      "name": "Italy",
-     "count": 40
+     "count": 39
     },
     {
      "id": "IQ",
      "name": "Iraq",
-     "count": 34
+     "count": 33
     },
     {
      "id": "NL",
      "name": "Netherlands",
-     "count": 34
+     "count": 33
     },
     {
      "id": "DZ",
@@ -1201,24 +1201,24 @@
      "count": 28
     },
     {
-     "id": "EG",
-     "name": "Egypt",
-     "count": 27
-    },
-    {
      "id": "BG",
      "name": "Bulgaria",
      "count": 26
     },
     {
-     "id": "CA",
-     "name": "Canada",
+     "id": "EG",
+     "name": "Egypt",
      "count": 26
     },
     {
      "id": "SA",
      "name": "Saudi Arabia",
      "count": 26
+    },
+    {
+     "id": "CA",
+     "name": "Canada",
+     "count": 25
     },
     {
      "id": "IR",
@@ -1271,23 +1271,18 @@
      "count": 16
     },
     {
-     "id": "CN",
-     "name": "China",
-     "count": 15
-    },
-    {
      "id": "ID",
      "name": "Indonesia",
      "count": 15
     },
     {
-     "id": "VN",
-     "name": "Vietnam",
-     "count": 15
-    },
-    {
      "id": "MD",
      "name": "Republic of Moldova",
+     "count": 14
+    },
+    {
+     "id": "VN",
+     "name": "Vietnam",
      "count": 14
     },
     {
@@ -1361,11 +1356,6 @@
      "count": 6
     },
     {
-     "id": "TH",
-     "name": "Thailand",
-     "count": 6
-    },
-    {
      "id": "ZA",
      "name": "South Africa",
      "count": 6
@@ -1388,6 +1378,11 @@
     {
      "id": "SE",
      "name": "Sweden",
+     "count": 5
+    },
+    {
+     "id": "TH",
+     "name": "Thailand",
      "count": 5
     },
     {
@@ -1431,11 +1426,6 @@
      "count": 4
     },
     {
-     "id": "BH",
-     "name": "Bahrain",
-     "count": 3
-    },
-    {
      "id": "CH",
      "name": "Switzerland",
      "count": 3
@@ -1461,8 +1451,18 @@
      "count": 3
     },
     {
+     "id": "BH",
+     "name": "Bahrain",
+     "count": 2
+    },
+    {
      "id": "CL",
      "name": "Chile",
+     "count": 2
+    },
+    {
+     "id": "CN",
+     "name": "China",
      "count": 2
     },
     {
@@ -1473,11 +1473,6 @@
     {
      "id": "GH",
      "name": "Ghana",
-     "count": 2
-    },
-    {
-     "id": "LB",
-     "name": "Lebanon",
      "count": 2
     },
     {
@@ -1531,6 +1526,11 @@
      "count": 1
     },
     {
+     "id": "LB",
+     "name": "Lebanon",
+     "count": 1
+    },
+    {
      "id": "RE",
      "name": "R\u00e9union",
      "count": 1
@@ -1573,22 +1573,22 @@
     {
      "id": "phone",
      "name": "",
-     "count": 587
+     "count": 582
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 56
+     "count": 57
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 1797
+     "count": 1748
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 132
+     "count": 131
     },
     {
      "id": "unknown",
@@ -1603,7 +1603,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2573
+     "count": 2519
     }
    ],
    "more": false
