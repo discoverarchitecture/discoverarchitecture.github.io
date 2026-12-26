@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-26T12:49:33+00:00",
+ "fetched_at": "2026-12-26T21:39:13+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7772,
+ "visits_30d": 7781,
  "sections": {
   "pages": {
    "hits": [
@@ -576,6 +576,14 @@
     },
     {
      "count": 4,
+     "path_id": 137776598,
+     "path": "/buildings/mountain-dwellings",
+     "event": false,
+     "title": "Mountain Dwellings by BIG: photos, plans & key features",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 136746059,
      "path": "/buildings/studio-sert-palma",
      "event": false,
@@ -797,14 +805,6 @@
      "event": false,
      "title": "25 bis rue Franklin by Auguste Perret: photos & key features",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 114404358,
-     "path": "/ideas/cantilever",
-     "event": false,
-     "title": "Cantilever architecture examples: 178 buildings & photos",
-     "max": 1
     }
    ],
    "total": 1517,
@@ -814,7 +814,7 @@
    "stats": [
     {
      "name": "",
-     "count": 1178,
+     "count": 1184,
      "ref_scheme": "o"
     },
     {
@@ -872,15 +872,15 @@
      "ref_scheme": "c"
     },
     {
-     "id": "checkout.dodopayments.com",
-     "name": "checkout.dodopayments.com",
+     "id": "www.ecosia.org",
+     "name": "www.ecosia.org",
      "count": 11,
      "ref_scheme": "h"
     },
     {
-     "id": "www.ecosia.org",
-     "name": "www.ecosia.org",
-     "count": 10,
+     "id": "checkout.dodopayments.com",
+     "name": "checkout.dodopayments.com",
+     "count": 11,
      "ref_scheme": "h"
     },
     {
@@ -965,6 +965,12 @@
      "id": "gmail",
      "name": "gmail",
      "count": 3,
+     "ref_scheme": "c"
+    },
+    {
+     "id": "gads",
+     "name": "gads",
+     "count": 2,
      "ref_scheme": "c"
     },
     {
@@ -1059,12 +1065,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2015
+     "count": 2021
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 444
+     "count": 447
     },
     {
      "id": "Firefox",
@@ -1083,27 +1089,27 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1534
+     "count": 1535
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 350
+     "count": 352
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 251
+     "count": 253
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 220
+     "count": 221
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 173
+     "count": 176
     }
    ],
    "more": false
@@ -1118,7 +1124,7 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 357
+     "count": 362
     },
     {
      "id": "SG",
@@ -1138,7 +1144,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 101
+     "count": 102
     },
     {
      "id": "BR",
@@ -1233,7 +1239,7 @@
     {
      "id": "PL",
      "name": "Poland",
-     "count": 22
+     "count": 23
     },
     {
      "id": "RU",
@@ -1391,6 +1397,11 @@
      "count": 5
     },
     {
+     "id": "CH",
+     "name": "Switzerland",
+     "count": 4
+    },
+    {
      "id": "CO",
      "name": "Colombia",
      "count": 4
@@ -1429,11 +1440,6 @@
      "id": "VE",
      "name": "Venezuela",
      "count": 4
-    },
-    {
-     "id": "CH",
-     "name": "Switzerland",
-     "count": 3
     },
     {
      "id": "GN",
@@ -1531,6 +1537,11 @@
      "count": 1
     },
     {
+     "id": "NO",
+     "name": "Norway",
+     "count": 1
+    },
+    {
      "id": "RE",
      "name": "R\u00e9union",
      "count": 1
@@ -1573,7 +1584,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 584
+     "count": 588
     },
     {
      "id": "tablet",
@@ -1583,7 +1594,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1755
+     "count": 1760
     },
     {
      "id": "desktophd",
@@ -1603,7 +1614,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2528
+     "count": 2537
     }
    ],
    "more": false
