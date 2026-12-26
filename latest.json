@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-26T05:36:08+00:00",
+ "fetched_at": "2026-12-26T12:49:33+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7763,
+ "visits_30d": 7772,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 154,
+     "count": 155,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -776,6 +776,14 @@
     },
     {
      "count": 4,
+     "path_id": 116042066,
+     "path": "/styles",
+     "event": false,
+     "title": "Styles in architecture \u00b7 Find Great Architecture",
+     "max": 1
+    },
+    {
+     "count": 4,
      "path_id": 114781185,
      "path": "/buildings/naoshima-ferry-terminal",
      "event": false,
@@ -797,30 +805,22 @@
      "event": false,
      "title": "Cantilever architecture examples: 178 buildings & photos",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 114347812,
-     "path": "/buildings/cept-university",
-     "event": false,
-     "title": "CEPT University by B. V. Doshi, 1966: photos & key features",
-     "max": 1
     }
    ],
-   "total": 1516,
+   "total": 1517,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1174,
+     "count": 1178,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 262,
+     "count": 264,
      "ref_scheme": "h"
     },
     {
@@ -844,13 +844,13 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 51,
+     "count": 52,
      "ref_scheme": "g"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 46,
+     "count": 47,
      "ref_scheme": "c"
     },
     {
@@ -878,6 +878,12 @@
      "ref_scheme": "h"
     },
     {
+     "id": "www.ecosia.org",
+     "name": "www.ecosia.org",
+     "count": 10,
+     "ref_scheme": "h"
+    },
+    {
      "id": "library-guides.ucl.ac.uk",
      "name": "library-guides.ucl.ac.uk",
      "count": 10,
@@ -894,12 +900,6 @@
      "name": "tab",
      "count": 9,
      "ref_scheme": "c"
-    },
-    {
-     "id": "www.ecosia.org",
-     "name": "www.ecosia.org",
-     "count": 9,
-     "ref_scheme": "h"
     },
     {
      "id": "l.instagram.com",
@@ -1059,7 +1059,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2006
+     "count": 2015
     },
     {
      "id": "Safari",
@@ -1083,7 +1083,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1530
+     "count": 1534
     },
     {
      "id": "iOS",
@@ -1093,17 +1093,17 @@
     {
      "id": "Android",
      "name": "Android",
-     "count": 249
+     "count": 251
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 219
+     "count": 220
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 171
+     "count": 173
     }
    ],
    "more": false
@@ -1113,12 +1113,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 367
+     "count": 369
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 356
+     "count": 357
     },
     {
      "id": "SG",
@@ -1133,7 +1133,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 103
+     "count": 104
     },
     {
      "id": "GB",
@@ -1173,12 +1173,12 @@
     {
      "id": "UZ",
      "name": "Uzbekistan",
-     "count": 48
+     "count": 49
     },
     {
      "id": "JP",
      "name": "Japan",
-     "count": 44
+     "count": 45
     },
     {
      "id": "IT",
@@ -1241,14 +1241,14 @@
      "count": 22
     },
     {
-     "id": "MY",
-     "name": "Malaysia",
+     "id": "AT",
+     "name": "Austria",
      "count": 21
     },
     {
-     "id": "AT",
-     "name": "Austria",
-     "count": 20
+     "id": "MY",
+     "name": "Malaysia",
+     "count": 21
     },
     {
      "id": "EC",
@@ -1276,13 +1276,13 @@
      "count": 15
     },
     {
-     "id": "MD",
-     "name": "Republic of Moldova",
-     "count": 14
-    },
-    {
      "id": "VN",
      "name": "Vietnam",
+     "count": 15
+    },
+    {
+     "id": "MD",
+     "name": "Republic of Moldova",
      "count": 14
     },
     {
@@ -1391,6 +1391,11 @@
      "count": 5
     },
     {
+     "id": "CO",
+     "name": "Colombia",
+     "count": 4
+    },
+    {
      "id": "FI",
      "name": "Finland",
      "count": 4
@@ -1428,11 +1433,6 @@
     {
      "id": "CH",
      "name": "Switzerland",
-     "count": 3
-    },
-    {
-     "id": "CO",
-     "name": "Colombia",
      "count": 3
     },
     {
@@ -1573,7 +1573,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 582
+     "count": 584
     },
     {
      "id": "tablet",
@@ -1583,7 +1583,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1748
+     "count": 1755
     },
     {
      "id": "desktophd",
@@ -1603,7 +1603,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2519
+     "count": 2528
     }
    ],
    "more": false
