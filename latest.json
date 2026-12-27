@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-27T12:59:41+00:00",
+ "fetched_at": "2026-12-27T22:03:44+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7802,
+ "visits_30d": 7817,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 151,
+     "count": 153,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -239,6 +239,14 @@
      "max": 1
     },
     {
+     "count": 13,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
+    },
+    {
      "count": 12,
      "path_id": 121016913,
      "path": "/studio/guides/how-to-present-site-analysis",
@@ -269,14 +277,6 @@
      "event": false,
      "title": "Brutalist architecture: 249 buildings with photos & plans",
      "max": 1
-    },
-    {
-     "count": 12,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
     },
     {
      "count": 10,
@@ -807,20 +807,20 @@
      "max": 1
     }
    ],
-   "total": 1482,
+   "total": 1485,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1142,
+     "count": 1146,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 260,
+     "count": 264,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 75,
+     "count": 77,
      "ref_scheme": "h"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 38,
+     "count": 39,
      "ref_scheme": "g"
     },
     {
@@ -902,6 +902,12 @@
      "ref_scheme": "c"
     },
     {
+     "id": "ig",
+     "name": "ig",
+     "count": 8,
+     "ref_scheme": "c"
+    },
+    {
      "id": "l.instagram.com",
      "name": "l.instagram.com",
      "count": 8,
@@ -912,12 +918,6 @@
      "name": "www.perplexity.ai",
      "count": 8,
      "ref_scheme": "h"
-    },
-    {
-     "id": "ig",
-     "name": "ig",
-     "count": 7,
-     "ref_scheme": "c"
     },
     {
      "id": "wall",
@@ -1065,12 +1065,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1986
+     "count": 1995
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 424
+     "count": 430
     },
     {
      "id": "Firefox",
@@ -1089,12 +1089,12 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1495
+     "count": 1502
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 332
+     "count": 337
     },
     {
      "id": "Android",
@@ -1104,12 +1104,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 219
+     "count": 220
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 180
+     "count": 182
     }
    ],
    "more": false
@@ -1119,12 +1119,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 365
+     "count": 366
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 354
+     "count": 362
     },
     {
      "id": "SG",
@@ -1144,7 +1144,7 @@
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 99
+     "count": 100
     },
     {
      "id": "BR",
@@ -1169,7 +1169,7 @@
     {
      "id": "BE",
      "name": "Belgium",
-     "count": 49
+     "count": 51
     },
     {
      "id": "UZ",
@@ -1227,14 +1227,14 @@
      "count": 24
     },
     {
-     "id": "IR",
-     "name": "Iran",
+     "id": "FR",
+     "name": "France",
      "count": 24
     },
     {
-     "id": "FR",
-     "name": "France",
-     "count": 23
+     "id": "IR",
+     "name": "Iran",
+     "count": 24
     },
     {
      "id": "PL",
@@ -1244,7 +1244,7 @@
     {
      "id": "AT",
      "name": "Austria",
-     "count": 21
+     "count": 22
     },
     {
      "id": "MY",
@@ -1362,6 +1362,11 @@
      "count": 6
     },
     {
+     "id": "IE",
+     "name": "Ireland",
+     "count": 6
+    },
+    {
      "id": "PS",
      "name": "Palestine",
      "count": 6
@@ -1374,11 +1379,6 @@
     {
      "id": "BD",
      "name": "Bangladesh",
-     "count": 5
-    },
-    {
-     "id": "IE",
-     "name": "Ireland",
      "count": 5
     },
     {
@@ -1584,7 +1584,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 569
+     "count": 574
     },
     {
      "id": "tablet",
@@ -1594,7 +1594,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1724
+     "count": 1734
     },
     {
      "id": "desktophd",
@@ -1614,7 +1614,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2479
+     "count": 2494
     }
    ],
    "more": false
