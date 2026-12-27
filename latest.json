@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-27T05:27:49+00:00",
+ "fetched_at": "2026-12-27T12:59:41+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7788,
+ "visits_30d": 7802,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 150,
+     "count": 151,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -159,19 +159,19 @@
      "max": 1
     },
     {
+     "count": 18,
+     "path_id": 113702981,
+     "path": "studio/ai-button",
+     "event": true,
+     "title": "AI jury presentation generator",
+     "max": 1
+    },
+    {
      "count": 17,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
      "title": "How to Make an A1 Architecture Presentation Board (Guide)",
-     "max": 1
-    },
-    {
-     "count": 17,
-     "path_id": 113702981,
-     "path": "studio/ai-button",
-     "event": true,
-     "title": "AI jury presentation generator",
      "max": 1
     },
     {
@@ -271,7 +271,7 @@
      "max": 1
     },
     {
-     "count": 11,
+     "count": 12,
      "path_id": 113298212,
      "path": "map/open",
      "event": true,
@@ -285,6 +285,14 @@
      "event": true,
      "title": "Studio: title block read from the sheets",
      "max": 2
+    },
+    {
+     "count": 9,
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
     },
     {
      "count": 8,
@@ -332,14 +340,6 @@
      "path": "studio/click/home/sec",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
-     "max": 1
-    },
-    {
-     "count": 8,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
      "max": 1
     },
     {
@@ -807,20 +807,20 @@
      "max": 1
     }
    ],
-   "total": 1478,
+   "total": 1482,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1140,
+     "count": 1142,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 254,
+     "count": 260,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 74,
+     "count": 75,
      "ref_scheme": "h"
     },
     {
@@ -1065,7 +1065,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1972
+     "count": 1986
     },
     {
      "id": "Safari",
@@ -1089,7 +1089,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1483
+     "count": 1495
     },
     {
      "id": "iOS",
@@ -1104,12 +1104,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 218
+     "count": 219
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 179
+     "count": 180
     }
    ],
    "more": false
@@ -1124,7 +1124,7 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 353
+     "count": 354
     },
     {
      "id": "SG",
@@ -1139,7 +1139,7 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 105
+     "count": 107
     },
     {
      "id": "GB",
@@ -1164,7 +1164,7 @@
     {
      "id": "ES",
      "name": "Spain",
-     "count": 54
+     "count": 55
     },
     {
      "id": "BE",
@@ -1282,13 +1282,13 @@
      "count": 15
     },
     {
-     "id": "MD",
-     "name": "Republic of Moldova",
-     "count": 14
-    },
-    {
      "id": "VN",
      "name": "Vietnam",
+     "count": 15
+    },
+    {
+     "id": "MD",
+     "name": "Republic of Moldova",
      "count": 14
     },
     {
@@ -1322,6 +1322,11 @@
      "count": 11
     },
     {
+     "id": "PK",
+     "name": "Pakistan",
+     "count": 11
+    },
+    {
      "id": "NP",
      "name": "Nepal",
      "count": 10
@@ -1342,18 +1347,23 @@
      "count": 8
     },
     {
+     "id": "AU",
+     "name": "Australia",
+     "count": 7
+    },
+    {
      "id": "JO",
      "name": "Hashemite Kingdom of Jordan",
      "count": 7
     },
     {
-     "id": "AU",
-     "name": "Australia",
+     "id": "CZ",
+     "name": "Czechia",
      "count": 6
     },
     {
-     "id": "CZ",
-     "name": "Czechia",
+     "id": "PS",
+     "name": "Palestine",
      "count": 6
     },
     {
@@ -1369,11 +1379,6 @@
     {
      "id": "IE",
      "name": "Ireland",
-     "count": 5
-    },
-    {
-     "id": "PS",
-     "name": "Palestine",
      "count": 5
     },
     {
@@ -1424,11 +1429,6 @@
     {
      "id": "PE",
      "name": "Peru",
-     "count": 4
-    },
-    {
-     "id": "PK",
-     "name": "Pakistan",
      "count": 4
     },
     {
@@ -1594,12 +1594,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1711
+     "count": 1724
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 131
+     "count": 132
     },
     {
      "id": "unknown",
@@ -1614,7 +1614,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2465
+     "count": 2479
     }
    ],
    "more": false
