@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-26T21:39:13+00:00",
+ "fetched_at": "2026-12-27T05:27:49+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7781,
+ "visits_30d": 7788,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 155,
+     "count": 150,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 131,
+     "count": 127,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 123,
+     "count": 119,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 4
     },
     {
-     "count": 123,
+     "count": 119,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 47,
+     "count": 44,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 40,
+     "count": 39,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -87,27 +87,11 @@
      "max": 2
     },
     {
-     "count": 27,
-     "path_id": 116802639,
-     "path": "studio/click/home/start",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
-     "max": 1
-    },
-    {
      "count": 26,
      "path_id": 117976689,
      "path": "studio/click/q/qnext",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 qnext",
-     "max": 1
-    },
-    {
-     "count": 26,
-     "path_id": 117976607,
-     "path": "studio/files/upload",
-     "event": true,
-     "title": "Studio \u00b7 files \u00b7 upload",
      "max": 1
     },
     {
@@ -120,6 +104,22 @@
     },
     {
      "count": 24,
+     "path_id": 117976607,
+     "path": "studio/files/upload",
+     "event": true,
+     "title": "Studio \u00b7 files \u00b7 upload",
+     "max": 1
+    },
+    {
+     "count": 24,
+     "path_id": 116802639,
+     "path": "studio/click/home/start",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 start",
+     "max": 1
+    },
+    {
+     "count": 22,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
      "event": true,
@@ -136,19 +136,19 @@
     },
     {
      "count": 20,
-     "path_id": 116837291,
-     "path": "studio/scroll/50",
-     "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 50",
-     "max": 1
-    },
-    {
-     "count": 20,
      "path_id": 112020274,
      "path": "/play",
      "event": false,
      "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
      "max": 2
+    },
+    {
+     "count": 19,
+     "path_id": 116837291,
+     "path": "studio/scroll/50",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 50",
+     "max": 1
     },
     {
      "count": 18,
@@ -207,14 +207,6 @@
      "max": 1
     },
     {
-     "count": 15,
-     "path_id": 114334495,
-     "path": "/buildings/stockholm-court-house",
-     "event": false,
-     "title": "Stockholm Court House by Carl Westman: photos & key features",
-     "max": 1
-    },
-    {
      "count": 14,
      "path_id": 120824340,
      "path": "/studio/guides/architecture-presentation-board-templates",
@@ -231,19 +223,19 @@
      "max": 1
     },
     {
+     "count": 14,
+     "path_id": 114334495,
+     "path": "/buildings/stockholm-court-house",
+     "event": false,
+     "title": "Stockholm Court House by Carl Westman: photos & key features",
+     "max": 1
+    },
+    {
      "count": 13,
      "path_id": 121452455,
      "path": "studio/making/jury",
      "event": true,
      "title": "Studio: making jury",
-     "max": 1
-    },
-    {
-     "count": 13,
-     "path_id": 113703681,
-     "path": "/styles/brutalism",
-     "event": false,
-     "title": "Brutalist architecture: 249 buildings with photos & plans",
      "max": 1
     },
     {
@@ -272,6 +264,14 @@
     },
     {
      "count": 12,
+     "path_id": 113703681,
+     "path": "/styles/brutalism",
+     "event": false,
+     "title": "Brutalist architecture: 249 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 11,
      "path_id": 113298212,
      "path": "map/open",
      "event": true,
@@ -285,30 +285,6 @@
      "event": true,
      "title": "Studio: title block read from the sheets",
      "max": 2
-    },
-    {
-     "count": 9,
-     "path_id": 117212605,
-     "path": "studio/click/home/sec",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
-     "max": 1
-    },
-    {
-     "count": 9,
-     "path_id": 116902096,
-     "path": "/buildings/baron-empain-palace",
-     "event": false,
-     "title": "Baron Empain Palace by Alexandre Marcel: photos",
-     "max": 1
-    },
-    {
-     "count": 9,
-     "path_id": 113751701,
-     "path": "/styles/postmodernism",
-     "event": false,
-     "title": "Postmodern architecture: 150 buildings with photos & plans",
-     "max": 1
     },
     {
      "count": 8,
@@ -352,6 +328,22 @@
     },
     {
      "count": 8,
+     "path_id": 117212605,
+     "path": "studio/click/home/sec",
+     "event": true,
+     "title": "Studio \u00b7 click \u00b7 home \u00b7 sec",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 116902096,
+     "path": "/buildings/baron-empain-palace",
+     "event": false,
+     "title": "Baron Empain Palace by Alexandre Marcel: photos",
+     "max": 1
+    },
+    {
+     "count": 8,
      "path_id": 116838001,
      "path": "studio/scroll/100",
      "event": true,
@@ -364,6 +356,14 @@
      "path": "play/endless/over",
      "event": true,
      "title": "Endless run over",
+     "max": 1
+    },
+    {
+     "count": 8,
+     "path_id": 113751701,
+     "path": "/styles/postmodernism",
+     "event": false,
+     "title": "Postmodern architecture: 150 buildings with photos & plans",
      "max": 1
     },
     {
@@ -464,14 +464,6 @@
     },
     {
      "count": 5,
-     "path_id": 127985198,
-     "path": "/buildings/jin-mao-tower",
-     "event": false,
-     "title": "Jin Mao Tower by SOM, 1999: photos, plans & key features",
-     "max": 2
-    },
-    {
-     "count": 5,
      "path_id": 124369709,
      "path": "/buildings/commerzbank-tower",
      "event": false,
@@ -508,22 +500,6 @@
      "path": "/studio/guides/how-to-present-architectural-plans-and-sections",
      "event": false,
      "title": "How to Present Architectural Plans and Sections \u00b7 Studio FGA",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 120777597,
-     "path": "/studio/guides/a1-sheet-layout-ideas",
-     "event": false,
-     "title": "A1 Sheet Layout Ideas for Architecture Students \u00b7 Studio FGA",
-     "max": 2
-    },
-    {
-     "count": 5,
-     "path_id": 120263319,
-     "path": "studio/click/upload/retryUp",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
      "max": 1
     },
     {
@@ -688,38 +664,6 @@
     },
     {
      "count": 4,
-     "path_id": 128474290,
-     "path": "building/seattle-central-library",
-     "event": true,
-     "title": "Seattle Central Library",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 128040962,
-     "path": "/buildings/daily-express-building-london",
-     "event": false,
-     "title": "Daily Express Building by Ellis, 1932: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 127908342,
-     "path": "/buildings/chrysler-building",
-     "event": false,
-     "title": "Chrysler Building by William Van Alen: photos & plans",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 127831016,
-     "path": "/buildings/china-pavilion-expo-2010",
-     "event": false,
-     "title": "China Pavilion, Expo 2010 by He Jingtang: photos",
-     "max": 2
-    },
-    {
-     "count": 4,
      "path_id": 125307296,
      "path": "studio/click/q/cmode",
      "event": true,
@@ -768,10 +712,18 @@
     },
     {
      "count": 4,
-     "path_id": 119289915,
-     "path": "studio/click/upload/dropUp",
+     "path_id": 120777597,
+     "path": "/studio/guides/a1-sheet-layout-ideas",
+     "event": false,
+     "title": "A1 Sheet Layout Ideas for Architecture Students \u00b7 Studio FGA",
+     "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 120263319,
+     "path": "studio/click/upload/retryUp",
      "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 dropUp",
+     "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
      "max": 1
     },
     {
@@ -780,14 +732,6 @@
      "path": "/styles/high-tech",
      "event": false,
      "title": "High-tech architecture: 96 buildings with photos & plans",
-     "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 116042066,
-     "path": "/styles",
-     "event": false,
-     "title": "Styles in architecture \u00b7 Find Great Architecture",
      "max": 1
     },
     {
@@ -805,22 +749,78 @@
      "event": false,
      "title": "25 bis rue Franklin by Auguste Perret: photos & key features",
      "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 114404358,
+     "path": "/ideas/cantilever",
+     "event": false,
+     "title": "Cantilever architecture examples: 178 buildings & photos",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 114347812,
+     "path": "/buildings/cept-university",
+     "event": false,
+     "title": "CEPT University by B. V. Doshi, 1966: photos & key features",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 114083299,
+     "path": "/types/museums",
+     "event": false,
+     "title": "Museum architecture: 685 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 113992483,
+     "path": "/buildings/farnsworth-house",
+     "event": false,
+     "title": "Farnsworth House by Mies van der Rohe: photos & plans",
+     "max": 2
+    },
+    {
+     "count": 4,
+     "path_id": 113963357,
+     "path": "/types/housing",
+     "event": false,
+     "title": "Housing architecture: 248 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 112296484,
+     "path": "/buildings/supreme-court-of-pakistan",
+     "event": false,
+     "title": "Supreme Court of Pakistan Building \u2014 Kenzo Tange, 1993",
+     "max": 2
+    },
+    {
+     "count": 3,
+     "path_id": 138735684,
+     "path": "/buildings/santa-maria-church-marco-de-canaveses",
+     "event": false,
+     "title": "Santa Maria Church, Marco de Canaveses by \u00c1lvaro Siza",
+     "max": 1
     }
    ],
-   "total": 1517,
+   "total": 1478,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1184,
+     "count": 1140,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 264,
+     "count": 254,
      "ref_scheme": "h"
     },
     {
@@ -832,7 +832,7 @@
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 206,
+     "count": 200,
      "ref_scheme": "c"
     },
     {
@@ -844,13 +844,13 @@
     {
      "id": "Google",
      "name": "Google",
-     "count": 52,
+     "count": 46,
      "ref_scheme": "g"
     },
     {
      "id": "libguide",
      "name": "libguide",
-     "count": 47,
+     "count": 44,
      "ref_scheme": "c"
     },
     {
@@ -862,7 +862,7 @@
     {
      "id": "Yandex",
      "name": "Yandex",
-     "count": 17,
+     "count": 16,
      "ref_scheme": "g"
     },
     {
@@ -1065,12 +1065,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 2021
+     "count": 1972
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 447
+     "count": 424
     },
     {
      "id": "Firefox",
@@ -1089,12 +1089,12 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1535
+     "count": 1483
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 352
+     "count": 332
     },
     {
      "id": "Android",
@@ -1104,12 +1104,12 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 221
+     "count": 218
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 176
+     "count": 179
     }
    ],
    "more": false
@@ -1119,37 +1119,37 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 369
+     "count": 365
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 362
+     "count": 353
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 238
+     "count": 224
     },
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 139
+     "count": 128
     },
     {
      "id": "DE",
      "name": "Germany",
-     "count": 104
+     "count": 105
     },
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 102
+     "count": 99
     },
     {
      "id": "BR",
      "name": "Brazil",
-     "count": 100
+     "count": 93
     },
     {
      "id": "TR",
@@ -1159,7 +1159,7 @@
     {
      "id": "KZ",
      "name": "Kazakhstan",
-     "count": 63
+     "count": 60
     },
     {
      "id": "ES",
@@ -1172,11 +1172,6 @@
      "count": 49
     },
     {
-     "id": "MX",
-     "name": "Mexico",
-     "count": 49
-    },
-    {
      "id": "UZ",
      "name": "Uzbekistan",
      "count": 49
@@ -1184,7 +1179,12 @@
     {
      "id": "JP",
      "name": "Japan",
-     "count": 45
+     "count": 44
+    },
+    {
+     "id": "MX",
+     "name": "Mexico",
+     "count": 40
     },
     {
      "id": "IT",
@@ -1204,7 +1204,7 @@
     {
      "id": "DZ",
      "name": "Algeria",
-     "count": 28
+     "count": 27
     },
     {
      "id": "BG",
@@ -1224,7 +1224,7 @@
     {
      "id": "CA",
      "name": "Canada",
-     "count": 25
+     "count": 24
     },
     {
      "id": "IR",
@@ -1242,11 +1242,6 @@
      "count": 23
     },
     {
-     "id": "RU",
-     "name": "Russia",
-     "count": 22
-    },
-    {
      "id": "AT",
      "name": "Austria",
      "count": 21
@@ -1254,6 +1249,11 @@
     {
      "id": "MY",
      "name": "Malaysia",
+     "count": 21
+    },
+    {
+     "id": "RU",
+     "name": "Russia",
      "count": 21
     },
     {
@@ -1267,13 +1267,13 @@
      "count": 17
     },
     {
-     "id": "PH",
-     "name": "Philippines",
-     "count": 17
-    },
-    {
      "id": "AZ",
      "name": "Azerbaijan",
+     "count": 16
+    },
+    {
+     "id": "PH",
+     "name": "Philippines",
      "count": 16
     },
     {
@@ -1282,24 +1282,19 @@
      "count": 15
     },
     {
-     "id": "VN",
-     "name": "Vietnam",
-     "count": 15
-    },
-    {
      "id": "MD",
      "name": "Republic of Moldova",
+     "count": 14
+    },
+    {
+     "id": "VN",
+     "name": "Vietnam",
      "count": 14
     },
     {
      "id": "MT",
      "name": "Malta",
      "count": 13
-    },
-    {
-     "id": "AE",
-     "name": "United Arab Emirates",
-     "count": 12
     },
     {
      "id": "HK",
@@ -1392,9 +1387,19 @@
      "count": 5
     },
     {
+     "id": "TW",
+     "name": "Taiwan",
+     "count": 5
+    },
+    {
      "id": "UA",
      "name": "Ukraine",
      "count": 5
+    },
+    {
+     "id": "AE",
+     "name": "United Arab Emirates",
+     "count": 4
     },
     {
      "id": "CH",
@@ -1429,11 +1434,6 @@
     {
      "id": "PT",
      "name": "Portugal",
-     "count": 4
-    },
-    {
-     "id": "TW",
-     "name": "Taiwan",
      "count": 4
     },
     {
@@ -1584,17 +1584,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 588
+     "count": 569
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 57
+     "count": 53
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 1760
+     "count": 1711
     },
     {
      "id": "desktophd",
@@ -1614,7 +1614,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2537
+     "count": 2465
     }
    ],
    "more": false
