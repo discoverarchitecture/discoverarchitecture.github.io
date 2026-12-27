@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-26T11:14:13+00:00",
+ "fetched_at": "2026-12-27T11:23:38+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-11-29",
- "end": "2026-12-26",
+ "start": "2026-11-30",
+ "end": "2026-12-27",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 92,
-   "ctr": 0.0543,
-   "position": 48.4
+   "impressions": 88,
+   "ctr": 0.0568,
+   "position": 48.9
   },
   "queries": [
    {
@@ -81,22 +81,15 @@
     "impressions": 1,
     "ctr": 0,
     "position": 84
-   },
-   {
-    "query": "tokyo mode gakuen cocoon tower",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 86
    }
   ],
   "pages": [
    {
     "page": "https://findgreatarchitecture.com/",
     "clicks": 5,
-    "impressions": 21,
-    "ctr": 0.2381,
-    "position": 36.7
+    "impressions": 19,
+    "ctr": 0.2632,
+    "position": 38.4
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/acros-fukuoka/",
@@ -262,9 +255,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 14,
+    "impressions": 13,
     "ctr": 0,
-    "position": 74.9
+    "position": 74.1
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/musee-de-la-romanite/",
@@ -272,6 +265,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "page": "https://findgreatarchitecture.com/buildings/national-art-schools-havana/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/national-kaohsiung-center-for-the-arts/",
@@ -358,13 +358,6 @@
     "position": 4
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/shaanxi-history-museum/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 27
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/shanghai-exhibition-centre/",
     "clicks": 0,
     "impressions": 4,
@@ -395,9 +388,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 11.3
+    "position": 16
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/town-house-kingston-university/",
@@ -453,9 +446,9 @@
    {
     "country": "deu",
     "clicks": 1,
-    "impressions": 4,
-    "ctr": 0.25,
-    "position": 65.8
+    "impressions": 3,
+    "ctr": 0.3333,
+    "position": 59
    },
    {
     "country": "are",
@@ -509,9 +502,9 @@
    {
     "country": "can",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 53
+    "position": 79
    },
    {
     "country": "dnk",
@@ -519,13 +512,6 @@
     "impressions": 3,
     "ctr": 0,
     "position": 8
-   },
-   {
-    "country": "dom",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 30
    },
    {
     "country": "esp",
@@ -593,9 +579,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 24,
+    "impressions": 23,
     "ctr": 0,
-    "position": 13.6
+    "position": 14.0
    },
    {
     "country": "xkk",
@@ -616,16 +602,16 @@
    {
     "device": "DESKTOP",
     "clicks": 3,
-    "impressions": 42,
-    "ctr": 0.0714,
-    "position": 43.2
+    "impressions": 41,
+    "ctr": 0.0732,
+    "position": 41.7
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 49,
-    "ctr": 0.0204,
-    "position": 53.7
+    "impressions": 46,
+    "ctr": 0.0217,
+    "position": 56.3
    },
    {
     "device": "TABLET",
@@ -715,14 +701,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 84
-   },
-   {
-    "query": "tokyo mode gakuen cocoon tower",
-    "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 86
    }
   ]
  },
