@@ -28,7 +28,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture, Anna University (School of Architecture and Planning) | Chennai | department or library | 2026-11-26 (head of department, from the department page and university directory) |
 | Department of Architecture, Jamia Millia Islamia | New Delhi | department or library | 2026-11-26 (head of department, address from a JMI notice) |
 | Department of Architecture and Planning, MANIT (NIT Bhopal) | Bhopal | department or library | 2026-11-27 (head of department, department address from manit.ac.in's contact page) |
-| Department of Architecture, NIT Patna | Patna | department or library | no verified address 2026-11-27 (department address only on an unofficial mirror; official site lists the HoD without an email); try again later |
+| Department of Architecture, NIT Patna | Patna | department or library | no verified address 2026-11-27 (department address only on an unofficial mirror; official site lists the HoD without an email); try again later; searched again 2026-12-28, still none |
 | Department of Architecture, NIT Raipur | Raipur | department or library | 2026-11-27 (head of department, department address from an NIT Raipur notice on nitrr.ac.in) |
 | Department of Architecture, BIT Mesra | Ranchi | department or library | 2026-11-30 (head of department, department address from bitmesra.ac.in) |
 | Department of Architecture, Aligarh Muslim University | Aligarh | department or library | no verified official address 2026-11-30 (only personal addresses on profiles); try again later |
@@ -37,7 +37,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Planning and Architecture, JNAFAU | Hyderabad | department or library | 2026-12-08 (principal, role address from the SPA page on jnafau.ac.in) |
 | Department of Architecture and Planning, MNIT Jaipur | Jaipur | department or library | 2026-12-01 (head of department, department address from MNIT's list of institute authorities) |
 | Department of Architecture, NIT Hamirpur | Hamirpur | department or library | 2026-12-02 (head of department, department address from nith.ac.in) |
-| Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | no verified address 2026-12-02 or 2026-12-22 (only a 2023 personal address in a senate list and an unofficial directory); try again later |
+| Department of Architecture and Planning, VNIT Nagpur | Nagpur | department or library | 2026-12-28 (head of department, role address from the department's B.Arch document on vnit.ac.in) |
 | Department of Architecture, Planning and Design, IIT (BHU) | Varanasi | department or library | 2026-12-02 (head of department, department address from the department's HoD page and the RTI list on iitbhu.ac.in) |
 | Department of Architecture and Planning, NIT Rourkela | Rourkela | department or library | 2026-12-03 (head of department, department address from nitrkl.ac.in's Heads of Department list) |
 | Dr. B.N. College of Architecture (BNCA) | Pune | library | 2026-12-24 (librarian by name, college address from the library page on bnca.ac.in) |
@@ -57,7 +57,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Institute of Architecture and Planning, Nirma University | Ahmedabad | department or library | 2026-12-10 (director, role address from the institute's leadership page on nirmauni.ac.in) |
 | College of Architecture, Bharati Vidyapeeth (Deemed to be University) | Pune | library | 2026-12-10 (principal, college's general-enquiry address from its Contact Us page; no library address published) |
 | School of Architecture and Interior Design, SRM Institute of Science and Technology | Kattankulathur, Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
-| School of Architecture, Anant National University | Ahmedabad | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| School of Architecture, Anant National University | Ahmedabad | department or library | 2026-12-28 (Dean, School of Architecture, her address from a 2025 university notice on anu.edu.in) |
 | Amity School of Architecture and Planning | Noida | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
 | School of Architecture and Design, Lovely Professional University | Phagwara | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
 | School of Building and Environment (Architecture), Sathyabama Institute | Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
@@ -98,5 +98,5 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Architecture, P P Savani University | Surat | department or library | not yet sent; head of department's address is on the faculty page on ppsu.ac.in (found 2026-12-22); its own pages named two different heads on 2026-12-24, check which is current |
 | IES's College of Architecture | Mumbai | library | 2026-12-25 (librarian by name, her address from the non-teaching staff page on ies.edu) |
 | Wadiyar Centre for Architecture | Mysuru | library | 2026-12-25 (college office, address from the contact details on wcfa.ac.in; no library address published) |
-| Sinhgad College of Architecture | Pune | library | not yet sent; pages on sinhgad.edu name different librarians (a faculty page about three years old, and a newer first-year page), current one unclear 2026-12-25; the college's general address is on its contact page; try again later |
+| Sinhgad College of Architecture | Pune | library | not yet sent; pages on sinhgad.edu name different librarians (a faculty page about three years old, and a newer first-year page), current one unclear 2026-12-25; the college's general address is on its contact page; try again later; same 2026-12-28 (librarian on the staff page has an address on sinhgad.edu, still not confirmed as current) |
 | Avani Institute of Design | Kozhikode | library | not yet sent; only a general info address on avani.edu.in's contact page (found 2026-12-25), no library or principal address |
