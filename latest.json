@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-28T05:56:03+00:00",
+ "fetched_at": "2026-12-28T16:14:25+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7820,
+ "visits_30d": 7833,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 151,
+     "count": 153,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -408,6 +408,14 @@
     },
     {
      "count": 6,
+     "path_id": 131521213,
+     "path": "/buildings/potala-palace",
+     "event": false,
+     "title": "Potala Palace by 5th Dalai Lama, 1694: photos & key features",
+     "max": 2
+    },
+    {
+     "count": 6,
      "path_id": 122490178,
      "path": "/buildings/suzhou-museum",
      "event": false,
@@ -588,14 +596,6 @@
      "path": "/buildings/chichu-art-museum",
      "event": false,
      "title": "Chichu Art Museum by Tadao Ando, 2004: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 4,
-     "path_id": 131521213,
-     "path": "/buildings/potala-palace",
-     "event": false,
-     "title": "Potala Palace by 5th Dalai Lama, 1694: photos & key features",
      "max": 2
     },
     {
@@ -807,20 +807,20 @@
      "max": 1
     }
    ],
-   "total": 1457,
+   "total": 1461,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1121,
+     "count": 1129,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 260,
+     "count": 264,
      "ref_scheme": "h"
     },
     {
@@ -832,7 +832,7 @@
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 193,
+     "count": 194,
      "ref_scheme": "c"
     },
     {
@@ -1065,12 +1065,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1966
+     "count": 1978
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 415
+     "count": 416
     },
     {
      "id": "Firefox",
@@ -1089,17 +1089,17 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1476
+     "count": 1485
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 326
+     "count": 327
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 250
+     "count": 251
     },
     {
      "id": "macOS",
@@ -1109,7 +1109,7 @@
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 182
+     "count": 184
     }
    ],
    "more": false
@@ -1119,17 +1119,17 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 358
+     "count": 359
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 354
+     "count": 357
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 217
+     "count": 221
     },
     {
      "id": "KR",
@@ -1154,7 +1154,7 @@
     {
      "id": "TR",
      "name": "Turkey",
-     "count": 73
+     "count": 74
     },
     {
      "id": "KZ",
@@ -1282,24 +1282,24 @@
      "count": 15
     },
     {
+     "id": "VN",
+     "name": "Vietnam",
+     "count": 15
+    },
+    {
      "id": "MD",
      "name": "Republic of Moldova",
      "count": 14
     },
     {
-     "id": "VN",
-     "name": "Vietnam",
-     "count": 14
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 13
     },
     {
      "id": "MT",
      "name": "Malta",
      "count": 13
-    },
-    {
-     "id": "HK",
-     "name": "Hong Kong",
-     "count": 12
     },
     {
      "id": "LK",
@@ -1362,6 +1362,11 @@
      "count": 6
     },
     {
+     "id": "IE",
+     "name": "Ireland",
+     "count": 6
+    },
+    {
      "id": "PS",
      "name": "Palestine",
      "count": 6
@@ -1374,11 +1379,6 @@
     {
      "id": "BD",
      "name": "Bangladesh",
-     "count": 5
-    },
-    {
-     "id": "IE",
-     "name": "Ireland",
      "count": 5
     },
     {
@@ -1482,6 +1482,11 @@
      "count": 2
     },
     {
+     "id": "NO",
+     "name": "Norway",
+     "count": 2
+    },
+    {
      "id": "NZ",
      "name": "New Zealand",
      "count": 2
@@ -1532,11 +1537,6 @@
      "count": 1
     },
     {
-     "id": "NO",
-     "name": "Norway",
-     "count": 1
-    },
-    {
      "id": "RE",
      "name": "R\u00e9union",
      "count": 1
@@ -1579,7 +1579,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 560
+     "count": 562
     },
     {
      "id": "tablet",
@@ -1589,12 +1589,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1703
+     "count": 1713
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 132
+     "count": 133
     },
     {
      "id": "unknown",
@@ -1609,7 +1609,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2449
+     "count": 2462
     }
    ],
    "more": false
