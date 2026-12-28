@@ -1,128 +1,107 @@
 [
 {
-"school": "University of Southern California",
-"country": "US",
-"guide": "Precedent studies guide",
-"url": "https://libguides.usc.edu/precedent",
-"why": "queue top-up 24 Dec"
+"school": "University College Cork",
+"country": "Ireland",
+"guide": "Architecture guide: Web resources",
+"url": "https://libguides.ucc.ie/architecture/webresourcesforarchitecture",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Ohio University",
+"school": "Rochester Institute of Technology",
 "country": "US",
-"guide": "Interior Architecture guide",
-"url": "https://libguides.library.ohio.edu/interiorarchitecture",
-"why": "queue top-up 24 Dec"
+"guide": "Interior Design guide: Case Studies",
+"url": "https://infoguides.rit.edu/interiordesign/case-studies",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Merrimack College",
-"country": "US",
-"guide": "Architecture guide · Websites",
-"url": "https://libguides.merrimack.edu/architecture/Websites",
-"why": "queue top-up 24 Dec"
+"school": "Nova Scotia Community College",
+"country": "Canada",
+"guide": "Architecture guide",
+"url": "https://nscc.libguides.com/architecture",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Blinn College",
-"country": "US",
-"guide": "ARCH 1302 guide",
-"url": "https://libguides.blinn.edu/arch/1302",
-"why": "queue top-up 24 Dec"
-},
-{
-"school": "Santa Fe College",
+"school": "College of San Mateo",
 "country": "US",
 "guide": "Architecture guide",
-"url": "https://sfcollege.libguides.com/architecture/books",
-"why": "queue top-up 24 Dec"
+"url": "https://libguides.collegeofsanmateo.edu/architecture/articles",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "York County Community College",
+"school": "Fashion Institute of Technology",
 "country": "US",
-"guide": "ARC 101 guide",
-"url": "https://virtual.yccc.edu/arc101",
-"why": "queue top-up 24 Dec"
+"guide": "Interior Design History and Theory guide",
+"url": "https://fitnyc.libguides.com/idhistorytheory",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Vanderbilt University",
+"school": "Virginia Commonwealth University",
 "country": "US",
-"guide": "Modern Architecture guide",
-"url": "https://researchguides.library.vanderbilt.edu/ModernArchitecture-Worsnick",
-"why": "queue top-up 24 Dec"
+"guide": "Interior Design guide",
+"url": "https://guides.library.vcu.edu/interior-design",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Columbia University",
+"school": "Design Institute of San Diego",
 "country": "US",
-"guide": "Frank Lloyd Wright Research Guide",
-"url": "https://guides.library.columbia.edu/frank-lloyd-wright",
-"why": "queue top-up 24 Dec"
+"guide": "Interior Design guide",
+"url": "https://disd.libguides.com/interior-design",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Smith College",
-"country": "US",
-"guide": "Landscape Studies guide · Websites",
-"url": "https://libguides.smith.edu/landscapestudies/websites",
-"why": "queue top-up 24 Dec"
-},
-{
-"school": "University of Utah",
+"school": "Southwestern University",
 "country": "US",
 "guide": "Architecture guide",
-"url": "https://campusguides.lib.utah.edu/c.php?g=160527",
-"why": "queue top-up 24 Dec"
+"url": "https://infoguides.southwestern.edu/architecture",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Oxford Brookes University",
-"country": "UK",
-"guide": "Architecture and Interior Architecture",
-"url": "https://www.brookes.ac.uk/library/resources-and-services/course-resource-help/architecture-and-interior-architecture",
-"why": "queue top-up 24 Dec"
+"school": "George Mason University",
+"country": "US",
+"guide": "ARTH 315: History of Modern Architecture guide",
+"url": "https://infoguides.gmu.edu/arth315-arch",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "University of Northampton",
-"country": "UK",
-"guide": "Architecture guide",
-"url": "https://libguides.northampton.ac.uk/architecture",
-"why": "queue top-up 24 Dec"
+"school": "Kutztown University",
+"country": "US",
+"guide": "ARH 385: Modern Architecture guide",
+"url": "https://library.kutztown.edu/Tice",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "London South Bank University",
-"country": "UK",
-"guide": "Architecture subject guide",
-"url": "https://library.lsbu.ac.uk/architecture",
-"why": "queue top-up 24 Dec"
+"school": "American University of Beirut",
+"country": "Lebanon",
+"guide": "History of Art and Architecture guide",
+"url": "https://aub.edu.lb.libguides.com/HistoryofArtandArchitectureLibguide",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "De Montfort University",
-"country": "UK",
-"guide": "Architecture guide",
-"url": "https://library.dmu.ac.uk/arch/home",
-"why": "queue top-up 24 Dec"
+"school": "Milwaukee School of Engineering",
+"country": "US",
+"guide": "Architectural Engineering guide",
+"url": "https://libguides.msoe.edu/ae",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Norwich University of the Arts",
-"country": "UK",
-"guide": "Architecture subject page",
-"url": "https://library.norwichuni.ac.uk/?p=3968",
-"why": "queue top-up 24 Dec"
+"school": "University of Miami",
+"country": "US",
+"guide": "Green Building guide",
+"url": "https://guides.library.miami.edu/greenbuilding",
+"why": "queue top-up 28 Dec"
 },
 {
-"school": "Queensland University of Technology",
+"school": "Santa Clara University",
+"country": "US",
+"guide": "Green Building guide",
+"url": "https://libguides.scu.edu/greenbuilding",
+"why": "queue top-up 28 Dec"
+},
+{
+"school": "TAFE NSW",
 "country": "Australia",
-"guide": "Interior Architecture guide",
-"url": "https://libguides.library.qut.edu.au/getstarted/studyarea/architecture-builtenvironment/interior-architecture",
-"why": "queue top-up 24 Dec"
-},
-{
-"school": "Berlin International University of Applied Sciences",
-"country": "Germany",
-"guide": "Architecture and Design faculty guide",
-"url": "https://libguides.berlin-international.de/books/by-faculty/page/faculty-of-architecture-and-design",
-"why": "queue top-up 24 Dec"
-},
-{
-"school": "Getty Research Institute",
-"country": "US",
-"guide": "Architecture and Design guide",
-"url": "https://libguides.getty.edu/architecture_design/architects_designers",
-"why": "queue top-up 24 Dec"
+"guide": "Interior Design guide: Styles",
+"url": "https://tafensw.libguides.com/interiordesign/styles",
+"why": "queue top-up 28 Dec"
 }
 ]
