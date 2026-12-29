@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-28T13:36:54+00:00",
+ "fetched_at": "2026-12-29T12:58:30+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-12-01",
- "end": "2026-12-28",
+ "start": "2026-12-02",
+ "end": "2026-12-29",
  "web": {
   "total": {
    "clicks": 5,
-   "impressions": 85,
-   "ctr": 0.0588,
-   "position": 47.4
+   "impressions": 81,
+   "ctr": 0.0617,
+   "position": 47.8
   },
   "queries": [
    {
@@ -78,9 +78,9 @@
    {
     "query": "mode gakuen cocoon tower",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0,
-    "position": 83
+    "position": 80.7
    },
    {
     "query": "site:www.greatarchitect.ru",
@@ -255,9 +255,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 11,
     "ctr": 0,
-    "position": 73.7
+    "position": 72.2
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/musee-de-la-romanite/",
@@ -332,9 +332,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/sacred-heart-cathedral-yokohama/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 5.7
+    "position": 7
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/saint-cyr-house-brussels/",
@@ -388,9 +388,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/torino-esposizioni-hall-b/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 16
+    "position": 30
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/town-house-kingston-university/",
@@ -419,29 +419,22 @@
     "impressions": 2,
     "ctr": 0,
     "position": 65.5
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/zorlu-center/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 63
    }
   ],
   "countries": [
    {
     "country": "ind",
     "clicks": 4,
-    "impressions": 10,
-    "ctr": 0.4,
-    "position": 42
+    "impressions": 9,
+    "ctr": 0.4444,
+    "position": 39.7
    },
    {
     "country": "deu",
     "clicks": 1,
-    "impressions": 3,
-    "ctr": 0.3333,
-    "position": 59
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 43.5
    },
    {
     "country": "are",
@@ -551,9 +544,9 @@
    {
     "country": "usa",
     "clicks": 0,
-    "impressions": 26,
+    "impressions": 24,
     "ctr": 0,
-    "position": 19.5
+    "position": 20.9
    },
    {
     "country": "xkk",
@@ -574,16 +567,16 @@
    {
     "device": "DESKTOP",
     "clicks": 3,
-    "impressions": 43,
-    "ctr": 0.0698,
-    "position": 42.2
+    "impressions": 42,
+    "ctr": 0.0714,
+    "position": 41.1
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 41,
-    "ctr": 0.0244,
-    "position": 53.9
+    "impressions": 38,
+    "ctr": 0.0263,
+    "position": 56.4
    },
    {
     "device": "TABLET",
@@ -670,9 +663,9 @@
     "query": "mode gakuen cocoon tower",
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0,
-    "position": 83
+    "position": 80.7
    },
    {
     "query": "site:www.greatarchitect.ru",
