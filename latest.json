@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-28T16:14:25+00:00",
+ "fetched_at": "2026-12-29T01:44:13+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7833,
+ "visits_30d": 7847,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 153,
+     "count": 152,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -15,7 +15,7 @@
      "max": 7
     },
     {
-     "count": 125,
+     "count": 119,
      "path_id": 116720890,
      "path": "studio/screen/home",
      "event": true,
@@ -23,7 +23,7 @@
      "max": 4
     },
     {
-     "count": 117,
+     "count": 111,
      "path_id": 120621079,
      "path": "studio/flow/paywall",
      "event": true,
@@ -31,7 +31,7 @@
      "max": 4
     },
     {
-     "count": 117,
+     "count": 111,
      "path_id": 113691164,
      "path": "/studio",
      "event": false,
@@ -39,7 +39,7 @@
      "max": 3
     },
     {
-     "count": 44,
+     "count": 41,
      "path_id": 116802640,
      "path": "studio/screen/upload",
      "event": true,
@@ -47,7 +47,7 @@
      "max": 2
     },
     {
-     "count": 37,
+     "count": 36,
      "path_id": 116802573,
      "path": "studio/scroll/25",
      "event": true,
@@ -55,7 +55,7 @@
      "max": 2
     },
     {
-     "count": 36,
+     "count": 34,
      "path_id": 116802650,
      "path": "studio/click/upload/toQ",
      "event": true,
@@ -95,7 +95,7 @@
      "max": 1
     },
     {
-     "count": 25,
+     "count": 23,
      "path_id": 119289179,
      "path": "studio/click/home/hpick",
      "event": true,
@@ -103,15 +103,7 @@
      "max": 2
     },
     {
-     "count": 24,
-     "path_id": 117976607,
-     "path": "studio/files/upload",
-     "event": true,
-     "title": "Studio \u00b7 files \u00b7 upload",
-     "max": 1
-    },
-    {
-     "count": 24,
+     "count": 23,
      "path_id": 116802639,
      "path": "studio/click/home/start",
      "event": true,
@@ -120,6 +112,14 @@
     },
     {
      "count": 22,
+     "path_id": 117976607,
+     "path": "studio/files/upload",
+     "event": true,
+     "title": "Studio \u00b7 files \u00b7 upload",
+     "max": 1
+    },
+    {
+     "count": 21,
      "path_id": 117976564,
      "path": "studio/click/upload/add",
      "event": true,
@@ -127,7 +127,7 @@
      "max": 1
     },
     {
-     "count": 20,
+     "count": 18,
      "path_id": 119289191,
      "path": "studio/files/home",
      "event": true,
@@ -159,7 +159,7 @@
      "max": 1
     },
     {
-     "count": 18,
+     "count": 17,
      "path_id": 112020274,
      "path": "/play",
      "event": false,
@@ -192,14 +192,6 @@
     },
     {
      "count": 15,
-     "path_id": 119572539,
-     "path": "studio/video/play",
-     "event": true,
-     "title": "Studio \u00b7 video \u00b7 play",
-     "max": 1
-    },
-    {
-     "count": 15,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
@@ -208,18 +200,18 @@
     },
     {
      "count": 14,
-     "path_id": 116837478,
-     "path": "studio/scroll/75",
+     "path_id": 119572539,
+     "path": "studio/video/play",
      "event": true,
-     "title": "Studio \u00b7 scroll \u00b7 75",
+     "title": "Studio \u00b7 video \u00b7 play",
      "max": 1
     },
     {
      "count": 14,
-     "path_id": 114334495,
-     "path": "/buildings/stockholm-court-house",
-     "event": false,
-     "title": "Stockholm Court House by Carl Westman: photos & key features",
+     "path_id": 116837478,
+     "path": "studio/scroll/75",
+     "event": true,
+     "title": "Studio \u00b7 scroll \u00b7 75",
      "max": 1
     },
     {
@@ -236,6 +228,14 @@
      "path": "/studio/guides/architecture-presentation-board-templates",
      "event": false,
      "title": "Architecture Presentation Board Templates, Explained",
+     "max": 1
+    },
+    {
+     "count": 13,
+     "path_id": 114334495,
+     "path": "/buildings/stockholm-court-house",
+     "event": false,
+     "title": "Stockholm Court House by Carl Westman: photos & key features",
      "max": 1
     },
     {
@@ -383,22 +383,6 @@
      "max": 1
     },
     {
-     "count": 7,
-     "path_id": 113976891,
-     "path": "play/endless/over",
-     "event": true,
-     "title": "Endless run over",
-     "max": 1
-    },
-    {
-     "count": 7,
-     "path_id": 113751701,
-     "path": "/styles/postmodernism",
-     "event": false,
-     "title": "Postmodern architecture: 150 buildings with photos & plans",
-     "max": 1
-    },
-    {
      "count": 6,
      "path_id": 132363405,
      "path": "/buildings/al-faisaliah-tower",
@@ -412,14 +396,6 @@
      "path": "/buildings/potala-palace",
      "event": false,
      "title": "Potala Palace by 5th Dalai Lama, 1694: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 6,
-     "path_id": 122490178,
-     "path": "/buildings/suzhou-museum",
-     "event": false,
-     "title": "Suzhou Museum by I. M. Pei: photos, plans & key features",
      "max": 2
     },
     {
@@ -447,6 +423,22 @@
      "max": 1
     },
     {
+     "count": 6,
+     "path_id": 113976891,
+     "path": "play/endless/over",
+     "event": true,
+     "title": "Endless run over",
+     "max": 1
+    },
+    {
+     "count": 6,
+     "path_id": 113751701,
+     "path": "/styles/postmodernism",
+     "event": false,
+     "title": "Postmodern architecture: 150 buildings with photos & plans",
+     "max": 1
+    },
+    {
      "count": 5,
      "path_id": 133044186,
      "path": "/buildings/kennedy-center",
@@ -468,22 +460,6 @@
      "path": "/buildings/kingdom-centre",
      "event": false,
      "title": "Kingdom Centre by Ellerbe Becket with Omrania: photos",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 124369709,
-     "path": "/buildings/commerzbank-tower",
-     "event": false,
-     "title": "Commerzbank Tower by Foster, 1997: photos & key features",
-     "max": 2
-    },
-    {
-     "count": 5,
-     "path_id": 121135577,
-     "path": "/studio/guides/architecture-concept-diagram-ideas",
-     "event": false,
-     "title": "Architecture Concept Diagram Ideas: 10 That Work",
      "max": 1
     },
     {
@@ -532,14 +508,6 @@
      "path": "studio/click/upload/rmFile",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 upload \u00b7 rmFile",
-     "max": 1
-    },
-    {
-     "count": 5,
-     "path_id": 115515870,
-     "path": "/styles/parametric",
-     "event": false,
-     "title": "Parametric architecture: 52 buildings with photos & plans",
      "max": 1
     },
     {
@@ -648,19 +616,19 @@
     },
     {
      "count": 4,
-     "path_id": 129608966,
-     "path": "/buildings/beijing-national-aquatics-center",
-     "event": false,
-     "title": "Beijing National Aquatics Center by PTW Architects",
-     "max": 2
-    },
-    {
-     "count": 4,
      "path_id": 125307296,
      "path": "studio/click/q/cmode",
      "event": true,
      "title": "Studio \u00b7 click \u00b7 q \u00b7 cmode",
      "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 124510330,
+     "path": "/buildings/church-of-the-light",
+     "event": false,
+     "title": "Church of the Light by Tadao Ando: photos & plans",
+     "max": 2
     },
     {
      "count": 4,
@@ -672,19 +640,19 @@
     },
     {
      "count": 4,
-     "path_id": 122910959,
-     "path": "/buildings/cbs-building",
-     "event": false,
-     "title": "CBS Building by Eero Saarinen, 1965: photos & key features",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 122669153,
      "path": "studio/making/site",
      "event": true,
      "title": "Studio: making site",
      "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 122490178,
+     "path": "/buildings/suzhou-museum",
+     "event": false,
+     "title": "Suzhou Museum by I. M. Pei: photos, plans & key features",
+     "max": 2
     },
     {
      "count": 4,
@@ -700,6 +668,14 @@
      "path": "studio/checkout",
      "event": true,
      "title": "Studio: Pay pressed",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 121135577,
+     "path": "/studio/guides/architecture-concept-diagram-ideas",
+     "event": false,
+     "title": "Architecture Concept Diagram Ideas: 10 That Work",
      "max": 1
     },
     {
@@ -720,18 +696,18 @@
     },
     {
      "count": 4,
-     "path_id": 120263319,
-     "path": "studio/click/upload/retryUp",
-     "event": true,
-     "title": "Studio \u00b7 click \u00b7 upload \u00b7 retryUp",
-     "max": 1
-    },
-    {
-     "count": 4,
      "path_id": 117583511,
      "path": "/styles/high-tech",
      "event": false,
      "title": "High-tech architecture: 96 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 115515870,
+     "path": "/styles/parametric",
+     "event": false,
+     "title": "Parametric architecture: 52 buildings with photos & plans",
      "max": 1
     },
     {
@@ -805,22 +781,46 @@
      "event": false,
      "title": "Metso Library by Reima Pietil\u00e4, 1986: photos & key features",
      "max": 1
+    },
+    {
+     "count": 3,
+     "path_id": 135666955,
+     "path": "/buildings/shanghai-tower",
+     "event": false,
+     "title": "Shanghai Tower by Gensler: photos, plans & key features",
+     "max": 2
+    },
+    {
+     "count": 3,
+     "path_id": 135531695,
+     "path": "/buildings/bridgewater-hall",
+     "event": false,
+     "title": "Bridgewater Hall by RHWL, 1996: photos & key features",
+     "max": 1
+    },
+    {
+     "count": 3,
+     "path_id": 135138352,
+     "path": "building/filmhuset-stockholm",
+     "event": true,
+     "title": "Filmhuset",
+     "max": 1
     }
    ],
-   "total": 1461,
+   "total": 1415,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 1129,
+     "count": 1090,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 264,
+     "count": 258,
      "ref_scheme": "h"
     },
     {
@@ -832,20 +832,14 @@
     {
      "id": "chatgpt.com",
      "name": "chatgpt.com",
-     "count": 194,
+     "count": 187,
      "ref_scheme": "c"
     },
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 76,
+     "count": 75,
      "ref_scheme": "h"
-    },
-    {
-     "id": "Google",
-     "name": "Google",
-     "count": 44,
-     "ref_scheme": "g"
     },
     {
      "id": "libguide",
@@ -854,9 +848,15 @@
      "ref_scheme": "c"
     },
     {
+     "id": "Google",
+     "name": "Google",
+     "count": 43,
+     "ref_scheme": "g"
+    },
+    {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 39,
+     "count": 37,
      "ref_scheme": "g"
     },
     {
@@ -868,13 +868,13 @@
     {
      "id": "share",
      "name": "share",
-     "count": 14,
+     "count": 15,
      "ref_scheme": "c"
     },
     {
      "id": "www.ecosia.org",
      "name": "www.ecosia.org",
-     "count": 11,
+     "count": 12,
      "ref_scheme": "h"
     },
     {
@@ -916,8 +916,14 @@
     {
      "id": "www.perplexity.ai",
      "name": "www.perplexity.ai",
-     "count": 7,
+     "count": 6,
      "ref_scheme": "h"
+    },
+    {
+     "id": "perplexity",
+     "name": "perplexity",
+     "count": 6,
+     "ref_scheme": "c"
     },
     {
      "id": "wall",
@@ -932,28 +938,10 @@
      "ref_scheme": "h"
     },
     {
-     "id": "perplexity",
-     "name": "perplexity",
-     "count": 5,
-     "ref_scheme": "c"
-    },
-    {
      "id": "com.linkedin.android",
      "name": "com.linkedin.android",
      "count": 4,
      "ref_scheme": "o"
-    },
-    {
-     "id": "www.facebook.com",
-     "name": "www.facebook.com",
-     "count": 4,
-     "ref_scheme": "h"
-    },
-    {
-     "id": "guides-top",
-     "name": "guides-top",
-     "count": 4,
-     "ref_scheme": "c"
     },
     {
      "id": "cn.bing.com",
@@ -968,14 +956,20 @@
      "ref_scheme": "c"
     },
     {
-     "id": "gads",
-     "name": "gads",
-     "count": 2,
+     "id": "www.facebook.com",
+     "name": "www.facebook.com",
+     "count": 3,
+     "ref_scheme": "h"
+    },
+    {
+     "id": "guides-top",
+     "name": "guides-top",
+     "count": 3,
      "ref_scheme": "c"
     },
     {
-     "id": "site",
-     "name": "site",
+     "id": "gads",
+     "name": "gads",
      "count": 2,
      "ref_scheme": "c"
     },
@@ -1002,6 +996,12 @@
      "name": "search.brave.com",
      "count": 1,
      "ref_scheme": "h"
+    },
+    {
+     "id": "site",
+     "name": "site",
+     "count": 1,
+     "ref_scheme": "c"
     },
     {
      "id": "www.msn.com",
@@ -1065,12 +1065,12 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1978
+     "count": 1920
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 416
+     "count": 409
     },
     {
      "id": "Firefox",
@@ -1089,27 +1089,32 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1485
+     "count": 1435
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 327
+     "count": 321
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 251
+     "count": 248
     },
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 215
+     "count": 208
     },
     {
      "id": "Linux",
      "name": "Linux",
      "count": 184
+    },
+    {
+     "id": "Chrome OS",
+     "name": "Chrome OS",
+     "count": 1
     }
    ],
    "more": false
@@ -1119,32 +1124,32 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 359
+     "count": 361
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 357
+     "count": 340
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 221
+     "count": 216
     },
     {
      "id": "KR",
      "name": "South Korea",
-     "count": 127
+     "count": 126
     },
     {
      "id": "DE",
      "name": "Germany",
-     "count": 106
+     "count": 107
     },
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 100
+     "count": 98
     },
     {
      "id": "BR",
@@ -1154,7 +1159,7 @@
     {
      "id": "TR",
      "name": "Turkey",
-     "count": 74
+     "count": 68
     },
     {
      "id": "KZ",
@@ -1169,12 +1174,7 @@
     {
      "id": "BE",
      "name": "Belgium",
-     "count": 51
-    },
-    {
-     "id": "UZ",
-     "name": "Uzbekistan",
-     "count": 49
+     "count": 52
     },
     {
      "id": "JP",
@@ -1187,9 +1187,14 @@
      "count": 39
     },
     {
+     "id": "UZ",
+     "name": "Uzbekistan",
+     "count": 38
+    },
+    {
      "id": "IT",
      "name": "Italy",
-     "count": 38
+     "count": 37
     },
     {
      "id": "IQ",
@@ -1199,7 +1204,7 @@
     {
      "id": "NL",
      "name": "Netherlands",
-     "count": 32
+     "count": 31
     },
     {
      "id": "DZ",
@@ -1232,8 +1237,8 @@
      "count": 24
     },
     {
-     "id": "CA",
-     "name": "Canada",
+     "id": "AT",
+     "name": "Austria",
      "count": 23
     },
     {
@@ -1242,19 +1247,14 @@
      "count": 23
     },
     {
-     "id": "AT",
-     "name": "Austria",
+     "id": "CA",
+     "name": "Canada",
      "count": 22
-    },
-    {
-     "id": "MY",
-     "name": "Malaysia",
-     "count": 21
     },
     {
      "id": "RU",
      "name": "Russia",
-     "count": 21
+     "count": 22
     },
     {
      "id": "EC",
@@ -1274,11 +1274,6 @@
     {
      "id": "PH",
      "name": "Philippines",
-     "count": 16
-    },
-    {
-     "id": "ID",
-     "name": "Indonesia",
      "count": 15
     },
     {
@@ -1292,14 +1287,14 @@
      "count": 14
     },
     {
-     "id": "HK",
-     "name": "Hong Kong",
-     "count": 13
-    },
-    {
      "id": "MT",
      "name": "Malta",
      "count": 13
+    },
+    {
+     "id": "ID",
+     "name": "Indonesia",
+     "count": 12
     },
     {
      "id": "LK",
@@ -1322,9 +1317,14 @@
      "count": 11
     },
     {
-     "id": "PK",
-     "name": "Pakistan",
-     "count": 11
+     "id": "HK",
+     "name": "Hong Kong",
+     "count": 10
+    },
+    {
+     "id": "MY",
+     "name": "Malaysia",
+     "count": 10
     },
     {
      "id": "NP",
@@ -1337,14 +1337,19 @@
      "count": 9
     },
     {
-     "id": "AR",
-     "name": "Argentina",
-     "count": 8
+     "id": "PK",
+     "name": "Pakistan",
+     "count": 9
     },
     {
      "id": "TN",
      "name": "Tunisia",
      "count": 8
+    },
+    {
+     "id": "AR",
+     "name": "Argentina",
+     "count": 7
     },
     {
      "id": "AU",
@@ -1372,6 +1377,11 @@
      "count": 6
     },
     {
+     "id": "TW",
+     "name": "Taiwan",
+     "count": 6
+    },
+    {
      "id": "ZA",
      "name": "South Africa",
      "count": 6
@@ -1382,18 +1392,8 @@
      "count": 5
     },
     {
-     "id": "SE",
-     "name": "Sweden",
-     "count": 5
-    },
-    {
      "id": "TH",
      "name": "Thailand",
-     "count": 5
-    },
-    {
-     "id": "TW",
-     "name": "Taiwan",
      "count": 5
     },
     {
@@ -1427,6 +1427,11 @@
      "count": 4
     },
     {
+     "id": "SE",
+     "name": "Sweden",
+     "count": 4
+    },
+    {
      "id": "VE",
      "name": "Venezuela",
      "count": 4
@@ -1439,11 +1444,6 @@
     {
      "id": "GN",
      "name": "Guinea",
-     "count": 3
-    },
-    {
-     "id": "KG",
-     "name": "Kyrgyzstan",
      "count": 3
     },
     {
@@ -1462,11 +1462,6 @@
      "count": 2
     },
     {
-     "id": "CL",
-     "name": "Chile",
-     "count": 2
-    },
-    {
      "id": "DK",
      "name": "Denmark",
      "count": 2
@@ -1477,8 +1472,8 @@
      "count": 2
     },
     {
-     "id": "MA",
-     "name": "Morocco",
+     "id": "KG",
+     "name": "Kyrgyzstan",
      "count": 2
     },
     {
@@ -1507,6 +1502,11 @@
      "count": 1
     },
     {
+     "id": "CL",
+     "name": "Chile",
+     "count": 1
+    },
+    {
      "id": "CN",
      "name": "China",
      "count": 1
@@ -1514,11 +1514,6 @@
     {
      "id": "CR",
      "name": "Costa Rica",
-     "count": 1
-    },
-    {
-     "id": "ET",
-     "name": "Ethiopia",
      "count": 1
     },
     {
@@ -1532,8 +1527,8 @@
      "count": 1
     },
     {
-     "id": "LY",
-     "name": "Libya",
+     "id": "MA",
+     "name": "Morocco",
      "count": 1
     },
     {
@@ -1579,17 +1574,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 562
+     "count": 555
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 53
+     "count": 52
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 1713
+     "count": 1656
     },
     {
      "id": "desktophd",
@@ -1609,7 +1604,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2462
+     "count": 2397
     }
    ],
    "more": false
