@@ -56,7 +56,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | University School of Architecture and Planning, GGSIPU | New Delhi | department or library | no verified address 2026-12-09 (dean named in a 2025 notice; only unofficial general addresses found); try again later |
 | Institute of Architecture and Planning, Nirma University | Ahmedabad | department or library | 2026-12-10 (director, role address from the institute's leadership page on nirmauni.ac.in) |
 | College of Architecture, Bharati Vidyapeeth (Deemed to be University) | Pune | library | 2026-12-10 (principal, college's general-enquiry address from its Contact Us page; no library address published) |
-| School of Architecture and Interior Design, SRM Institute of Science and Technology | Kattankulathur, Chennai | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
+| School of Architecture and Interior Design, SRM Institute of Science and Technology | Kattankulathur, Chennai | department or library | 2026-12-29 (head of department, role address from the Department of Architecture page on srmist.edu.in) |
 | School of Architecture, Anant National University | Ahmedabad | department or library | 2026-12-28 (Dean, School of Architecture, her address from a 2025 university notice on anu.edu.in) |
 | Amity School of Architecture and Planning | Noida | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
 | School of Architecture and Design, Lovely Professional University | Phagwara | department or library | no verified address 2026-12-11 (only unofficial listings or an address that could not be confirmed on the official site); try again later |
@@ -70,13 +70,13 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Architecture, Dayananda Sagar Academy of Technology and Management (DSATM) | Bengaluru | department or library | no verified address 2026-12-14 (head named on dsatm.edu.in, no email shown); try again later |
 | School of Architecture and Landscape Design, Shri Mata Vaishno Devi University | Katra | department or library | 2026-12-15 (head of the school, his address from his employee profile on smvdu.ac.in) |
 | Department of Architecture, North-Eastern Hill University | Shillong | department or library | 2026-12-15 (Dean, School of Technology, role address from nehu.ac.in; the head of department has only a phone number and a personal address listed) |
-| L.S. Raheja School of Architecture | Mumbai | department or library | no verified address 2026-12-15 (only directory listings that disagree); try again later |
+| L.S. Raheja School of Architecture | Mumbai | department or library | not yet sent; the college office address is on the contact page on lsrsa.edu.in, and its library committee page names an assistant librarian (found 2026-12-29): use next |
 | College of Architecture Trivandrum | Thiruvananthapuram | department or library | no verified address 2026-12-15 (only third-party listings); try again later |
 | GNDEC School of Architecture | Ludhiana | department or library | no verified address 2026-12-15 (no architecture head or address found); try again later |
 | GITAM School of Architecture | Visakhapatnam | department or library | 2026-12-16 (director, role address from the school's contact listing on gsa.gitam.edu) |
 | School of Architecture and Design, Manipal University Jaipur | Jaipur | department or library | 2026-12-16 (Head (In-charge), Architecture, his address from his page on jaipur.manipal.edu) |
 | School of Planning, Architecture and Design, Hindustan Institute of Technology and Science | Chennai | department or library | no verified address 2026-12-16 (only the university's general address); try again later |
-| Aayojan School of Architecture | Jaipur | library | no verified address 2026-12-16 (only directory listings that disagree); try again later |
+| Aayojan School of Architecture | Jaipur | library | not yet sent; a general address is on the Jaipur contact page on aayojan.edu.in (found 2026-12-29), no library or principal address |
 | Architecture, Dayalbagh Educational Institute | Agra | department or library | no verified address 2026-12-16 (staff named on dei.ac.in, addresses hidden); try again later |
 | Department of Architecture, NERIST | Nirjuli, Arunachal Pradesh | department or library | no verified address 2026-12-16 (no architecture page found in search); try again later |
 | Sharda School of Design, Architecture and Planning, Sharda University | Greater Noida | department or library | 2026-12-17 (Associate Dean, Architecture, her address from her faculty profile on sharda.ac.in) |
@@ -90,7 +90,7 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Department of Architecture and Planning, Indira Gandhi Delhi Technical University for Women | New Delhi | department or library | 2026-12-21 (head of department, role address from the Council of Architecture approved-institutions list on education.gov.in; head named on igdtuw.ac.in) |
 | Brick School of Architecture (SMEF) | Pune | department or library | 2026-12-21 (principal, college address from Savitribai Phule Pune University's college directory on unipune.ac.in) |
 | Department of Architecture and Town Planning, MBM University | Jodhpur | department or library | no verified address 2026-12-21 (only an old JNVU-domain address in a 2021 brochure); try again later |
-| Pillai College of Architecture | New Panvel, Navi Mumbai | department or library | no verified address 2026-12-21 (only a third-party address); try again later |
+| Pillai College of Architecture | New Panvel, Navi Mumbai | department or library | 2026-12-29 (library, address from the PiCA library site on pica.ac.in) |
 | College of Architecture, SVIT | Vasad | department or library | 2026-12-22 (principal, college address from its page on svitvasad.ac.in, matching the Council of Architecture list) |
 | Faculty of Architecture, Sarvajanik College of Engineering and Technology (SCET) | Surat | department or library | no verified address 2026-12-22 (architecture address only in an old Council of Architecture list; the college site shows a general one); try again later |
 | Royal School of Architecture, Assam Royal Global University | Guwahati | department or library | no verified address 2026-12-22 (only 2018-2021 listings); try again later |
