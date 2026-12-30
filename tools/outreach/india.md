@@ -70,13 +70,13 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Architecture, Dayananda Sagar Academy of Technology and Management (DSATM) | Bengaluru | department or library | no verified address 2026-12-14 (head named on dsatm.edu.in, no email shown); try again later |
 | School of Architecture and Landscape Design, Shri Mata Vaishno Devi University | Katra | department or library | 2026-12-15 (head of the school, his address from his employee profile on smvdu.ac.in) |
 | Department of Architecture, North-Eastern Hill University | Shillong | department or library | 2026-12-15 (Dean, School of Technology, role address from nehu.ac.in; the head of department has only a phone number and a personal address listed) |
-| L.S. Raheja School of Architecture | Mumbai | department or library | not yet sent; the college office address is on the contact page on lsrsa.edu.in, and its library committee page names an assistant librarian (found 2026-12-29): use next |
+| L.S. Raheja School of Architecture | Mumbai | department or library | 2026-12-30 (college office, address from the contact page on lsrsa.edu.in) |
 | College of Architecture Trivandrum | Thiruvananthapuram | department or library | no verified address 2026-12-15 (only third-party listings); try again later |
 | GNDEC School of Architecture | Ludhiana | department or library | no verified address 2026-12-15 (no architecture head or address found); try again later |
 | GITAM School of Architecture | Visakhapatnam | department or library | 2026-12-16 (director, role address from the school's contact listing on gsa.gitam.edu) |
 | School of Architecture and Design, Manipal University Jaipur | Jaipur | department or library | 2026-12-16 (Head (In-charge), Architecture, his address from his page on jaipur.manipal.edu) |
 | School of Planning, Architecture and Design, Hindustan Institute of Technology and Science | Chennai | department or library | no verified address 2026-12-16 (only the university's general address); try again later |
-| Aayojan School of Architecture | Jaipur | library | not yet sent; a general address is on the Jaipur contact page on aayojan.edu.in (found 2026-12-29), no library or principal address |
+| Aayojan School of Architecture | Jaipur | library | 2026-12-30 (general college address from the contact page on aayojan.edu.in) |
 | Architecture, Dayalbagh Educational Institute | Agra | department or library | no verified address 2026-12-16 (staff named on dei.ac.in, addresses hidden); try again later |
 | Department of Architecture, NERIST | Nirjuli, Arunachal Pradesh | department or library | no verified address 2026-12-16 (no architecture page found in search); try again later |
 | Sharda School of Design, Architecture and Planning, Sharda University | Greater Noida | department or library | 2026-12-17 (Associate Dean, Architecture, her address from her faculty profile on sharda.ac.in) |
