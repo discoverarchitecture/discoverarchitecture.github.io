@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-31T05:58:49+00:00",
+ "fetched_at": "2026-12-31T14:16:45+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7939,
+ "visits_30d": 7949,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 158,
+     "count": 159,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -167,6 +167,14 @@
      "max": 1
     },
     {
+     "count": 15,
+     "path_id": 113298212,
+     "path": "map/open",
+     "event": true,
+     "title": "Map opened",
+     "max": 2
+    },
+    {
      "count": 14,
      "path_id": 123822273,
      "path": "studio/click/q/focus",
@@ -189,14 +197,6 @@
      "event": false,
      "title": "How to Make an A1 Architecture Presentation Board (Guide)",
      "max": 1
-    },
-    {
-     "count": 14,
-     "path_id": 113298212,
-     "path": "map/open",
-     "event": true,
-     "title": "Map opened",
-     "max": 2
     },
     {
      "count": 13,
@@ -704,6 +704,14 @@
     },
     {
      "count": 3,
+     "path_id": 138393366,
+     "path": "/buildings/bahrain-national-museum",
+     "event": false,
+     "title": "Bahrain National Museum by Krohn: photos & key features",
+     "max": 1
+    },
+    {
+     "count": 3,
      "path_id": 138023493,
      "path": "/buildings/university-of-ibadan",
      "event": false,
@@ -797,30 +805,22 @@
      "event": false,
      "title": "Capitol of Puerto Rico by Rafael Carmoega: photos",
      "max": 1
-    },
-    {
-     "count": 3,
-     "path_id": 131456927,
-     "path": "/buildings/villa-muller",
-     "event": false,
-     "title": "Villa M\u00fcller by Adolf Loos, 1930: photos & key features",
-     "max": 1
     }
    ],
-   "total": 1297,
+   "total": 1299,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 953,
+     "count": 957,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 251,
+     "count": 252,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 75,
+     "count": 76,
      "ref_scheme": "h"
     },
     {
@@ -884,21 +884,21 @@
      "ref_scheme": "h"
     },
     {
-     "id": "library-guides.ucl.ac.uk",
-     "name": "library-guides.ucl.ac.uk",
-     "count": 10,
-     "ref_scheme": "h"
-    },
-    {
      "id": "ig",
      "name": "ig",
-     "count": 9,
+     "count": 10,
      "ref_scheme": "c"
     },
     {
      "id": "l.instagram.com",
      "name": "l.instagram.com",
-     "count": 9,
+     "count": 10,
+     "ref_scheme": "h"
+    },
+    {
+     "id": "library-guides.ucl.ac.uk",
+     "name": "library-guides.ucl.ac.uk",
+     "count": 10,
      "ref_scheme": "h"
     },
     {
@@ -1059,17 +1059,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1771
+     "count": 1778
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 378
+     "count": 380
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 70
+     "count": 71
     },
     {
      "name": "",
@@ -1083,22 +1083,22 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1331
+     "count": 1337
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 317
+     "count": 319
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 236
+     "count": 237
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 188
+     "count": 189
     },
     {
      "id": "macOS",
@@ -1118,12 +1118,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 368
+     "count": 370
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 331
+     "count": 333
     },
     {
      "id": "SG",
@@ -1173,7 +1173,7 @@
     {
      "id": "JP",
      "name": "Japan",
-     "count": 40
+     "count": 43
     },
     {
      "id": "NL",
@@ -1221,14 +1221,14 @@
      "count": 24
     },
     {
-     "id": "PL",
-     "name": "Poland",
+     "id": "FR",
+     "name": "France",
      "count": 23
     },
     {
-     "id": "FR",
-     "name": "France",
-     "count": 22
+     "id": "PL",
+     "name": "Poland",
+     "count": 23
     },
     {
      "id": "CA",
@@ -1391,6 +1391,11 @@
      "count": 4
     },
     {
+     "id": "BH",
+     "name": "Bahrain",
+     "count": 4
+    },
+    {
      "id": "CH",
      "name": "Switzerland",
      "count": 4
@@ -1414,11 +1419,6 @@
      "id": "VE",
      "name": "Venezuela",
      "count": 4
-    },
-    {
-     "id": "BH",
-     "name": "Bahrain",
-     "count": 3
     },
     {
      "id": "CO",
@@ -1488,6 +1488,11 @@
     {
      "id": "TZ",
      "name": "Tanzania",
+     "count": 2
+    },
+    {
+     "id": "UZ",
+     "name": "Uzbekistan",
      "count": 2
     },
     {
@@ -1564,11 +1569,6 @@
      "id": "UY",
      "name": "Uruguay",
      "count": 1
-    },
-    {
-     "id": "UZ",
-     "name": "Uzbekistan",
-     "count": 1
     }
    ],
    "more": false
@@ -1578,7 +1578,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 540
+     "count": 543
     },
     {
      "id": "tablet",
@@ -1588,12 +1588,12 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1497
+     "count": 1500
     },
     {
      "id": "desktophd",
      "name": "",
-     "count": 132
+     "count": 136
     },
     {
      "id": "unknown",
@@ -1608,7 +1608,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2220
+     "count": 2230
     }
    ],
    "more": false
