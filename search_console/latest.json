@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-30T12:11:24+00:00",
+ "fetched_at": "2026-12-31T12:39:40+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-12-03",
- "end": "2026-12-30",
+ "start": "2026-12-04",
+ "end": "2026-12-31",
  "web": {
   "total": {
    "clicks": 6,
-   "impressions": 74,
-   "ctr": 0.0811,
-   "position": 45.0
+   "impressions": 73,
+   "ctr": 0.0822,
+   "position": 45.4
   },
   "queries": [
    {
@@ -20,11 +20,11 @@
     "position": 85
    },
    {
-    "query": "cocoon tower tokyo",
+    "query": "fantastic architecture",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 86
+    "position": 70
    },
    {
     "query": "gakuen cocoon tower",
@@ -82,7 +82,7 @@
     "clicks": 6,
     "impressions": 23,
     "ctr": 0.2609,
-    "position": 41.9
+    "position": 44.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/acros-fukuoka/",
@@ -213,9 +213,9 @@
    {
     "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
-    "position": 78.9
+    "position": 77.9
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/national-art-schools-havana/",
@@ -237,13 +237,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 78
-   },
-   {
-    "page": "https://findgreatarchitecture.com/buildings/pacific-design-center/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
    },
    {
     "page": "https://findgreatarchitecture.com/buildings/plato-ostrava/",
@@ -302,6 +295,13 @@
     "position": 57
    },
    {
+    "page": "https://findgreatarchitecture.com/buildings/swiss-national-park-visitor-centre/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
     "page": "https://findgreatarchitecture.com/buildings/tai-kwun/",
     "clicks": 0,
     "impressions": 1,
@@ -348,9 +348,9 @@
    {
     "country": "deu",
     "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 43.5
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
    },
    {
     "country": "lbn",
@@ -444,11 +444,18 @@
     "position": 82.3
    },
    {
+    "country": "twn",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
     "country": "usa",
     "clicks": 0,
-    "impressions": 23,
+    "impressions": 22,
     "ctr": 0,
-    "position": 23.7
+    "position": 27.9
    },
    {
     "country": "xkk",
@@ -469,16 +476,16 @@
    {
     "device": "DESKTOP",
     "clicks": 4,
-    "impressions": 41,
-    "ctr": 0.0976,
-    "position": 39.4
+    "impressions": 39,
+    "ctr": 0.1026,
+    "position": 41.0
    },
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 32,
-    "ctr": 0.0312,
-    "position": 53.5
+    "impressions": 33,
+    "ctr": 0.0303,
+    "position": 51.9
    },
    {
     "device": "TABLET",
@@ -498,12 +505,12 @@
     "position": 85
    },
    {
-    "query": "cocoon tower tokyo",
-    "page": "https://findgreatarchitecture.com/buildings/mode-gakuen-cocoon-tower/",
+    "query": "fantastic architecture",
+    "page": "https://findgreatarchitecture.com/",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 86
+    "position": 70
    },
    {
     "query": "gakuen cocoon tower",
