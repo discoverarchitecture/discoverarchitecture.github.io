@@ -1,15 +1,10 @@
-# Guide check for daily, 2026-12-28
+# Guide check for daily, 2026-12-31
 
-11 guides loaded, 6 look strong, 4 failed.
+26 guides loaded, 25 look strong, 3 failed.
 
 ## Failed or weak (replace these)
 
-- University College Cork: https://libguides.ucc.ie/subject-and-assignment-help/science-engineering-and-food-science — weak: the page never mentions architecture
-- Rochester Institute of Technology: https://infoguides.rit.edu/interiordesign/case-studies — weak: links to only 1 outside sites
-- Nova Scotia Community College: https://nscc.libguides.com/architecture — weak: links to only 1 outside sites
-- College of San Mateo: https://libguides.collegeofsanmateo.edu/architecture/articles — could not open (URLError)
-- Fashion Institute of Technology: https://fitnyc.libguides.com/idhistorytheory — weak: links to only 1 outside sites
-- Southwestern University: https://infoguides.southwestern.edu/architecture — could not open (ConnectionResetError)
-- George Mason University: https://infoguides.gmu.edu/arth315-arch — weak: links to only 0 outside sites
-- Kutztown University: https://library.kutztown.edu/Tice — could not open (404)
-- Milwaukee School of Engineering: https://libguides.msoe.edu/ae — could not open (404)
+- Ohio University: https://libguides.library.ohio.edu/interiorarchitecture — could not open (404)
+- Auckland University of Technology: https://aut.ac.nz.libguides.com/architecture — could not open (404)
+- Queen's University Belfast: https://libguides.qub.ac.uk/space — weak: links to only 0 outside sites
+- Università della Svizzera italiana: https://biblio.arc.usi.ch/en/approfondire_la_ricerca/immagini — could not open (403)
