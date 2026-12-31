@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-31T14:16:45+00:00",
+ "fetched_at": "2026-12-31T23:24:27+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7949,
+ "visits_30d": 7958,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 159,
+     "count": 160,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -424,6 +424,14 @@
     },
     {
      "count": 5,
+     "path_id": 124510330,
+     "path": "/buildings/church-of-the-light",
+     "event": false,
+     "title": "Church of the Light by Tadao Ando: photos & plans",
+     "max": 2
+    },
+    {
+     "count": 5,
      "path_id": 121452684,
      "path": "studio/click/price/pay",
      "event": true,
@@ -476,6 +484,14 @@
      "path": "/styles/postmodernism",
      "event": false,
      "title": "Postmodern architecture: 150 buildings with photos & plans",
+     "max": 1
+    },
+    {
+     "count": 4,
+     "path_id": 138393366,
+     "path": "/buildings/bahrain-national-museum",
+     "event": false,
+     "title": "Bahrain National Museum by Krohn: photos & key features",
      "max": 1
     },
     {
@@ -557,14 +573,6 @@
      "event": false,
      "title": "Hong Kong Design Institute by Coldefy: photos & plans",
      "max": 1
-    },
-    {
-     "count": 4,
-     "path_id": 124510330,
-     "path": "/buildings/church-of-the-light",
-     "event": false,
-     "title": "Church of the Light by Tadao Ando: photos & plans",
-     "max": 2
     },
     {
      "count": 4,
@@ -704,14 +712,6 @@
     },
     {
      "count": 3,
-     "path_id": 138393366,
-     "path": "/buildings/bahrain-national-museum",
-     "event": false,
-     "title": "Bahrain National Museum by Krohn: photos & key features",
-     "max": 1
-    },
-    {
-     "count": 3,
      "path_id": 138023493,
      "path": "/buildings/university-of-ibadan",
      "event": false,
@@ -807,20 +807,20 @@
      "max": 1
     }
    ],
-   "total": 1299,
+   "total": 1302,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 957,
+     "count": 960,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 252,
+     "count": 254,
      "ref_scheme": "h"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 35,
+     "count": 36,
      "ref_scheme": "g"
     },
     {
@@ -874,25 +874,25 @@
     {
      "id": "www.ecosia.org",
      "name": "www.ecosia.org",
-     "count": 12,
+     "count": 13,
+     "ref_scheme": "h"
+    },
+    {
+     "id": "ig",
+     "name": "ig",
+     "count": 11,
+     "ref_scheme": "c"
+    },
+    {
+     "id": "l.instagram.com",
+     "name": "l.instagram.com",
+     "count": 11,
      "ref_scheme": "h"
     },
     {
      "id": "checkout.dodopayments.com",
      "name": "checkout.dodopayments.com",
      "count": 11,
-     "ref_scheme": "h"
-    },
-    {
-     "id": "ig",
-     "name": "ig",
-     "count": 10,
-     "ref_scheme": "c"
-    },
-    {
-     "id": "l.instagram.com",
-     "name": "l.instagram.com",
-     "count": 10,
      "ref_scheme": "h"
     },
     {
@@ -1059,7 +1059,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1778
+     "count": 1787
     },
     {
      "id": "Safari",
@@ -1083,7 +1083,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1337
+     "count": 1343
     },
     {
      "id": "iOS",
@@ -1093,7 +1093,7 @@
     {
      "id": "Android",
      "name": "Android",
-     "count": 237
+     "count": 239
     },
     {
      "id": "Linux",
@@ -1103,7 +1103,7 @@
     {
      "id": "macOS",
      "name": "macOS",
-     "count": 147
+     "count": 148
     },
     {
      "id": "Chrome OS",
@@ -1118,12 +1118,12 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 370
+     "count": 372
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 333
+     "count": 334
     },
     {
      "id": "SG",
@@ -1206,6 +1206,11 @@
      "count": 25
     },
     {
+     "id": "FR",
+     "name": "France",
+     "count": 25
+    },
+    {
      "id": "SA",
      "name": "Saudi Arabia",
      "count": 25
@@ -1219,11 +1224,6 @@
      "id": "IR",
      "name": "Iran",
      "count": 24
-    },
-    {
-     "id": "FR",
-     "name": "France",
-     "count": 23
     },
     {
      "id": "PL",
@@ -1306,14 +1306,14 @@
      "count": 11
     },
     {
-     "id": "NP",
-     "name": "Nepal",
+     "id": "ID",
+     "name": "Indonesia",
      "count": 10
     },
     {
-     "id": "ID",
-     "name": "Indonesia",
-     "count": 9
+     "id": "NP",
+     "name": "Nepal",
+     "count": 10
     },
     {
      "id": "KE",
@@ -1346,6 +1346,11 @@
      "count": 7
     },
     {
+     "id": "ZA",
+     "name": "South Africa",
+     "count": 7
+    },
+    {
      "id": "AU",
      "name": "Australia",
      "count": 6
@@ -1361,13 +1366,13 @@
      "count": 6
     },
     {
-     "id": "ZA",
-     "name": "South Africa",
-     "count": 6
-    },
-    {
      "id": "BD",
      "name": "Bangladesh",
+     "count": 5
+    },
+    {
+     "id": "BH",
+     "name": "Bahrain",
      "count": 5
     },
     {
@@ -1388,11 +1393,6 @@
     {
      "id": "AE",
      "name": "United Arab Emirates",
-     "count": 4
-    },
-    {
-     "id": "BH",
-     "name": "Bahrain",
      "count": 4
     },
     {
@@ -1476,6 +1476,11 @@
      "count": 2
     },
     {
+     "id": "KG",
+     "name": "Kyrgyzstan",
+     "count": 2
+    },
+    {
      "id": "NO",
      "name": "Norway",
      "count": 2
@@ -1513,11 +1518,6 @@
     {
      "id": "GR",
      "name": "Greece",
-     "count": 1
-    },
-    {
-     "id": "KG",
-     "name": "Kyrgyzstan",
      "count": 1
     },
     {
@@ -1578,7 +1578,7 @@
     {
      "id": "phone",
      "name": "",
-     "count": 543
+     "count": 545
     },
     {
      "id": "tablet",
@@ -1588,7 +1588,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1500
+     "count": 1507
     },
     {
      "id": "desktophd",
@@ -1608,7 +1608,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2230
+     "count": 2239
     }
    ],
    "more": false
