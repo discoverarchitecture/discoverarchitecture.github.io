@@ -1,107 +1,205 @@
 [
-{
-"school": "University College Cork",
-"country": "Ireland",
-"guide": "Architecture guide: Web resources",
-"url": "https://libguides.ucc.ie/architecture/webresourcesforarchitecture",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Rochester Institute of Technology",
-"country": "US",
-"guide": "Interior Design guide: Case Studies",
-"url": "https://infoguides.rit.edu/interiordesign/case-studies",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Nova Scotia Community College",
-"country": "Canada",
-"guide": "Architecture guide",
-"url": "https://nscc.libguides.com/architecture",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "College of San Mateo",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://libguides.collegeofsanmateo.edu/architecture/articles",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Fashion Institute of Technology",
-"country": "US",
-"guide": "Interior Design History and Theory guide",
-"url": "https://fitnyc.libguides.com/idhistorytheory",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Virginia Commonwealth University",
-"country": "US",
-"guide": "Interior Design guide",
-"url": "https://guides.library.vcu.edu/interior-design",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Design Institute of San Diego",
-"country": "US",
-"guide": "Interior Design guide",
-"url": "https://disd.libguides.com/interior-design",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Southwestern University",
-"country": "US",
-"guide": "Architecture guide",
-"url": "https://infoguides.southwestern.edu/architecture",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "George Mason University",
-"country": "US",
-"guide": "ARTH 315: History of Modern Architecture guide",
-"url": "https://infoguides.gmu.edu/arth315-arch",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Kutztown University",
-"country": "US",
-"guide": "ARH 385: Modern Architecture guide",
-"url": "https://library.kutztown.edu/Tice",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "American University of Beirut",
-"country": "Lebanon",
-"guide": "History of Art and Architecture guide",
-"url": "https://aub.edu.lb.libguides.com/HistoryofArtandArchitectureLibguide",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Milwaukee School of Engineering",
-"country": "US",
-"guide": "Architectural Engineering guide",
-"url": "https://libguides.msoe.edu/ae",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "University of Miami",
-"country": "US",
-"guide": "Green Building guide",
-"url": "https://guides.library.miami.edu/greenbuilding",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "Santa Clara University",
-"country": "US",
-"guide": "Green Building guide",
-"url": "https://libguides.scu.edu/greenbuilding",
-"why": "queue top-up 28 Dec"
-},
-{
-"school": "TAFE NSW",
-"country": "Australia",
-"guide": "Interior Design guide: Styles",
-"url": "https://tafensw.libguides.com/interiordesign/styles",
-"why": "queue top-up 28 Dec"
-}
+ {
+  "school": "City Tech, CUNY",
+  "country": "US",
+  "guide": "Architectural technology: images",
+  "url": "https://libguides.citytech.cuny.edu/archtech/images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Tulane University",
+  "country": "US",
+  "guide": "Landscape architecture: images",
+  "url": "https://libguides.tulane.edu/landscapearchitecture/images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Brown University",
+  "country": "US",
+  "guide": "Resources in art and architecture on the web",
+  "url": "https://libguides.brown.edu/WebResources/CanadianArchitecture",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Ferris State University",
+  "country": "US",
+  "guide": "Architecture: Images",
+  "url": "https://ferris.libguides.com/Arch/Images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "New Mexico State University (DACC)",
+  "country": "US",
+  "guide": "Architecture: Images",
+  "url": "https://dacc.nmsu.libguides.com/architect/images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of Detroit Mercy",
+  "country": "US",
+  "guide": "Architecture",
+  "url": "https://udmercy.libguides.com/architecture",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of Huddersfield",
+  "country": "UK",
+  "guide": "Architecture: images",
+  "url": "https://hud.libguides.com/architecture/images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Birmingham City University",
+  "country": "UK",
+  "guide": "Architecture: Images, Video and Media",
+  "url": "https://libguides.bcu.ac.uk/architecture/images-video-media",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Leeds Beckett University",
+  "country": "UK",
+  "guide": "Architecture subject support",
+  "url": "https://libguides.leedsbeckett.ac.uk/subject-support/architecture-interior-landscape",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of Calgary",
+  "country": "CA",
+  "guide": "Architecture & Design",
+  "url": "https://libguides.ucalgary.ca/c.php?g=255108",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of British Columbia",
+  "country": "CA",
+  "guide": "Architecture",
+  "url": "https://guides.library.ubc.ca/architecture",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Bond University",
+  "country": "AU",
+  "guide": "Architectural images",
+  "url": "https://bond.libguides.com/architecture/images",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Deakin University",
+  "country": "AU",
+  "guide": "Architecture: plans",
+  "url": "https://deakin.libguides.com/architecture/plans",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Melbourne Polytechnic",
+  "country": "AU",
+  "guide": "Applied architecture",
+  "url": "https://libguides.melbournepolytechnic.edu.au/applied_architecture",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of Auckland",
+  "country": "NZ",
+  "guide": "Architecture, urban design and planning",
+  "url": "https://auckland.libguides.com/architecture-urban-design-and-planning",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Unitec",
+  "country": "NZ",
+  "guide": "Architecture: databases",
+  "url": "https://guides.unitec.ac.nz/architecture/databases",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University College Dublin",
+  "country": "IE",
+  "guide": "Architecture and landscape architecture",
+  "url": "https://libguides.ucd.ie/architecture/offpubs",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Hong Kong University",
+  "country": "HK",
+  "guide": "Architecture: internet resources",
+  "url": "https://libguides.lib.hku.hk/architecture/internet_resources",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Utah Valley University",
+  "country": "US",
+  "guide": "Architecture guide",
+  "url": "https://uvu.libguides.com/architecture-guide",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "University of Illinois Urbana-Champaign",
+  "country": "US",
+  "guide": "Architecture: Finding Images",
+  "url": "https://guides.library.illinois.edu/c.php?g=348115&p=2346330",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Dalhousie University",
+  "country": "CA",
+  "guide": "Find Images",
+  "url": "https://dal.ca.libguides.com/c.php?g=257030&p=1716208",
+  "why": "round 1 leftover, recheck 31 Dec"
+ },
+ {
+  "school": "Ohio University",
+  "country": "US",
+  "guide": "Interior Architecture guide",
+  "url": "https://libguides.library.ohio.edu/interiorarchitecture",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Southern Institute of Technology",
+  "country": "New Zealand",
+  "guide": "Architectural Technology guide: Web Resources",
+  "url": "https://sitacnz.libguides.com/Architectural_Technology/Web_Resources",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Ara Institute of Canterbury",
+  "country": "New Zealand",
+  "guide": "Architecture Studies subject guide",
+  "url": "https://subjectguides.ara.ac.nz/architecturestudies",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Auckland University of Technology",
+  "country": "New Zealand",
+  "guide": "Architecture subject guide",
+  "url": "https://aut.ac.nz.libguides.com/architecture",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Queen's University Belfast",
+  "country": "UK",
+  "guide": "Architecture and planning guide",
+  "url": "https://libguides.qub.ac.uk/space",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Lansing Community College",
+  "country": "US",
+  "guide": "Design and Construction Technologies guide",
+  "url": "https://libguides.lcc.edu/dct",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Chalmers University of Technology",
+  "country": "Sweden",
+  "guide": "Architecture subject guide",
+  "url": "https://lib.chalmers.se/en/study-academically/subject-guides-in-all-areas/architecture/",
+  "why": "queue top-up 31 Dec"
+ },
+ {
+  "school": "Università della Svizzera italiana",
+  "country": "Switzerland",
+  "guide": "Architecture library: Images",
+  "url": "https://biblio.arc.usi.ch/en/approfondire_la_ricerca/immagini",
+  "why": "queue top-up 31 Dec"
+ }
 ]
