@@ -98,5 +98,8 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | School of Architecture, P P Savani University | Surat | department or library | not yet sent; head of department's address is on the faculty page on ppsu.ac.in (found 2026-12-22); its own pages named two different heads on 2026-12-24, check which is current |
 | IES's College of Architecture | Mumbai | library | 2026-12-25 (librarian by name, her address from the non-teaching staff page on ies.edu) |
 | Wadiyar Centre for Architecture | Mysuru | library | 2026-12-25 (college office, address from the contact details on wcfa.ac.in; no library address published) |
-| Sinhgad College of Architecture | Pune | library | not yet sent; pages on sinhgad.edu name different librarians (a faculty page about three years old, and a newer first-year page), current one unclear 2026-12-25; the college's general address is on its contact page; try again later; same 2026-12-28 (librarian on the staff page has an address on sinhgad.edu, still not confirmed as current) |
-| Avani Institute of Design | Kozhikode | library | not yet sent; only a general info address on avani.edu.in's contact page (found 2026-12-25), no library or principal address |
+| Sinhgad College of Architecture | Pune | library | 2026-12-31 (principal, role address from the contact page on scoa.sinhgad.edu) |
+| Avani Institute of Design | Kozhikode | library | 2026-12-31 (general address from the contact page on avani.edu.in; librarian named on the staff page) |
+| CARE School of Architecture | Tiruchirappalli | library | not yet sent; general address on the school's contact page on care.ac.in (found 2026-12-31), principal named, no library address |
+| Vastu Kala Academy | New Delhi | library | no verified address 2026-12-31 (only a directory listing with phone numbers); try again later |
+| Thakur School of Architecture and Planning | Mumbai | library | no verified address 2026-12-31 (only directory listings); try again later |
