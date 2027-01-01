@@ -100,6 +100,10 @@ uses it straight away. Spread across states and kinds of college. Mark each row 
 | Wadiyar Centre for Architecture | Mysuru | library | 2026-12-25 (college office, address from the contact details on wcfa.ac.in; no library address published) |
 | Sinhgad College of Architecture | Pune | library | 2026-12-31 (principal, role address from the contact page on scoa.sinhgad.edu) |
 | Avani Institute of Design | Kozhikode | library | 2026-12-31 (general address from the contact page on avani.edu.in; librarian named on the staff page) |
-| CARE School of Architecture | Tiruchirappalli | library | not yet sent; general address on the school's contact page on care.ac.in (found 2026-12-31), principal named, no library address |
+| CARE School of Architecture | Tiruchirappalli | library | 2027-01-01 (general school address from the school's own architecture pages on care.ac.in) |
 | Vastu Kala Academy | New Delhi | library | no verified address 2026-12-31 (only a directory listing with phone numbers); try again later |
 | Thakur School of Architecture and Planning | Mumbai | library | no verified address 2026-12-31 (only directory listings); try again later |
+| VES College of Architecture (VESCOA) | Mumbai | library | 2027-01-01 (librarian by name, library address from the Architecture Library page on vescoa.ves.ac.in) |
+| Padmabhushan Dr. Vasantdada Patil College of Architecture (PVPCOA) | Pune | library | not yet sent; general college address on the contact page on pvpcoapune.edu.in (found 2027-01-01), no library address; its pages name two different principals, so address it to "Hello" |
+| Department of Architecture, KLS Gogte Institute of Technology | Belagavi | department or library | no verified address 2027-01-01 (git.edu names two different heads, no email shown); try again later |
+| McGan's Ooty School of Architecture | Ooty | library | no verified address 2027-01-01 (only directory listings that disagree; the school's own contact page could not be read); try again later |
