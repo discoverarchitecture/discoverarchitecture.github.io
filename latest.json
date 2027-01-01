@@ -1,13 +1,13 @@
 {
- "fetched_at": "2027-01-01T06:28:26+00:00",
+ "fetched_at": "2027-01-01T19:44:02+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7960,
+ "visits_30d": 7980,
  "sections": {
   "pages": {
    "hits": [
     {
-     "count": 145,
+     "count": 147,
      "path_id": 112020267,
      "path": "/",
      "event": false,
@@ -167,20 +167,20 @@
      "max": 2
     },
     {
+     "count": 15,
+     "path_id": 112020274,
+     "path": "/play",
+     "event": false,
+     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
+     "max": 2
+    },
+    {
      "count": 14,
      "path_id": 118234266,
      "path": "/guides/a1-presentation-board",
      "event": false,
      "title": "How to Make an A1 Architecture Presentation Board (Guide)",
      "max": 1
-    },
-    {
-     "count": 14,
-     "path_id": 112020274,
-     "path": "/play",
-     "event": false,
-     "title": "Daily five \u00b7 Guess the building? \u00b7 Find Great Architecture",
-     "max": 2
     },
     {
      "count": 13,
@@ -807,20 +807,20 @@
      "max": 2
     }
    ],
-   "total": 1243,
+   "total": 1246,
    "more": true
   },
   "referrers": {
    "stats": [
     {
      "name": "",
-     "count": 918,
+     "count": 920,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 241,
+     "count": 246,
      "ref_scheme": "h"
     },
     {
@@ -838,7 +838,7 @@
     {
      "id": "duckduckgo.com",
      "name": "duckduckgo.com",
-     "count": 73,
+     "count": 74,
      "ref_scheme": "h"
     },
     {
@@ -856,7 +856,7 @@
     {
      "id": "Yahoo",
      "name": "Yahoo",
-     "count": 35,
+     "count": 36,
      "ref_scheme": "g"
     },
     {
@@ -880,7 +880,7 @@
     {
      "id": "ig",
      "name": "ig",
-     "count": 11,
+     "count": 12,
      "ref_scheme": "c"
     },
     {
@@ -1047,17 +1047,17 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1700
+     "count": 1718
     },
     {
      "id": "Safari",
      "name": "Safari",
-     "count": 356
+     "count": 357
     },
     {
      "id": "Firefox",
      "name": "Firefox",
-     "count": 71
+     "count": 72
     },
     {
      "name": "",
@@ -1071,22 +1071,22 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1268
+     "count": 1284
     },
     {
      "id": "iOS",
      "name": "iOS",
-     "count": 296
+     "count": 297
     },
     {
      "id": "Android",
      "name": "Android",
-     "count": 238
+     "count": 239
     },
     {
      "id": "Linux",
      "name": "Linux",
-     "count": 180
+     "count": 182
     },
     {
      "id": "macOS",
@@ -1106,17 +1106,17 @@
     {
      "id": "IN",
      "name": "India",
-     "count": 365
+     "count": 366
     },
     {
      "id": "US",
      "name": "United States",
-     "count": 314
+     "count": 316
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 172
+     "count": 174
     },
     {
      "id": "KR",
@@ -1126,12 +1126,12 @@
     {
      "id": "DE",
      "name": "Germany",
-     "count": 107
+     "count": 108
     },
     {
      "id": "GB",
      "name": "United Kingdom",
-     "count": 86
+     "count": 97
     },
     {
      "id": "TR",
@@ -1169,14 +1169,14 @@
      "count": 29
     },
     {
-     "id": "JP",
-     "name": "Japan",
+     "id": "DZ",
+     "name": "Algeria",
      "count": 28
     },
     {
-     "id": "DZ",
-     "name": "Algeria",
-     "count": 27
+     "id": "JP",
+     "name": "Japan",
+     "count": 28
     },
     {
      "id": "BG",
@@ -1199,14 +1199,14 @@
      "count": 25
     },
     {
-     "id": "IR",
-     "name": "Iran",
+     "id": "AT",
+     "name": "Austria",
      "count": 24
     },
     {
-     "id": "AT",
-     "name": "Austria",
-     "count": 23
+     "id": "IR",
+     "name": "Iran",
+     "count": 24
     },
     {
      "id": "PL",
@@ -1349,6 +1349,11 @@
      "count": 6
     },
     {
+     "id": "AE",
+     "name": "United Arab Emirates",
+     "count": 5
+    },
+    {
      "id": "BD",
      "name": "Bangladesh",
      "count": 5
@@ -1372,11 +1377,6 @@
      "id": "UA",
      "name": "Ukraine",
      "count": 5
-    },
-    {
-     "id": "AE",
-     "name": "United Arab Emirates",
-     "count": 4
     },
     {
      "id": "CH",
@@ -1566,17 +1566,17 @@
     {
      "id": "phone",
      "name": "",
-     "count": 521
+     "count": 522
     },
     {
      "id": "tablet",
      "name": "",
-     "count": 50
+     "count": 51
     },
     {
      "id": "desktop",
      "name": "",
-     "count": 1436
+     "count": 1454
     },
     {
      "id": "desktophd",
@@ -1596,7 +1596,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2128
+     "count": 2148
     }
    ],
    "more": false
