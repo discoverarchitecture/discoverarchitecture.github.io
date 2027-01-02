@@ -1,8 +1,8 @@
 {
- "fetched_at": "2027-01-02T05:50:08+00:00",
+ "fetched_at": "2027-01-02T13:28:48+00:00",
  "site": "akshatpagaria.goatcounter.com",
  "window_days": 30,
- "visits_30d": 7990,
+ "visits_30d": 7993,
  "sections": {
   "pages": {
    "hits": [
@@ -814,13 +814,13 @@
    "stats": [
     {
      "name": "",
-     "count": 871,
+     "count": 873,
      "ref_scheme": "o"
     },
     {
      "id": "www.bing.com",
      "name": "www.bing.com",
-     "count": 238,
+     "count": 239,
      "ref_scheme": "h"
     },
     {
@@ -1041,7 +1041,7 @@
     {
      "id": "Chrome",
      "name": "Chrome",
-     "count": 1639
+     "count": 1642
     },
     {
      "id": "Safari",
@@ -1065,7 +1065,7 @@
     {
      "id": "Windows",
      "name": "Windows",
-     "count": 1234
+     "count": 1237
     },
     {
      "id": "iOS",
@@ -1105,12 +1105,12 @@
     {
      "id": "US",
      "name": "United States",
-     "count": 309
+     "count": 310
     },
     {
      "id": "SG",
      "name": "Singapore",
-     "count": 163
+     "count": 165
     },
     {
      "id": "KR",
@@ -1555,7 +1555,7 @@
     {
      "id": "desktop",
      "name": "",
-     "count": 1427
+     "count": 1430
     },
     {
      "id": "desktophd",
@@ -1575,7 +1575,7 @@
     {
      "id": "(unknown)",
      "name": "(unknown)",
-     "count": 2064
+     "count": 2067
     }
    ],
    "more": false
