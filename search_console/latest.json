@@ -1,15 +1,15 @@
 {
- "fetched_at": "2027-01-01T13:06:34+00:00",
+ "fetched_at": "2027-01-02T11:42:43+00:00",
  "site": "sc-domain:findgreatarchitecture.com",
  "window_days": 28,
- "start": "2026-12-05",
- "end": "2027-01-01",
+ "start": "2026-12-06",
+ "end": "2027-01-02",
  "web": {
   "total": {
    "clicks": 6,
-   "impressions": 72,
-   "ctr": 0.0833,
-   "position": 45.2
+   "impressions": 70,
+   "ctr": 0.0857,
+   "position": 44.7
   },
   "queries": [
    {
@@ -155,13 +155,6 @@
     "position": 6.5
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/goldsmith-street/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 70
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/groninger-museum/",
     "clicks": 0,
     "impressions": 1,
@@ -281,13 +274,6 @@
     "position": 36.5
    },
    {
-    "page": "https://findgreatarchitecture.com/buildings/siedlung-halen/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 57
-   },
-   {
     "page": "https://findgreatarchitecture.com/buildings/swiss-national-park-visitor-centre/",
     "clicks": 0,
     "impressions": 1,
@@ -376,9 +362,9 @@
    {
     "country": "bra",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 11,
     "ctr": 0,
-    "position": 60.2
+    "position": 59.3
    },
    {
     "country": "dnk",
@@ -421,13 +407,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
-   },
-   {
-    "country": "pak",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 57
    },
    {
     "country": "rus",
@@ -476,9 +455,9 @@
    {
     "device": "MOBILE",
     "clicks": 1,
-    "impressions": 32,
-    "ctr": 0.0312,
-    "position": 52.7
+    "impressions": 30,
+    "ctr": 0.0333,
+    "position": 52.0
    },
    {
     "device": "TABLET",
